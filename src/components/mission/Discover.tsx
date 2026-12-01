@@ -241,12 +241,8 @@ export default function Discover({ level, story, words, sentences, phonicsLetter
     track({ kind: 'replay', level, mission: mid, step: 'story', item: `d${i + 1}`, audioSrc: 'tts' });
     speak(text, rate, { onWord: tm.onWord, onEnd: tm.done });
   }
-  // 單字卡：先拼字母再念單字（H-E-L-L-O, hello），沒有拼字檔就退回只念單字
+  // 單字卡 🔊：只念單字（拼字母的 -spell 檔不再自動播——想聽拼音按 🔤，Vega 2026-12-01）
   async function sayWord(w: Word, rate = 0.6) {
-    if (await playLesson(lessonPath.spell(level, w.en))) {
-      track({ kind: 'replay', level, mission: mid, step: 'words', item: w.en, audioSrc: 'el', meta: { kind: 'spell' } });
-      return;
-    }
     if (await playLesson(lessonPath.word(level, w.en))) {
       track({ kind: 'replay', level, mission: mid, step: 'words', item: w.en, audioSrc: 'el' });
       return;
@@ -308,13 +304,16 @@ export default function Discover({ level, story, words, sentences, phonicsLetter
     if (letterPlayToken.current === token) setLetterPlay(null);
   }
 
-  // 拆音唸法：先唸完整單字，再用自然發音法拆音念（blue → bl [bl] ue [u] [blu]）
-  // 音檔優先播錄音；沒檔時用慢速 TTS 佔位
+  // 🔤 拼音：自然發音拆讀檔（音 → 音節 → 字，檔尾已含整個字），例 rabbit → r æ b · ɪ t → rab · it → rabbit
+  // 沒檔時退回「念單字 + 慢速 TTS」佔位
   async function soundOut(w: Word) {
+    if (await playLesson(lessonPath.blend(level, w.en))) {
+      track({ kind: 'replay', level, mission: mid, step: 'words', item: w.en, audioSrc: 'el', meta: { kind: 'blend' } });
+      return;
+    }
     const okWord = await playLesson(lessonPath.word(level, w.en));
     if (!okWord) { speak(w.en, 0.6); await sleep(1000); }
-    const okBlend = await playLesson(lessonPath.blend(level, w.en));
-    if (!okBlend) { await sleep(200); speak(w.en, 0.3); }
+    await sleep(200); speak(w.en, 0.3);
   }
 
   // ===== Phase 0: 對話影片（先一次看完，再進電子書） =====
@@ -890,15 +889,13 @@ export default function Discover({ level, story, words, sentences, phonicsLetter
                       >
                         🔊
                       </button>
-                      {level === 2 && (
-                        <button
-                          onClick={(e) => { e.stopPropagation(); soundOut(w); }}
-                          className="bg-green-500 text-white px-3 h-9 rounded-full font-bold text-sm hover:bg-green-600 transition active:scale-95 flex items-center gap-1"
-                          title="拆音（自然發音）"
-                        >
-                          🔤 拆音
-                        </button>
-                      )}
+                      <button
+                        onClick={(e) => { e.stopPropagation(); soundOut(w); }}
+                        className="bg-green-500 text-white px-3 h-9 rounded-full font-bold text-sm hover:bg-green-600 transition active:scale-95 flex items-center gap-1"
+                        title="拼音（自然發音拆讀）"
+                      >
+                        🔤 拼音
+                      </button>
                     </div>
                   </div>
                 </div>
