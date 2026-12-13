@@ -645,7 +645,7 @@ export default function Discover({ level, story, words, sentences, phonicsLetter
                       </div>
                     </div>
                     <div className="mt-[1cqw]">
-                      <SentenceMic key={`${storyIndex}-${speakTarget}`} target={speakTarget} onDone={() => playTada()} compact />
+                      <SentenceMic level={level} key={`${storyIndex}-${speakTarget}`} target={speakTarget} onDone={() => playTada()} compact />
                     </div>
                   </div>
                 </div>
@@ -1020,7 +1020,7 @@ export default function Discover({ level, story, words, sentences, phonicsLetter
               className="bg-blue-50 text-blue-500 px-5 py-4 rounded-2xl font-medium hover:bg-blue-100 transition active:scale-95 cursor-pointer">
               🐢
             </button>
-            <SentenceMic key={currentSentence} target={sentence.en}
+            <SentenceMic level={level} key={currentSentence} target={sentence.en}
               onDone={() => { onSentenceResult?.(true, currentSentence); setSentenceSkipped(false); setSentenceRepeated(true); }}
               onSkip={() => { onSentenceResult?.(false, currentSentence); setSentenceSkipped(true); setSentenceRepeated(true); }} />
           </div>

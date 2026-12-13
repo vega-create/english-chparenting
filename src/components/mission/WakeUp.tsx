@@ -4,6 +4,7 @@ import type { QuizQuestion } from '@/data/missions';
 import { speak } from '@/lib/speech';
 import { playLesson, findLessonAudio, SLOW_CLIP_RATE, SLOW_TTS_RATE, type LessonAudioIndex } from '@/lib/audio';
 import { track } from '@/lib/analytics';
+import { playCorrect, playWrong } from '@/lib/sfx';
 
 interface Props {
   questions: QuizQuestion[];
@@ -55,7 +56,7 @@ export default function WakeUp({ questions, onComplete, level = 1, audioIndex = 
       attempt: 1,                                   // 熱身題不給重答，固定 1
       meta: { type: q.type, chose: option },
     });
-    if (correct) setScore(s => s + 1);
+    if (correct) { setScore(s => s + 1); playCorrect(); } else playWrong();
     setShowResult(true);
 
     setTimeout(() => {

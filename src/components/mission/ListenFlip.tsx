@@ -4,7 +4,7 @@ import GameButton from '@/components/GameButton';
 import type { Word } from '@/data/missions';
 import { playLesson, lessonPath, wordSlug, SLOW_CLIP_RATE, SLOW_TTS_RATE } from '@/lib/audio';
 import { speak } from '@/lib/speech';
-import { playStar, playClick, playSuccess } from '@/lib/sfx';
+import { playClick, playCorrect, playWrong, playSuccess } from '@/lib/sfx';
 import { track } from '@/lib/analytics';
 
 /**
@@ -80,7 +80,7 @@ export default function ListenFlip({ words, level, missionId, onDone }: {
       attempt: misses.current + 1,
     });
     if (hit) {
-      playStar();
+      playCorrect();
       setFound(f => [...f, i]);
       setBusy(true);
       setTimeout(() => {
@@ -89,7 +89,7 @@ export default function ListenFlip({ words, level, missionId, onDone }: {
         setStep(s => s + 1);
       }, 900);
     } else {
-      playClick();
+      playWrong();
       misses.current += 1;
       setPeek(i);
       setTimeout(() => setPeek(null), 1000);

@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import GameButton from '@/components/GameButton';
 import { playLesson, lessonPath, SLOW_CLIP_RATE, SLOW_TTS_RATE } from '@/lib/audio';
 import { speak, speakChinese } from '@/lib/speech';
-import { playStar, playClick, playSuccess } from '@/lib/sfx';
+import { playStar, playCorrect, playWrong } from '@/lib/sfx';
 import type { GrammarGuide, GrammarPractice } from '@/data/grammarGuides';
 import SentenceMic from '@/components/mission/SentenceMic';
 
@@ -87,10 +87,10 @@ export default function GrammarGuideCard({ guide, level, missionId, onDone }: {
 
   function pick(opt: string) {
     if (opt === q.answer) {
-      playSuccess();
+      playCorrect();
       nextQ();
     } else {
-      playClick();
+      playWrong();
       setWrong(opt);
       setTimeout(() => setWrong(null), 600);
     }
@@ -173,7 +173,7 @@ export default function GrammarGuideCard({ guide, level, missionId, onDone }: {
               </button>
               {q.type === 'speak' ? (
                 <div className="mt-4 flex justify-center">
-                  <SentenceMic target={q.prompt} onDone={() => { setTimeout(nextQ, 900); }} />
+                  <SentenceMic level={level} target={q.prompt} onDone={() => { setTimeout(nextQ, 900); }} />
                 </div>
               ) : (
                 <div className="mt-4 grid gap-2">

@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
-import { playClick, playStar } from '@/lib/sfx';
+import { playClick, playStar, playCorrect } from '@/lib/sfx';
 import { track } from '@/lib/analytics';
 import { setMicListening } from '@/lib/audioBus';
 
@@ -92,7 +92,7 @@ function wordHit(heard: string, target: string): 0 | 1 | 2 {
  *   3. 短句（3 個字以內）每個字都要對；4–5 個字可以漏 1 個；更長的要 8 成
  *   4. 「差一點」的字一句最多算 1 個（5 個字以上 2 個），不能整句都靠差不多
  */
-export function score(said: string, target: string) {
+export function score(said: string, target: string, young = false) {
   const a = norm(said).split(' ').filter(Boolean);
   const b = norm(target).split(' ').filter(Boolean);
   if (!b.length || !a.length) return 0;
@@ -110,11 +110,15 @@ export function score(said: string, target: string) {
     }
   }
   const { hit, fuzzy } = dp[b.length][a.length];
-  const fuzzyCap = b.length >= 5 ? 2 : 1;
+  // young（L1–L4）：Vega 2026-12-13「我唸很容易過，級數低的小孩不容易過」——
+  // 語音辨識是用大人聲音訓練的，孩子的聲音常被聽錯字。低年級放寬一點，但照順序、不能多念一堆的規則不變。
+  const fuzzyCap = (b.length >= 5 ? 2 : 1) + (young ? 1 : 0);
   const good = hit - Math.max(0, fuzzy - fuzzyCap);      // 超過上限的「差一點」不算
   const extra = a.length - hit;                          // 多念、沒對上的字
-  const extraCap = b.length >= 6 ? 2 : 1;
-  const need = b.length <= 3 ? b.length : b.length <= 5 ? b.length - 1 : Math.ceil(b.length * 0.8);
+  const extraCap = (b.length >= 6 ? 2 : 1) + (young ? 1 : 0);
+  const need = young
+    ? (b.length <= 3 ? b.length : b.length <= 5 ? b.length - 1 : Math.ceil(b.length * 0.7))
+    : (b.length <= 3 ? b.length : b.length <= 5 ? b.length - 1 : Math.ceil(b.length * 0.8));
 
   let pass = good >= need && extra <= extraCap;
 
@@ -161,7 +165,10 @@ export function wordCount(said: string) {
 
 // onSkip：試了三次按「先跳過」時呼叫；沒給就跟以前一樣當作完成（onDone）
 // fix：訂正回合，學習記錄多帶一個標記（判分規則完全一樣）
-export default function SentenceMic({ target, onDone, onSkip, compact = false, fix = false }: { target: string; onDone: () => void; onSkip?: () => void; compact?: boolean; fix?: boolean }) {
+// level：課程級數。L1–L4 判分放寬、候選多拿幾個、試 2 次就能跳過（沒給就用原本的標準）
+export default function SentenceMic({ target, onDone, onSkip, compact = false, fix = false, level }: { target: string; onDone: () => void; onSkip?: () => void; compact?: boolean; fix?: boolean; level?: number }) {
+  const young = level !== undefined && level <= 4;
+  const skipAfter = young ? 2 : 3;
   // compact：電子書內頁用的紫色藥丸（麥克風圈＋要念的句子），字級跟著書寬（cqw）縮放
   const [status, setStatus] = useState<Status>('idle');
   const [heard, setHeard] = useState('');
@@ -200,7 +207,7 @@ export default function SentenceMic({ target, onDone, onSkip, compact = false, f
     rec.lang = 'en-US';
     rec.continuous = false;
     rec.interimResults = false;
-    rec.maxAlternatives = 3;   // 多拿幾個候選，取跟目標最像的那個（第一候選常是聽錯的）；拿太多等於放水
+    rec.maxAlternatives = young ? 5 : 3;   // 多拿幾個候選，取跟目標最像的那個（第一候選常是聽錯的）；拿太多等於放水
 
     // 開始聽：把正在播的示範音停掉，聽的期間也不准再播（不然麥克風聽到的是網站自己念的）
     rec.onstart = () => { setMicListening(true); setStatus('listening'); };
@@ -210,16 +217,16 @@ export default function SentenceMic({ target, onDone, onSkip, compact = false, f
       setMicListening(false);
       // 在所有候選裡挑分數最高的；畫面上顯示的也是那一個
       let text = String(e.results[0][0].transcript);
-      let s = score(text, target);
+      let s = score(text, target, young);
       for (let k = 1; k < e.results[0].length; k++) {
         const alt = String(e.results[0][k].transcript);
-        const sk = score(alt, target);
+        const sk = score(alt, target, young);
         if (sk > s) { s = sk; text = alt; }
       }
       setHeard(text);
       // 只記分數，不記孩子說了什麼
       track({ kind: 'speak', item: target, score: Number(s.toFixed(2)), attempt: tries + 1, correct: s >= 0.75, ...(fix ? { meta: { fix: true } } : {}) });
-      if (s >= 0.75) { setStatus('ok'); playStar(); onDone(); }   // 只有念得夠像才過關
+      if (s >= 0.75) { setStatus('ok'); playCorrect(); onDone(); }   // 只有念得夠像才過關
       else if (s >= 0.4) { setStatus('close'); setTries(t => t + 1); }
       else { setStatus('again'); setTries(t => t + 1); }
     };
@@ -315,7 +322,7 @@ export default function SentenceMic({ target, onDone, onSkip, compact = false, f
         {heard && status !== 'ok' && (
           <p className="m-0 text-[2.1cqw] text-gray-500">聽到你念：<span className="font-bold text-gray-700">{heard}</span></p>
         )}
-        {tries >= 3 && status !== 'ok' && (
+        {tries >= skipAfter && status !== 'ok' && (
           <button onClick={() => { if (onSkip) { playClick(); onSkip(); } else { playStar(); onDone(); } }} className="text-[2.1cqw] text-gray-400 underline cursor-pointer">先跳過這一句</button>
         )}
       </div>
@@ -336,7 +343,7 @@ export default function SentenceMic({ target, onDone, onSkip, compact = false, f
       )}
 
       {/* 試很多次還是不行就讓他過，不要卡住 */}
-      {tries >= 3 && status !== 'ok' && (
+      {tries >= skipAfter && status !== 'ok' && (
         <button onClick={() => { if (onSkip) { playClick(); onSkip(); } else { playStar(); onDone(); } }}
           className="text-xs text-gray-400 underline cursor-pointer">
           先跳過這一句

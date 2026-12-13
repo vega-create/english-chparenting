@@ -5,7 +5,7 @@ import GameButton from '@/components/GameButton';
 import type { QuizQuestion } from '@/data/missions';
 import { speak } from '@/lib/speech';
 import { playLesson, findLessonAudio, SLOW_CLIP_RATE, SLOW_TTS_RATE, type LessonAudioIndex } from '@/lib/audio';
-import { playStar, playClick } from '@/lib/sfx';
+import { playCorrect, playWrong } from '@/lib/sfx';
 import { playPraise, playReward } from '@/lib/vega-audio';
 import { track } from '@/lib/analytics';
 import { bumpDaily } from '@/lib/missionProgress';
@@ -100,7 +100,7 @@ export default function Challenge({ challenges, onComplete, praiseLevel = 'low',
     if (correct) {
       // 今日任務「字母拼圖」只算拼字題，選擇題不算——不然一課就破表
       if (q.type === 'spell') bumpDaily('spell');
-      playStar();
+      playCorrect();
       const newCombo = combo + 1;
       // 連對 3/5/10 題播專屬獎勵語音，其餘節點播鼓勵語
       if (newCombo === 3 || newCombo === 5 || newCombo === 10) {
@@ -111,7 +111,7 @@ export default function Challenge({ challenges, onComplete, praiseLevel = 'low',
       setScore(s => s + 1);
       setCombo(newCombo);
     } else {
-      playClick();
+      playWrong();
       setCombo(0);
     }
     setShowResult(true);
@@ -230,7 +230,7 @@ export default function Challenge({ challenges, onComplete, praiseLevel = 'low',
             <p className="text-sm text-gray-400 mb-3">聽完示範，按麥克風念給我聽</p>
             {/* 真的聽孩子念（跟小挑戰、翻書一樣）；瀏覽器不支援或沒開麥克風時，SentenceMic 會自己退回「我念完了」 */}
             {!showResult && (
-              <SentenceMic
+              <SentenceMic level={level}
                 key={current}
                 target={q.answer}
                 fix={fix}

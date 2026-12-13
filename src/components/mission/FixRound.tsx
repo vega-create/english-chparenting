@@ -176,7 +176,7 @@ export default function FixRound({ level, missionId, sentences, challenges, prom
               className="bg-blue-50 text-blue-500 px-5 py-4 rounded-2xl font-medium hover:bg-blue-100 transition active:scale-95 cursor-pointer">
               🐢
             </button>
-            <SentenceMic key={sIdx} target={sentence.en} fix
+            <SentenceMic level={level} key={sIdx} target={sentence.en} fix
               onDone={() => { onFixed('s', sIdx); setSkipped(false); setSaid(true); }}
               onSkip={() => { setSkipped(true); setSaid(true); }} />
           </div>

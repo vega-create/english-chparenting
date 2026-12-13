@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react';
 import GameButton from '@/components/GameButton';
 import type { QuizQuestion } from '@/data/missions';
 import { playPraise, getLevelFromMissionId, playReward, playVega, CHAR_CUE_AUDIO } from '@/lib/vega-audio';
-import { playFanfare, stopFanfare } from '@/lib/sfx';
+import { playFanfare, stopFanfare, playCorrect, playWrong } from '@/lib/sfx';
 import { stopAmbience } from '@/lib/ambience';
 import { track } from '@/lib/analytics';
 import LoginNudge from '@/components/LoginNudge';
@@ -142,7 +142,7 @@ export default function MissionComplete({ missionTitle, missionTitleEn, stars, s
     if (showResult) return;
     setSelected(answer);
     const correct = answer.toLowerCase().trim() === reviewQuiz[quizCurrent].answer.toLowerCase().trim();
-    if (correct) setQuizScore(s => s + 1);
+    if (correct) { setQuizScore(s => s + 1); playCorrect(); } else playWrong();
     setShowResult(true);
 
     setTimeout(() => {

@@ -106,7 +106,7 @@ export function speakChinese(text: string, rate = 1.0) {
   const u = new SpeechSynthesisUtterance(text);
   u.lang = 'zh-TW';
   u.rate = rate;
-  u.pitch = 1.3;  // 更高音調 = 更活潑可愛
+  u.pitch = 1.0;  // Vega 2026-12-13：原本 1.3 太尖像機器人，改回自然音調
 
   // 嚴格只選 zh-TW 台灣女聲（避免抓到 zh-CN 大陸腔）
   const twVoice =

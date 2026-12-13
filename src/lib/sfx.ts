@@ -69,6 +69,27 @@ export function playOpen() {
 }
 
 /**
+ * 答對／答錯音效：用 mp3（public/sfx/）而不是合成音。
+ * Vega 2026-12-13：孩子練習答對都沒聲音——iPhone 切靜音時 Web Audio 合成音會被吃掉，
+ * 但 <audio> 播的 mp3 照樣有聲（跟旁白一樣）。檔案載不到時退回合成音。
+ */
+const answerSfx: Record<'correct' | 'wrong', HTMLAudioElement | null> = { correct: null, wrong: null };
+function playAnswerSfx(kind: 'correct' | 'wrong', fallback: () => void) {
+  if (typeof window === 'undefined' || muted || isSfxMuted()) return;
+  let a = answerSfx[kind];
+  if (!a) { a = new Audio(`/sfx/${kind}.mp3`); a.preload = 'auto'; answerSfx[kind] = a; }
+  a.volume = kind === 'correct' ? 0.7 : 0.5;
+  a.currentTime = 0;
+  a.play().catch(fallback);
+}
+
+/** 答對：明亮的上行鈴聲 */
+export function playCorrect() { playAnswerSfx('correct', playStar); }
+
+/** 答錯：溫和的兩聲低音，不嚇人 */
+export function playWrong() { playAnswerSfx('wrong', playClick); }
+
+/**
  * 破關配樂：真人歡呼 + 旋律的混音檔（放 R2）。
  * 三個星數各一版，星數越多越長越熱鬧。
  * 檔案載不到時退回合成音，不會沒聲音。
