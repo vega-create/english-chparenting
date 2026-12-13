@@ -1,0 +1,376 @@
+# 冒險英語「持續回來下載」流量機制規劃
+
+> 日期：2026-12-13　狀態：規劃，尚未實作　對象：Vega
+> 目標：讓家長每週固定回到 english.chparenting.com 下載一份「給孩子印出來用」的素材，同時替每份素材建立一個可被 Google 索引的獨立網址。
+
+---
+
+## 0. 一頁摘要
+
+- **現有資料就能自動產出的素材有七種**：單字卡、單字學習單、連連看類遊戲學習單、給家長的教案、親子對話卡、注音單字表（L1–L2）、進度貼紙表。前五種的每一欄資料都已經在 `src/data/missions.ts` 裡，不需要新寫內容；教案只需要 Vega 寫一次「每種題型怎麼帶」的固定句型。
+- **產出方式**：建置時用一支 Python 腳本（reportlab，Mac 與 GitHub Actions 都已具備）讀 missions.ts，把 PDF 寫到 `public/downloads/`，隨 Cloudflare Pages 一起部署。不需要新主機、不需要資料庫。
+- **節奏**：每週四台北 00:10 上新一「週包」（沿用現有的排程建置 workflow，只是多一個判斷）。PDF 其實全部一開始就產好，只是「上架日期」到了才在下載頁與 sitemap 露出，跟部落格排程文章的做法完全相同。
+- **第一版（MVP）**：單字卡 PDF ＋ 連連看類學習單 PDF ＋ 給家長的教案 PDF ＋ 下載總覽頁與每份素材的獨立頁，約 4–5 個工作天。（Vega 2026-12-13 補充：連連看類與家長教案是她最想要的兩類，所以提前到第一版；原本的描寫式學習單併入連連看類那一份。）
+- **量測**：`track()` 加兩個事件（`download`、`download_view`），再用 Supabase SQL 看週回訪。
+- **需要 Vega 決定的**：下載要不要登入、PDF 版型與字型、每週上新的星期幾、Email／LINE 要不要做。
+
+---
+
+## 1. 網站現況盤點：哪些東西已經可以直接變成下載素材
+
+### 1.1 課程資料 `src/data/missions.ts`（16,534 行，240 課）
+
+每一課（`Mission`）固定有這些欄位，全部 240 課都有：
+
+| 欄位 | 內容 | 可以做成 |
+|---|---|---|
+| `words[]`（每課 8–10 個） | `en`、`zh`、`image`（emoji）、`kk` 音標、`phonics`、`phonicsSound`、`exampleSentence`／`exampleZh`（全站共 2,329 組例句） | 單字卡、單字學習單、描寫練習 |
+| `sentences[]`（每課約 6 句） | `en`、`zh` | 句型卡、親子對話卡 |
+| `videoScript[]`（228 課有，L2 起） | 4 行角色對話，`speaker`／`line`／`lineZh` | 親子對話卡（爸媽一角、孩子一角） |
+| `talkTimePrompts[]`（241 處） | 口說提示 | 對話卡背面的「開口任務」 |
+| `story[]` | 5 格角色對白、`dialogueZh`、`highlightWords` | 讀本（第二階段） |
+| `focus`、`tip`、`goal` | 該課重點與小老師提醒 | 學習單上的「給爸媽的一句話」 |
+| `phonicsLetters[]` | 該課自然發音重點 | 學習單標頭 |
+| `challenges[]`／`reviewQuiz[]` | 題目（`spell`、`fill-blank`、`match` 題型） | 紙本小測驗（第二階段；`spell` 與 `fill-blank` 可直接印） |
+
+匯出方式：`export const MISSIONS`、`getMissionsByLevel(level)`。課程 slug 在 `src/data/courses.ts`（`l1-letter-island` … `l12-victory-summit`），島名、世界名、島嶼圖（`public/images/islands/`）也在那裡，可以直接當 PDF 封面元素。
+
+### 1.2 圖片素材
+
+| 位置 | 數量 | 說明 |
+|---|---|---|
+| `public/words/*.png` | 897 張 | 去背單字圖，檔名＝`wordSlug(en)`（見 `src/lib/audio.ts`）。網站邏輯是「有 PNG 就用圖、沒有就用 emoji」，PDF 可以沿用同一條規則。 |
+| `public/scenes/*.png` | 97 張 | 場景圖，以 emoji codepoint 命名（如 `1f308.png` ＝ 🌈），對應 `story[].image`。 |
+| `public/characters/{finn,coco,polly,ruby,benny,vega}/` | 六個角色多種表情 | 對話卡的角色頭像、學習單角落裝飾。 |
+| `public/images/islands/`、`public/images/worlds/` | 12 島＋6 世界 | PDF 封面。 |
+| `public/images/certs/`（3 張）、`public/images/rewards/`、`public/images/badges/` | 證書、星星、寶箱、徽章 | 進度貼紙表、完課證書。 |
+
+### 1.3 注音資料 `src/data/zhuyin.json`（今天剛加的）
+
+L1–L2 題目的國字注音，由 `scripts/gen_zhuyin.py` 用 pypinyin 產生，有 `OVERRIDES` 破音字表。同一支工具可以替 L1–L2 的 `words[].zh`、`sentences[].zh` 標注音，做成「注音單字表」。注意：目前 `gen_zhuyin.py` 只處理題目文字，要擴到單字與句子得加一段。
+
+### 1.4 既有 Python 工具（`scripts/`）
+
+- `gen_zh_questions.py`：已經會用正規表示式從 missions.ts 抓題目，`ROOT`／`SRC` 常數可以直接共用；新的 PDF 腳本可以 import 它的解析邏輯，或改用 Node（下面 2.6 比較）。
+- `make_calendar.py`、`make_numbers.py`、`make_blog_cover.py`：用 Pillow 畫圖，證明「程式產圖」的美術風格與字型選擇在這個 repo 已有前例。
+- 本機已安裝 Pillow 11.3、reportlab 4.4、pypinyin。GitHub Actions 的 ubuntu runner 自帶 Python 3，`pip install reportlab pypinyin` 約 10 秒。
+
+### 1.5 家長頁與導流位置
+
+- `/parents`（`src/app/parents/page.tsx`）有「家長補給站」`SUPPLY` 卡片陣列，加一張「本週下載」卡即可。
+- `/parents/companion` 是一頁式陪玩指南，文末 CTA 可以多一個「下載這一站的單字卡」。
+- `MissionComplete.tsx` 過關頁已經用 `postsForLevel()` 推給爸媽一篇文章，同一個位置可以放「列印這課的單字卡」。
+- 部落格文章有 `levels[]` 欄位，文章尾可以依 level 帶出對應下載。
+- `Footer.tsx` 的「學習資源」清單可加「免費下載」。
+
+### 1.6 事件追蹤 `src/lib/analytics.ts`
+
+`track()` 寫 Supabase `ae_events`，欄位有 `kind`、`level`、`mission`、`step`、`item`、`meta`。`EventKind` 是封閉的 union type，要加 `'download'`。**重要限制**：`track()` 在家長沒勾研究同意（`hasConsent()`）時完全不送。下載行為不是學習研究資料，建議另開一個不受同意閘門限制、也不帶 `device_id` 以外身分的輕量事件（見第 4 節）。
+
+### 1.7 建置與排程
+
+- `next.config.ts`：`output: "export"`，建置時烘入 `NEXT_PUBLIC_BUILD_DATE`（台北日期），部落格靠它判斷哪些文章已到期。
+- `.github/workflows/scheduled-publish.yml`：每天台北 00:10 用 `grep "date: \"$TODAY\""` 掃 `blog-posts*.ts`，有到期文章才建置。下載素材只要放進同一個判斷即可。
+- `src/app/sitemap.ts`：手動列出各類頁面，新增下載頁要在這裡加一段。
+- `public/_headers`：Cloudflare Pages 標頭，可以替 `/downloads/*.pdf` 加 `Content-Disposition` 與快取規則。
+
+---
+
+## 2. 可下載內容的種類與自動產出方式
+
+優先順序依「現有資料是否足夠」與「家長會不會每週想要」排。
+
+### 2.1 單字卡 PDF（Flashcards）— 第一優先
+
+- **內容**：每課一份，A4 直式，每頁 8 張（2×4），正面：單字圖（`public/words/<slug>.png`，無圖用大字 emoji 的替代：印刷時 emoji 字型不穩，建議無圖時改印單字首字母大寫＋彩色底）＋英文單字；背面：中文、KK 音標、例句中英。沿摺線對摺就是雙面卡。
+- **資料來源**：`words[]` 全部欄位，一行都不用新寫。
+- **變化**：同一份資料另輸出「圖卡／字卡分開」版，給低年級配對遊戲用。
+- **產出量**：240 課 × 1 份＝240 份，另加 12 份「整站單字卡」（每島 160–200 字）。
+
+### 2.2 單字學習單 PDF（Worksheet）— 併入 2.6 連連看類學習單的第 2 頁
+
+- **內容**：每課一頁 A4，四區：① 看圖寫字（圖＋四線格描寫，L1–L4 給虛線字母描寫，L5 起只給空格）② 連連看（英文↔中文，順序打亂）③ 句子填空（從 `challenges[]` 挑 `fill-blank` 題型 3 題，去掉選項）④ 給爸媽的一句話（`tip.zh` 或 `focus`）。
+- **資料來源**：`words[]`、`challenges[]`、`tip`／`focus`。
+- **為什麼第一優先**：這是台灣家長 Google 搜尋量最大的那類東西（「國小英文學習單 下載」「英文單字 練習 pdf」），且每課一份就有 240 個獨立 SEO 落地頁。
+
+### 2.3 親子對話卡（Talk Cards）— 第二階段優先
+
+- **內容**：每課一張 A4 橫式，左欄爸媽台詞、右欄孩子台詞（從 `videoScript[]` 4 行對話拆角色），下方 `sentences[]` 六句當「今天的六句話」，再加 `talkTimePrompts` 當開口任務；每行附中文。
+- **資料來源**：`videoScript[]`（228 課有，L1 有 12 課沒有，改用 `story[]` 對白代替）。
+- **為什麼值得**：直接對應 Vega 部落格一直在講的「每天 10 分鐘、爸媽先示範一次」。對話卡是「不會英文的爸媽也能照念」的具體工具，分享到社群的意願高。
+
+### 2.4 注音單字表（L1–L2）— 第二階段
+
+- **內容**：每島一份，單字的中文旁標注音、英文旁標 KK；孩子還不識字時，爸媽不在也能自己對照。
+- **資料來源**：`words[]` ＋ `gen_zhuyin.py` 擴充。
+- **工作量**：主要是擴 `gen_zhuyin.py` 的輸入範圍與破音字校對；版面可共用 2.1 的模板。
+- **為什麼第二階段**：只有 L1–L2 共 40 課適用，但這群家長（幼兒園到小一）正是最需要「印出來貼在冰箱」的人，而且注音是台灣獨有，SEO 競爭少。
+
+### 2.5 進度貼紙表／完課證書 — 第二階段
+
+- **內容**：每島一張 20 格貼紙表（每課一格，格內印 `themeEmoji` 與課名），完成 20 課印出「XX 島畢業證書」（素材已有 `public/images/certs/`）。
+- **資料來源**：`getMissionsByLevel()` 的 `title`／`themeEmoji`，證書加孩子姓名欄留白。
+- **變化（之後）**：登入家長的「個人化證書」可以在前端用 Canvas 把 Supabase 進度與孩子名字畫上去再存 PNG，不用後端。這一項比較適合當「登入才有」的誘因。
+
+### 2.6 連連看類遊戲學習單（Vega 指定，第一優先）
+
+「連連看之類」在這裡指不用寫字、用線條與圈選就能完成的紙上遊戲。這類最適合低年級，也是家長搜尋量最大的「英文學習單」類型。從 missions.ts 可以自動產出的題型與可行性：
+
+| 題型 | 資料來源 | 自動產出可行性 | 說明 |
+|---|---|---|---|
+| **英文↔中文連連看** | `words[].en`／`zh` | ◎ 全自動 | 左欄英文、右欄中文打亂順序，8–10 組。 |
+| **英文↔圖連連看** | `words[].en` ＋ `public/words/<slug>.png` | ○ 有圖的字才行 | 897 張圖約覆蓋三分之一單字；一課至少 4 個字有圖才產這題，不夠就退回英中版。 |
+| **圈出正確的字（三選一）** | `words[]`，干擾項取同課其他字或換一個字母的錯拼 | ◎ 全自動 | 圖＋三個候選字，圈一個。錯拼用程式換母音（cat→cet、cot），L2 自然發音課效果特別好。 |
+| **找一找（Word Search）** | `words[].en` | ◎ 全自動 | 10×10 字母格藏 6–8 個字，程式隨機排、保證可解。L3 起單字變長要放大到 12×12。 |
+| **單字迷宮／走對路** | `words[]` 與 `challenges[]` 的 `listen-pick` 選項 | ○ 要設計一次模板 | 從起點依「對的拼法」走到終點。版型固定、填字自動。 |
+| **句子重組（剪下排好）** | `sentences[].en` | ◎ 全自動 | 一句切成字塊、打亂印在虛線格裡，孩子剪下排序。L3 起句子夠長才有意思。 |
+| **配對卡（圖卡／字卡）** | 同單字卡 | ◎ 已在 2.1 | 剪下來玩記憶配對。 |
+| **填空選字（圈選版）** | `challenges[]` 的 `fill-blank`（全站 1,215 題，含選項） | ◎ 全自動 | 把題目與四個選項直接印出來圈選，不用抄寫。 |
+| **拼拼看（補字母）** | `challenges[]` 的 `spell`（654 題，題目本身就是「c _ t」） | ◎ 全自動 | 題幹已經寫好空格，唯一要寫字的題型，低年級可改成「圈出缺的字母」三選一。 |
+| **配對題** | `challenges[]` 的 `match`（663 題） | △ 要過濾 | 很多 `match` 題的選項是 emoji（如 `fork-🍴`），印刷不穩，只取純文字選項的題。 |
+
+**版面建議**：每課一份 2 頁。第 1 頁三個遊戲（英中連連看、圈出正確的字、找一找），第 2 頁兩個（句子重組或填空圈選、拼拼看），右下角「貼紙格」讓家長貼獎勵。L1–L2 不出句子重組，改成英圖連連看。答案頁另附一頁（家長要）。
+
+**實作重點**：每種題型寫成一個 reportlab 函式（輸入一課的 `Mission` JSON，輸出一個區塊），`gen_downloads.py` 依級數組合。打亂順序要用固定種子（`seed = level*100 + mission`），每次建置產出的 PDF 才會一樣，不然每次部署檔案都變、瀏覽器快取全失效。
+
+### 2.7 給家長的教案（Vega 指定，第一優先）
+
+「教案」是給家長在家帶孩子複習的一頁式流程：不會英文的家長照著唸就能帶 10–15 分鐘。這一類**不是**把資料排進表格，而是把資料「套進固定的教學腳本」，所以要分「固定文字」與「自動填入」兩部分：
+
+| 教案段落 | 固定文字（Vega 寫一次） | 自動填入（missions.ts） |
+|---|---|---|
+| **今天學什麼** | — | `title`／`titleEn`、`focus`（228 課有）、`goal.zh`（221 課有，故事任務目標，很適合當開場） |
+| **暖身 2 分鐘：先聽** | 「打開網站這一課，一起看一次影片／聽一次故事。問孩子：你聽到哪個字？」 | 課程頁連結＋QR、`videoUrl` 有的課寫「有影片」 |
+| **單字 4 分鐘：看圖說字** | 「你指圖、孩子說英文；說不出來你先說一次，他跟一次。不糾正發音。」 | `words[]` 8–10 個，每字附中文、KK、有圖就印小圖；家長用的「怎麼唸」用 KK 加一句中文提示（`phonicsSound`，如「/æ/ 像張大嘴說『欸』」需 Vega 寫一張對照表，約 40 個音） |
+| **句型 3 分鐘：你問我答** | 「你唸中文，孩子說英文；或你唸英文上半句，他接下半句。」 | `sentences[]` 六句中英對照；`videoScript[]` 四行對話標好「家長角」「孩子角」 |
+| **遊戲 3 分鐘** | 「選一個：」 | 從 2.6 的遊戲中挑一題印在這裡（找一找或圈字），或指向同課的遊戲學習單 |
+| **開口任務** | 「請孩子完成下面任務，做到就貼一張貼紙。」 | `talkTimePrompts[]` |
+| **給爸媽的小提醒** | — | `tip.zh`（46 課有）；沒有的課用該島的通用提醒（Vega 寫 12 段，一島一段） |
+| **今天做到了嗎** | 三格打勾：聽了、說了、玩了 | — |
+
+**可行性評估**：
+
+- **資料端：高。** 每課都有 `words`、`sentences`、`talkTimePrompts`；`focus`／`goal` 覆蓋 9 成以上，`tip` 只有 46 課，缺的用島級通用文字補，不會有空段落。
+- **內容端：中，取決於 Vega 的一次性投入。** 需要她寫三組固定文字：① 每個教案段落的「怎麼帶」指令（約 8 段，可直接改寫自 `/parents/companion` 與「低年級小孩學英文，家長怎麼陪？」那篇）；② 12 島的通用提醒各一段；③ 約 40 個 `phonicsSound` 的中文發音提示（L1–L4 用得到，L5 起可省略）。合計約半天的寫作。
+- **分級差異**：L1–L2 教案要用 2.4 的注音標中文、刪掉「句型你問我答」改成「跟著唸」；L7 起文法課（`focus` 是文法點）把「單字」段縮短、加「句型比一比」段（`sentences[]` 裡通常是肯定／否定／問句成對出現，程式可以依句首詞分組）。這些規則寫在腳本裡，不用人工分課。
+- **與部落格的關係**：每週的配套文章可以直接引用那週教案的內容，教案是「做」、文章是「為什麼這樣做」，兩者互連。
+
+**版面建議**：A4 直式一頁（兩面：正面流程、背面單字與句型表），標頭印島名與課名、右上角 QR 連到課程頁、頁尾印「下一課：{下一課課名}」製造回來的理由。
+
+### 2.8 著色頁 — 不建議第一版
+
+- 現有 897 張去背單字圖是彩色 PNG，不是線稿；用 Pillow 做邊緣偵測轉線稿效果參差，需要 Vega 人工挑選。建議等前三種跑順、看下載數據再決定要不要為每島挑 20 張請 AI 生線稿版。
+
+### 2.9 技術方案：怎麼從 missions.ts 自動產 PDF
+
+**建議：Python ＋ reportlab，建置時執行。**
+
+```
+scripts/gen_downloads.py
+  ├─ 讀 src/data/missions.ts  → 用 Node 一行把 MISSIONS 轉成 JSON（最穩）：
+  │     node -e "require('ts-node/register'); ..." 太重；
+  │     改用 npx tsx scripts/dump-missions.ts > .cache/missions.json（tsx 要新增為 devDependency，執行約 1 秒）
+  ├─ 讀 .cache/missions.json
+  ├─ 字型：Noto Sans TC（repo 內放一份 .otf，約 8MB；GitHub runner 沒有中文字型，不放就全是方塊）
+  ├─ 每課產：public/downloads/l{level}/m{id}-flashcards.pdf、m{id}-games.pdf（連連看類）、m{id}-parent-guide.pdf（教案）、m{id}-talk-cards.pdf
+  ├─ 每島產：public/downloads/l{level}/all-flashcards.pdf
+  └─ 寫 src/data/downloads.json（清單：路徑、標題、頁數、檔案大小、所屬課、上架日期）
+```
+
+- **為什麼不用 Node 產 PDF**：pdfkit／pdf-lib 處理中文字型與排版比 reportlab 麻煩，且 repo 內 Pillow 工具鏈已經成熟。只用 Node 做「TS → JSON」這一步，避免用正規表示式解析 16,000 行的 TS。
+- **為什麼建置時產而不是先產好 commit 進 repo**：240 課 × 3 種 ≈ 720 個 PDF，約 150–300 MB，commit 進 git 會讓 repo 膨脹，Cloudflare Pages 也有單檔 25 MB 與總檔數 20,000 的限制（檔數沒問題，大小要注意「整島單字卡」別超過 25 MB）。建置時產出 1–2 分鐘可接受。
+- **替代方案（如果建置時間介意）**：產好後上傳 R2（`adventure-audio` bucket 已有，或新開 `adventure-downloads`），網站只放連結。缺點是「排程露出」要自己管 R2 的檔名，建議第一版先放 `public/downloads/`，之後再搬。
+- **PDF 內嵌版權與來源**：每頁頁尾印「english.chparenting.com ｜ 冒險英語 ｜ 免費下載，請勿販售」，分享出去的 PDF 本身就是導流。
+
+---
+
+## 3. 「持續回來」的節奏設計
+
+### 3.1 每週固定上新：週四 00:10 一個「週包」
+
+- 一個週包＝「本週推薦課」的三份 PDF（單字卡、連連看類學習單、家長教案；對話卡第二階段加入）＋ 一篇配套文章（現有排程文章已是每週兩篇，週四那篇可以直接對應）。
+- **為什麼週四**：家長週末才有時間印、才會陪孩子做，週四上新給他們兩天看到通知。可改，見第 5 節。
+- **怎麼決定「本週推薦課」**：建一張時間表 `src/data/download-schedule.ts`，每週對應 12 級各一課（12 份），第 1 週 L1–L12 的 m1，第 2 週 m2…20 週走完一輪。這樣每個級數的家長每週都有新的，而不是「這週只有 L3 的家長有東西」。
+- **排程露出**：PDF 一次全產好，`downloads.json` 裡每份帶 `publishAt`；下載頁只列 `publishAt <= NEXT_PUBLIC_BUILD_DATE` 的，sitemap 同樣過濾。`scheduled-publish.yml` 的判斷多一行：`grep "publishAt: \"$TODAY\"" src/data/download-schedule.ts`，有到期就建置。這與部落格排程完全同一套機制。
+- **為什麼不一次全開放**：全開放只有一次流量；分週開放才會有「每週回來」的理由，也讓 Google 看到持續更新。但「已經學到 L5 的孩子，L5 的卡還沒上」會被家長抱怨，所以折衷：**依孩子目前所在的課，過關頁永遠可印「這一課」的三份**（不受排程限制，因為網址不在公開下載頁、也不進 sitemap）；公開下載頁與 SEO 落地頁才照週排程。
+
+### 3.2 依孩子級數推送
+
+- 本機已有 `loadProgress()`、`currentIsland()`（`src/lib/missionProgress.ts`）與多孩子檔案（`src/lib/kids.ts`）。下載總覽頁第一區塊「給 {孩子名} 的本週素材」：讀 active kid 的 island，顯示該島本週上新的三份；沒有進度的訪客顯示 L1。
+- `/parents` 的 `SUPPLY` 卡片加「本週下載」，副標動態寫「{島名}・第 X 課 單字卡已上新」。
+- 過關頁 `MissionComplete.tsx`：在 `parentPost` 旁加「🖨 印這課的單字卡」，點了直接開 PDF。這是「下載」最自然的時機（孩子剛過關、家長在旁邊）。
+
+### 3.3 下載頁顯示「本週新上」與 SEO 結構
+
+```
+/downloads                         總覽：本週新上（NEW 標）、依島分類、依種類分類
+/downloads/l3-market-street        島頁：這島 20 課 × 3 種，已上架的可下載、未上架的顯示「X 月 X 日上新」
+/downloads/l3-market-street/m5-flashcards      單份素材的獨立頁（SEO 落地頁）
+```
+
+- **每份素材一個獨立頁**：`title` 格式「{課名中文} 英文單字卡 PDF 免費下載｜{島名} 第 {n} 課｜冒險英語」，`description` 寫出這課的 8 個單字（Google 會拿去配「cat 單字卡」這類長尾字）。頁面放 PDF 第一頁的預覽圖（建置時用 pdf2image 或 reportlab 另畫一張 PNG，1200×630 也可兼 OG 圖）、單字列表（HTML 文字，不只圖）、下載按鈕、「這課在網站上怎麼玩」連到課程頁、同島其他素材。
+- **結構化資料**：每頁加 `DigitalDocument` 或 `LearningResource` JSON-LD（`educationalLevel`、`learningResourceType: "worksheet"`），部落格那套 metadata 寫法可以照抄。
+- **「未上架」頁面策略**：未到 `publishAt` 的素材頁**不產生**（`generateStaticParams` 過濾），避免 Google 索引空頁。島頁上只顯示「即將上新」文字，不給連結。
+- **sitemap**：`sitemap.ts` 加一段跑 `downloads.json`，`lastModified` 用 `publishAt`，`changeFrequency: 'weekly'`。
+- **下載頁的 `_headers`**：
+
+  ```
+  /downloads/*.pdf
+    Cache-Control: public, max-age=604800
+    Content-Disposition: inline
+  ```
+  用 `inline` 讓手機點了直接預覽，再由瀏覽器分享或列印；家長多數用手機看、再 AirPrint 或傳到電腦。
+
+### 3.4 Email／LINE 提醒的可行性
+
+| 方案 | 可行性 | 成本 | 說明 |
+|---|---|---|---|
+| **LINE 官方帳號 ＋ 每週一則圖文訊息** | 高，**建議第一步** | 免費方案每月 200 則訊息（好友數 200 以下免費；超過要付費方案）；人工發送 | 台灣家長最有效。網站放「加 LINE 每週收單字卡」QR；每週四 Vega 手動發一則，內容就是週包頁的連結。不需要寫程式，但訊息額度跟好友數綁定，要看成長速度決定升級。 |
+| **LINE Messaging API 自動推播** | 中 | 需要一個 Cloudflare Worker ＋ 排程，好友 ID 存 Supabase | 等好友數超過人工發送能負荷再做。 |
+| **Email 電子報** | 中 | 現有 Supabase Auth 已收 Email（登入用），但**沒有行銷同意**，不能直接拿來發電子報 | 要另外加「訂閱每週單字卡」勾選框，存 `ae_subscribers` 表；寄送用 Cloudflare Email Service（repo 有 cloudflare-email-service skill 可參考）或 Resend 免費額度 3,000 封/月。每週四由 GitHub Actions 排程觸發一個 Worker 寄出。工作量約 2 天。 |
+| **瀏覽器推播（Web Push）** | 低 | 已有 `sw.js`／PWA，但 iOS 家長裝 PWA 的比例低 | 不建議。 |
+
+建議順序：LINE 官方帳號人工發（第一週就能做）→ Email 訂閱（第二階段，自動化）→ LINE API（好友過 200 再評估）。
+
+### 3.5 讓家長「回來」的其他小機制
+
+- **下載頁顯示「下週預告」**：下週要上的課名與單字，製造期待。
+- **收集進度**：每島 20 課的貼紙表讓家長有理由每週回來印下一張貼紙（2.5）。
+- **社群素材**：每週四同一天在 FB／IG 發「本週單字卡」貼文，圖就用 PDF 預覽圖。這與現有 `social-post` 流程可以合併。
+
+---
+
+## 4. 流量與轉換的量測
+
+### 4.1 事件設計
+
+在 `src/lib/analytics.ts`：
+
+1. `EventKind` 加 `'download'`。
+2. 新增 `trackPublic(e)`：**不檢查 `hasConsent()`**、只帶 `device_id`、`kind`、`level`、`mission`、`item`、`meta`，寫入新表 `ae_public_events`（避免污染研究資料表 `ae_events`，也避免同意書範圍問題）。隱私頁 `/privacy` 要補一句「下載行為會匿名記錄以統計受歡迎的素材」。
+
+事件：
+
+| kind | step | item | meta | 觸發點 |
+|---|---|---|---|---|
+| `download` | `view` | `l3/m5-flashcards` | `{ from: 'downloads-page' \| 'mission-complete' \| 'parents' \| 'blog' }` | 開啟素材獨立頁 |
+| `download` | `file` | 同上 | `{ from, week: '2026-W51' }` | 點下載按鈕 |
+| `download` | `week-hub` | `2026-W51` | – | 開啟本週週包頁 |
+
+### 4.2 回訪定義與 SQL
+
+- **週回訪率**：某週有 `download/file` 的 `device_id`，在下一週又有任何 `download` 事件的比例。
+- **素材→學習轉換**：有 `download/file` 的 `device_id`，7 天內有 `lesson_start`（`ae_events`，需同意）的比例。這一項只能看有同意的子集，寫報表時要註明。
+- **來源拆解**：`meta.from` 看下載是從過關頁、家長頁、部落格還是 Google 直接進來（Google 直進會沒有 `from`，用 `document.referrer` 補 `meta.ref`）。
+
+```sql
+-- 每週下載數與不重複裝置數
+select date_trunc('week', created_at) w, count(*) files, count(distinct device_id) devices
+from ae_public_events where kind='download' and step='file' group by 1 order by 1;
+
+-- 週回訪：上週下載過、本週又回來
+with wk as (
+  select distinct device_id, date_trunc('week', created_at) w
+  from ae_public_events where kind='download')
+select a.w, count(*) returned
+from wk a join wk b on a.device_id=b.device_id and b.w = a.w + interval '1 week'
+group by 1 order by 1;
+```
+
+### 4.3 搜尋端
+
+Google Search Console 替 `/downloads/` 路徑建一個篩選器，每月看曝光與點擊；目標是三個月內看到「學習單」「單字卡」相關查詢進入前 20 名。另外 Cloudflare Pages 的 Web Analytics 可看 PDF 檔的請求數，跟 `download/file` 事件交叉驗證（PDF 直接被分享出去的下載不會有事件，兩者的差就是「口碑外溢」）。
+
+---
+
+## 5. 實作順序、要改的檔案、工作量、待決事項
+
+### 5.1 第一版（MVP）：約 4–5 個工作天
+
+| 步 | 做什麼 | 檔案 | 預估 |
+|---|---|---|---|
+| 1 | TS → JSON：`npm i -D tsx`；`scripts/dump-missions.ts` 用 tsx 把 `MISSIONS`、`COURSES` 輸出到 `.cache/missions.json`；`package.json` 加 `"predownloads"` 與 `"downloads"` script，`build` 前串接 | `scripts/dump-missions.ts`、`package.json`、`.gitignore`（加 `.cache/`、`public/downloads/`） | 0.5 天 |
+| 2 | PDF 產生器：`scripts/gen_downloads.py`，第一版三種：單字卡、連連看類學習單（英中連連看、圈字、找一找、填空圈選、拼拼看五個題型函式＋答案頁）、家長教案；放字型 `scripts/fonts/NotoSansTC-Regular.otf`、`-Bold.otf`；輸出 `public/downloads/...` 與 `src/data/downloads.json` | `scripts/gen_downloads.py`、`scripts/fonts/`、`scripts/requirements.txt` | 2.5 天（遊戲題型與教案版型來回最花時間） |
+| 2b | 教案固定文字：Vega 寫 8 段帶法、12 段島級提醒、約 40 個發音中文提示，存成資料檔讓腳本套用 | `src/data/parent-guide-text.ts`（或 `scripts/parent_guide_text.json`） | Vega 半天 |
+| 3 | 排程表：`src/data/download-schedule.ts`，20 週 × 12 級；`publishAt` 從 Vega 決定的起始週四開始 | `src/data/download-schedule.ts` | 0.25 天 |
+| 4 | 頁面：`/downloads`、`/downloads/[course]`、`/downloads/[course]/[item]`，以 `downloads.json` ＋ 排程過濾產生；加 metadata、JSON-LD、預覽圖 | `src/app/downloads/page.tsx`、`src/app/downloads/[course]/page.tsx`、`src/app/downloads/[course]/[item]/page.tsx`、`src/lib/downloads.ts`（讀清單、過濾、找孩子級數） | 1 天 |
+| 5 | 導流入口：`/parents` 的 `SUPPLY` 加卡；`MissionComplete.tsx` 加「印這課的單字卡」；`Footer.tsx` 加連結 | `src/app/parents/page.tsx`、`src/components/mission/MissionComplete.tsx`、`src/components/Footer.tsx` | 0.25 天 |
+| 6 | 量測：`analytics.ts` 加 `trackPublic` 與 `'download'`；Supabase 新表 SQL；`/privacy` 補說明 | `src/lib/analytics.ts`、`scripts/supabase-ae-public-events.sql`、`src/app/privacy/page.tsx` | 0.25 天 |
+| 7 | 建置與排程：兩個 workflow 加 `setup-python` ＋ `pip install -r scripts/requirements.txt` ＋ `npm run downloads`；`scheduled-publish.yml` 的到期判斷加 `download-schedule.ts`；`sitemap.ts` 加下載頁；`_headers` 加 PDF 規則 | `.github/workflows/deploy.yml`、`.github/workflows/scheduled-publish.yml`、`src/app/sitemap.ts`、`public/_headers` | 0.25 天 |
+
+注意：`MissionComplete.tsx` 今天另一個 session 剛改過練習體驗，步驟 5 的改動要等那邊穩定後再做，且只加一個連結區塊。
+
+### 5.2 第二階段（MVP 上線兩週後，看數據再排）
+
+- 親子對話卡（2.3）：版型 0.5 天，接進既有流程 0.25 天。
+- 連連看類進階題型（2.6 的單字迷宮、句子重組、英圖連連看）：各 0.25–0.5 天。
+- 注音單字表（2.4）：擴 `gen_zhuyin.py` 到 `words`／`sentences` 0.5 天，校對破音字由 Vega 看 `zhuyin-review.md`，版型 0.5 天。
+- 進度貼紙表與證書（2.5）：0.5 天。
+- Email 訂閱（3.4）：訂閱表單＋Supabase 表＋Cloudflare Email Service Worker＋每週排程，約 2 天。
+- 每週 FB／IG 貼文自動產圖：用 PDF 預覽圖，0.5 天。
+
+### 5.3 風險與限制
+
+- **建置時間**：目前 Next 建置約數分鐘；加 720 個 PDF 預估多 1–2 分鐘。超過可改成只在 `download-schedule.ts` 或 `missions.ts` 有變動時才重產（用 hash 快取進 GitHub Actions cache）。
+- **Cloudflare Pages 檔案限制**：單檔 25 MB，整島單字卡 PDF 要壓圖（PNG 轉 JPEG 85%，長邊 600px）。
+- **字型授權**：Noto Sans TC 是 SIL Open Font License，可內嵌 PDF 與商用，沒問題。
+- **emoji 在 PDF**：reportlab 不會畫彩色 emoji。沒有 `public/words/` 圖的單字（約 1/3），學習單要有替代設計（彩色首字母圓標或留白讓孩子自己畫），這也是個「親子互動」賣點。
+- **內容正確性**：PDF 把 missions.ts 的錯字放大印出來給家長，上線前至少看完 L1–L3 的輸出。既有 `scripts/audit-content.ts` 可以先跑一次。
+
+### 5.4 需要 Vega 決定的事項
+
+1. **下載要不要登入？** 建議不用：免登入才有 SEO 與分享外溢；「個人化證書」與「整島合集」留給登入用戶當誘因。
+2. **每週上新的星期幾與第一個上新日？** 建議週四，第一週選 MVP 上線後的第一個週四。
+3. **PDF 的美術方向**：跟網站一樣的羊皮紙＋木牌風（可重用 `public/images/ui/`），還是乾淨的白底印刷風（省墨、家長更願意印）？建議白底、只在標頭用島嶼色，單字圖彩色。
+4. **要不要在 PDF 印 QR Code** 連回那一課的網頁？（reportlab 內建 QR，零成本，建議要。）
+5. **LINE 官方帳號**：現在有沒有？要不要以冒險英語名義開一個，還是用 chparenting 既有帳號？
+6. **Email 訂閱要不要做**、用 Cloudflare Email Service 還是 Resend？
+7. **隱私頁要補匿名下載統計的說明**，文字由 Vega 定稿。
+8. **「本週推薦課」是 12 級同步各一課**（本文建議），還是只推低年級 L1–L4（流量主力）？
+9. **教案的固定文字由誰寫、什麼時候寫？** 腳本做好前就要有初稿，建議 Vega 先寫 L1 一課的完整教案當範本，再抽成固定句型。
+10. **連連看類第一版要收哪幾個題型？** 建議英中連連看、圈出正確的字、找一找三個必有，填空圈選與拼拼看 L3 起才出。
+
+---
+
+## 附錄 A：PDF 版面草稿（文字示意）
+
+```
+┌──────────────── 單字卡 A4 直式（2×4，對摺雙面）────────────────┐
+│ [島色標頭] 市場街・第 5 課  Colors Everywhere   english.chparenting.com │
+│ ┌────────┬────────┐                                                  │
+│ │  [圖]  │  [圖]  │   正面：圖 + 英文                                  │
+│ │  red   │  blue  │                                                  │
+│ ├────────┼────────┤                                                  │
+│ │  紅色   │  藍色   │   背面（翻頁後對齊）：中文 + KK + 例句             │
+│ │ [rɛd]  │ [blu]  │                                                  │
+│ │ It's red. 它是紅色的。                                              │
+│ └────────┴────────┘                                                  │
+│ 頁尾：冒險英語 免費素材・請勿販售・[QR 連回課程頁]                      │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────── 學習單 A4 直式 ────────────────┐
+│ 標頭：島名・課名・日期＿＿  姓名＿＿                     │
+│ ① 看圖寫字：[圖] r _ d   [圖] b l _ _  （L1–L4 虛線描寫）│
+│ ② 連連看：red ─── 藍色 / blue ─── 紅色 …               │
+│ ③ 句子填空：The apple is ____.（紅色）                   │
+│ ④ 給爸媽的一句話：{tip.zh}                              │
+│ 頁尾：角色小圖 + QR                                      │
+└─────────────────────────────────────────────────────────┘
+```
+
+## 附錄 B：`downloads.json` 一筆的樣子
+
+```json
+{
+  "id": "l3-market-street/m5-flashcards",
+  "kind": "flashcards",
+  "level": 3, "mission": 5,
+  "courseSlug": "l3-market-street",
+  "title": "Colors Everywhere 顏色單字卡",
+  "words": ["red", "blue", "yellow", "green", "black", "white", "pink", "purple"],
+  "file": "/downloads/l3-market-street/m5-flashcards.pdf",
+  "preview": "/downloads/l3-market-street/m5-flashcards.png",
+  "pages": 2, "bytes": 412833,
+  "publishAt": "2027-01-28"
+}
+```
