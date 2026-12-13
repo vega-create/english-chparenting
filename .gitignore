@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# 下載素材（建置時由 scripts/gen_downloads.py 產生）
+/.cache/
+/public/downloads/
