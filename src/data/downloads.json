@@ -14,6 +14,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l1/m1-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 1,
+"path": "/downloads/l1/m1-flashcards-large.pdf",
+"pages": 16,
+"bytes": 860798,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m1-homework",
+"kind": "homework",
+"level": 1,
+"mission": 1,
+"path": "/downloads/l1/m1-homework.pdf",
+"pages": 1,
+"bytes": 45897,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l1/m2-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -24,6 +48,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l1/m2-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 2,
+"path": "/downloads/l1/m2-flashcards-large.pdf",
+"pages": 8,
+"bytes": 292280,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m2-homework",
+"kind": "homework",
+"level": 1,
+"mission": 2,
+"path": "/downloads/l1/m2-homework.pdf",
+"pages": 1,
+"bytes": 53887,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l1/m3-lesson-plan",
@@ -38,6 +86,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l1/m3-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 3,
+"path": "/downloads/l1/m3-flashcards-large.pdf",
+"pages": 8,
+"bytes": 387452,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m3-homework",
+"kind": "homework",
+"level": 1,
+"mission": 3,
+"path": "/downloads/l1/m3-homework.pdf",
+"pages": 1,
+"bytes": 52680,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l1/m4-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -48,6 +120,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l1/m4-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 4,
+"path": "/downloads/l1/m4-flashcards-large.pdf",
+"pages": 8,
+"bytes": 444601,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m4-homework",
+"kind": "homework",
+"level": 1,
+"mission": 4,
+"path": "/downloads/l1/m4-homework.pdf",
+"pages": 1,
+"bytes": 53444,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l1/m5-lesson-plan",
@@ -62,6 +158,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l1/m5-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 5,
+"path": "/downloads/l1/m5-flashcards-large.pdf",
+"pages": 8,
+"bytes": 330008,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m5-homework",
+"kind": "homework",
+"level": 1,
+"mission": 5,
+"path": "/downloads/l1/m5-homework.pdf",
+"pages": 1,
+"bytes": 54230,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l1/m6-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -72,6 +192,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l1/m6-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 6,
+"path": "/downloads/l1/m6-flashcards-large.pdf",
+"pages": 8,
+"bytes": 457076,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m6-homework",
+"kind": "homework",
+"level": 1,
+"mission": 6,
+"path": "/downloads/l1/m6-homework.pdf",
+"pages": 1,
+"bytes": 53946,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l1/m7-lesson-plan",
@@ -86,6 +230,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l1/m7-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 7,
+"path": "/downloads/l1/m7-flashcards-large.pdf",
+"pages": 8,
+"bytes": 377404,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m7-homework",
+"kind": "homework",
+"level": 1,
+"mission": 7,
+"path": "/downloads/l1/m7-homework.pdf",
+"pages": 1,
+"bytes": 53320,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l1/m8-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -96,6 +264,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l1/m8-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 8,
+"path": "/downloads/l1/m8-flashcards-large.pdf",
+"pages": 8,
+"bytes": 481007,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m8-homework",
+"kind": "homework",
+"level": 1,
+"mission": 8,
+"path": "/downloads/l1/m8-homework.pdf",
+"pages": 1,
+"bytes": 54285,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l1/m9-lesson-plan",
@@ -110,6 +302,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l1/m9-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 9,
+"path": "/downloads/l1/m9-flashcards-large.pdf",
+"pages": 4,
+"bytes": 276481,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m9-homework",
+"kind": "homework",
+"level": 1,
+"mission": 9,
+"path": "/downloads/l1/m9-homework.pdf",
+"pages": 1,
+"bytes": 53751,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l1/m10-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -120,6 +336,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l1/m10-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 10,
+"path": "/downloads/l1/m10-flashcards-large.pdf",
+"pages": 8,
+"bytes": 539614,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m10-homework",
+"kind": "homework",
+"level": 1,
+"mission": 10,
+"path": "/downloads/l1/m10-homework.pdf",
+"pages": 1,
+"bytes": 54220,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l1/m11-lesson-plan",
@@ -134,6 +374,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l1/m11-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 11,
+"path": "/downloads/l1/m11-flashcards-large.pdf",
+"pages": 8,
+"bytes": 392876,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m11-homework",
+"kind": "homework",
+"level": 1,
+"mission": 11,
+"path": "/downloads/l1/m11-homework.pdf",
+"pages": 1,
+"bytes": 54034,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l1/m12-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -144,6 +408,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l1/m12-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 12,
+"path": "/downloads/l1/m12-flashcards-large.pdf",
+"pages": 8,
+"bytes": 368532,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m12-homework",
+"kind": "homework",
+"level": 1,
+"mission": 12,
+"path": "/downloads/l1/m12-homework.pdf",
+"pages": 1,
+"bytes": 54199,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l1/m13-lesson-plan",
@@ -158,6 +446,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l1/m13-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 13,
+"path": "/downloads/l1/m13-flashcards-large.pdf",
+"pages": 20,
+"bytes": 94098,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m13-homework",
+"kind": "homework",
+"level": 1,
+"mission": 13,
+"path": "/downloads/l1/m13-homework.pdf",
+"pages": 1,
+"bytes": 53557,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l1/m14-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -168,6 +480,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l1/m14-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 14,
+"path": "/downloads/l1/m14-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1142638,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m14-homework",
+"kind": "homework",
+"level": 1,
+"mission": 14,
+"path": "/downloads/l1/m14-homework.pdf",
+"pages": 1,
+"bytes": 55408,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l1/m15-lesson-plan",
@@ -182,6 +518,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l1/m15-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 15,
+"path": "/downloads/l1/m15-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1110179,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m15-homework",
+"kind": "homework",
+"level": 1,
+"mission": 15,
+"path": "/downloads/l1/m15-homework.pdf",
+"pages": 1,
+"bytes": 57915,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l1/m16-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -192,6 +552,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l1/m16-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 16,
+"path": "/downloads/l1/m16-flashcards-large.pdf",
+"pages": 20,
+"bytes": 286735,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m16-homework",
+"kind": "homework",
+"level": 1,
+"mission": 16,
+"path": "/downloads/l1/m16-homework.pdf",
+"pages": 1,
+"bytes": 56349,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l1/m17-lesson-plan",
@@ -206,6 +590,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l1/m17-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 17,
+"path": "/downloads/l1/m17-flashcards-large.pdf",
+"pages": 20,
+"bytes": 577393,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m17-homework",
+"kind": "homework",
+"level": 1,
+"mission": 17,
+"path": "/downloads/l1/m17-homework.pdf",
+"pages": 1,
+"bytes": 53668,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l1/m18-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -216,6 +624,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l1/m18-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 18,
+"path": "/downloads/l1/m18-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1016917,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m18-homework",
+"kind": "homework",
+"level": 1,
+"mission": 18,
+"path": "/downloads/l1/m18-homework.pdf",
+"pages": 1,
+"bytes": 57436,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l1/m19-lesson-plan",
@@ -230,6 +662,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l1/m19-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 19,
+"path": "/downloads/l1/m19-flashcards-large.pdf",
+"pages": 20,
+"bytes": 612192,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m19-homework",
+"kind": "homework",
+"level": 1,
+"mission": 19,
+"path": "/downloads/l1/m19-homework.pdf",
+"pages": 1,
+"bytes": 55472,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l1/m20-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -240,6 +696,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l1/m20-flashcards-large",
+"kind": "flashcards-large",
+"level": 1,
+"mission": 20,
+"path": "/downloads/l1/m20-flashcards-large.pdf",
+"pages": 20,
+"bytes": 511918,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l1/m20-homework",
+"kind": "homework",
+"level": 1,
+"mission": 20,
+"path": "/downloads/l1/m20-homework.pdf",
+"pages": 1,
+"bytes": 57582,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l2/m1-lesson-plan",
@@ -254,6 +734,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l2/m1-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 1,
+"path": "/downloads/l2/m1-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1073853,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m1-homework",
+"kind": "homework",
+"level": 2,
+"mission": 1,
+"path": "/downloads/l2/m1-homework.pdf",
+"pages": 1,
+"bytes": 59488,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l2/m2-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -264,6 +768,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l2/m2-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 2,
+"path": "/downloads/l2/m2-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1068153,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m2-homework",
+"kind": "homework",
+"level": 2,
+"mission": 2,
+"path": "/downloads/l2/m2-homework.pdf",
+"pages": 1,
+"bytes": 56514,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l2/m3-lesson-plan",
@@ -278,6 +806,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l2/m3-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 3,
+"path": "/downloads/l2/m3-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1107175,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m3-homework",
+"kind": "homework",
+"level": 2,
+"mission": 3,
+"path": "/downloads/l2/m3-homework.pdf",
+"pages": 1,
+"bytes": 56403,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l2/m4-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -288,6 +840,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l2/m4-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 4,
+"path": "/downloads/l2/m4-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1055755,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m4-homework",
+"kind": "homework",
+"level": 2,
+"mission": 4,
+"path": "/downloads/l2/m4-homework.pdf",
+"pages": 1,
+"bytes": 55607,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l2/m5-lesson-plan",
@@ -302,6 +878,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l2/m5-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 5,
+"path": "/downloads/l2/m5-flashcards-large.pdf",
+"pages": 20,
+"bytes": 997436,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m5-homework",
+"kind": "homework",
+"level": 2,
+"mission": 5,
+"path": "/downloads/l2/m5-homework.pdf",
+"pages": 1,
+"bytes": 56433,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l2/m6-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -312,6 +912,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l2/m6-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 6,
+"path": "/downloads/l2/m6-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1070087,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m6-homework",
+"kind": "homework",
+"level": 2,
+"mission": 6,
+"path": "/downloads/l2/m6-homework.pdf",
+"pages": 1,
+"bytes": 56477,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l2/m7-lesson-plan",
@@ -326,6 +950,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l2/m7-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 7,
+"path": "/downloads/l2/m7-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1374335,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m7-homework",
+"kind": "homework",
+"level": 2,
+"mission": 7,
+"path": "/downloads/l2/m7-homework.pdf",
+"pages": 1,
+"bytes": 56237,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l2/m8-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -336,6 +984,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l2/m8-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 8,
+"path": "/downloads/l2/m8-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1201428,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m8-homework",
+"kind": "homework",
+"level": 2,
+"mission": 8,
+"path": "/downloads/l2/m8-homework.pdf",
+"pages": 1,
+"bytes": 56222,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l2/m9-lesson-plan",
@@ -350,6 +1022,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l2/m9-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 9,
+"path": "/downloads/l2/m9-flashcards-large.pdf",
+"pages": 20,
+"bytes": 942062,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m9-homework",
+"kind": "homework",
+"level": 2,
+"mission": 9,
+"path": "/downloads/l2/m9-homework.pdf",
+"pages": 1,
+"bytes": 56291,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l2/m10-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -360,6 +1056,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l2/m10-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 10,
+"path": "/downloads/l2/m10-flashcards-large.pdf",
+"pages": 20,
+"bytes": 941461,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m10-homework",
+"kind": "homework",
+"level": 2,
+"mission": 10,
+"path": "/downloads/l2/m10-homework.pdf",
+"pages": 1,
+"bytes": 57237,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l2/m11-lesson-plan",
@@ -374,6 +1094,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l2/m11-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 11,
+"path": "/downloads/l2/m11-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1299405,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m11-homework",
+"kind": "homework",
+"level": 2,
+"mission": 11,
+"path": "/downloads/l2/m11-homework.pdf",
+"pages": 1,
+"bytes": 54418,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l2/m12-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -384,6 +1128,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l2/m12-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 12,
+"path": "/downloads/l2/m12-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1262478,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m12-homework",
+"kind": "homework",
+"level": 2,
+"mission": 12,
+"path": "/downloads/l2/m12-homework.pdf",
+"pages": 1,
+"bytes": 56171,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l2/m13-lesson-plan",
@@ -398,6 +1166,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l2/m13-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 13,
+"path": "/downloads/l2/m13-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1039774,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m13-homework",
+"kind": "homework",
+"level": 2,
+"mission": 13,
+"path": "/downloads/l2/m13-homework.pdf",
+"pages": 1,
+"bytes": 56401,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l2/m14-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -408,6 +1200,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l2/m14-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 14,
+"path": "/downloads/l2/m14-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1310040,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m14-homework",
+"kind": "homework",
+"level": 2,
+"mission": 14,
+"path": "/downloads/l2/m14-homework.pdf",
+"pages": 1,
+"bytes": 55612,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l2/m15-lesson-plan",
@@ -422,6 +1238,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l2/m15-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 15,
+"path": "/downloads/l2/m15-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1326830,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m15-homework",
+"kind": "homework",
+"level": 2,
+"mission": 15,
+"path": "/downloads/l2/m15-homework.pdf",
+"pages": 1,
+"bytes": 57342,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l2/m16-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -432,6 +1272,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l2/m16-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 16,
+"path": "/downloads/l2/m16-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1304914,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m16-homework",
+"kind": "homework",
+"level": 2,
+"mission": 16,
+"path": "/downloads/l2/m16-homework.pdf",
+"pages": 1,
+"bytes": 59913,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l2/m17-lesson-plan",
@@ -446,6 +1310,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l2/m17-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 17,
+"path": "/downloads/l2/m17-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1354212,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m17-homework",
+"kind": "homework",
+"level": 2,
+"mission": 17,
+"path": "/downloads/l2/m17-homework.pdf",
+"pages": 1,
+"bytes": 57965,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l2/m18-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -456,6 +1344,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l2/m18-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 18,
+"path": "/downloads/l2/m18-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1012389,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m18-homework",
+"kind": "homework",
+"level": 2,
+"mission": 18,
+"path": "/downloads/l2/m18-homework.pdf",
+"pages": 1,
+"bytes": 55534,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l2/m19-lesson-plan",
@@ -470,6 +1382,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l2/m19-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 19,
+"path": "/downloads/l2/m19-flashcards-large.pdf",
+"pages": 20,
+"bytes": 102808,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m19-homework",
+"kind": "homework",
+"level": 2,
+"mission": 19,
+"path": "/downloads/l2/m19-homework.pdf",
+"pages": 1,
+"bytes": 60938,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l2/m20-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -480,6 +1416,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l2/m20-flashcards-large",
+"kind": "flashcards-large",
+"level": 2,
+"mission": 20,
+"path": "/downloads/l2/m20-flashcards-large.pdf",
+"pages": 20,
+"bytes": 886311,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l2/m20-homework",
+"kind": "homework",
+"level": 2,
+"mission": 20,
+"path": "/downloads/l2/m20-homework.pdf",
+"pages": 1,
+"bytes": 62623,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l3/m1-lesson-plan",
@@ -494,6 +1454,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l3/m1-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 1,
+"path": "/downloads/l3/m1-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1316887,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m1-homework",
+"kind": "homework",
+"level": 3,
+"mission": 1,
+"path": "/downloads/l3/m1-homework.pdf",
+"pages": 1,
+"bytes": 57205,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l3/m2-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -504,6 +1488,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l3/m2-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 2,
+"path": "/downloads/l3/m2-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1054557,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m2-homework",
+"kind": "homework",
+"level": 3,
+"mission": 2,
+"path": "/downloads/l3/m2-homework.pdf",
+"pages": 1,
+"bytes": 55973,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l3/m3-lesson-plan",
@@ -518,6 +1526,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l3/m3-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 3,
+"path": "/downloads/l3/m3-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1011977,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m3-homework",
+"kind": "homework",
+"level": 3,
+"mission": 3,
+"path": "/downloads/l3/m3-homework.pdf",
+"pages": 1,
+"bytes": 55048,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l3/m4-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -528,6 +1560,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l3/m4-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 4,
+"path": "/downloads/l3/m4-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1194255,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m4-homework",
+"kind": "homework",
+"level": 3,
+"mission": 4,
+"path": "/downloads/l3/m4-homework.pdf",
+"pages": 1,
+"bytes": 54053,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l3/m5-lesson-plan",
@@ -542,6 +1598,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l3/m5-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 5,
+"path": "/downloads/l3/m5-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1031694,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m5-homework",
+"kind": "homework",
+"level": 3,
+"mission": 5,
+"path": "/downloads/l3/m5-homework.pdf",
+"pages": 1,
+"bytes": 56910,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l3/m6-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -552,6 +1632,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l3/m6-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 6,
+"path": "/downloads/l3/m6-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1074401,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m6-homework",
+"kind": "homework",
+"level": 3,
+"mission": 6,
+"path": "/downloads/l3/m6-homework.pdf",
+"pages": 1,
+"bytes": 57466,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l3/m7-lesson-plan",
@@ -566,6 +1670,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l3/m7-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 7,
+"path": "/downloads/l3/m7-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1188683,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m7-homework",
+"kind": "homework",
+"level": 3,
+"mission": 7,
+"path": "/downloads/l3/m7-homework.pdf",
+"pages": 1,
+"bytes": 60542,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l3/m8-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -576,6 +1704,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l3/m8-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 8,
+"path": "/downloads/l3/m8-flashcards-large.pdf",
+"pages": 20,
+"bytes": 394884,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m8-homework",
+"kind": "homework",
+"level": 3,
+"mission": 8,
+"path": "/downloads/l3/m8-homework.pdf",
+"pages": 1,
+"bytes": 57182,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l3/m9-lesson-plan",
@@ -590,6 +1742,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l3/m9-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 9,
+"path": "/downloads/l3/m9-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1279383,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m9-homework",
+"kind": "homework",
+"level": 3,
+"mission": 9,
+"path": "/downloads/l3/m9-homework.pdf",
+"pages": 1,
+"bytes": 60605,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l3/m10-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -600,6 +1776,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l3/m10-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 10,
+"path": "/downloads/l3/m10-flashcards-large.pdf",
+"pages": 20,
+"bytes": 727474,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m10-homework",
+"kind": "homework",
+"level": 3,
+"mission": 10,
+"path": "/downloads/l3/m10-homework.pdf",
+"pages": 1,
+"bytes": 60207,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l3/m11-lesson-plan",
@@ -614,6 +1814,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l3/m11-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 11,
+"path": "/downloads/l3/m11-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1130734,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m11-homework",
+"kind": "homework",
+"level": 3,
+"mission": 11,
+"path": "/downloads/l3/m11-homework.pdf",
+"pages": 1,
+"bytes": 57194,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l3/m12-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -624,6 +1848,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l3/m12-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 12,
+"path": "/downloads/l3/m12-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1284758,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m12-homework",
+"kind": "homework",
+"level": 3,
+"mission": 12,
+"path": "/downloads/l3/m12-homework.pdf",
+"pages": 1,
+"bytes": 57245,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l3/m13-lesson-plan",
@@ -638,6 +1886,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l3/m13-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 13,
+"path": "/downloads/l3/m13-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1325613,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m13-homework",
+"kind": "homework",
+"level": 3,
+"mission": 13,
+"path": "/downloads/l3/m13-homework.pdf",
+"pages": 1,
+"bytes": 60423,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l3/m14-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -648,6 +1920,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l3/m14-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 14,
+"path": "/downloads/l3/m14-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1209580,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m14-homework",
+"kind": "homework",
+"level": 3,
+"mission": 14,
+"path": "/downloads/l3/m14-homework.pdf",
+"pages": 1,
+"bytes": 56522,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l3/m15-lesson-plan",
@@ -662,6 +1958,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l3/m15-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 15,
+"path": "/downloads/l3/m15-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1381475,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m15-homework",
+"kind": "homework",
+"level": 3,
+"mission": 15,
+"path": "/downloads/l3/m15-homework.pdf",
+"pages": 1,
+"bytes": 60638,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l3/m16-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -672,6 +1992,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l3/m16-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 16,
+"path": "/downloads/l3/m16-flashcards-large.pdf",
+"pages": 20,
+"bytes": 669601,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m16-homework",
+"kind": "homework",
+"level": 3,
+"mission": 16,
+"path": "/downloads/l3/m16-homework.pdf",
+"pages": 1,
+"bytes": 60658,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l3/m17-lesson-plan",
@@ -686,6 +2030,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l3/m17-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 17,
+"path": "/downloads/l3/m17-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1368337,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m17-homework",
+"kind": "homework",
+"level": 3,
+"mission": 17,
+"path": "/downloads/l3/m17-homework.pdf",
+"pages": 1,
+"bytes": 55951,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l3/m18-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -696,6 +2064,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l3/m18-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 18,
+"path": "/downloads/l3/m18-flashcards-large.pdf",
+"pages": 20,
+"bytes": 949893,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m18-homework",
+"kind": "homework",
+"level": 3,
+"mission": 18,
+"path": "/downloads/l3/m18-homework.pdf",
+"pages": 1,
+"bytes": 54860,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l3/m19-lesson-plan",
@@ -710,6 +2102,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l3/m19-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 19,
+"path": "/downloads/l3/m19-flashcards-large.pdf",
+"pages": 20,
+"bytes": 977197,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m19-homework",
+"kind": "homework",
+"level": 3,
+"mission": 19,
+"path": "/downloads/l3/m19-homework.pdf",
+"pages": 1,
+"bytes": 58136,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l3/m20-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -720,6 +2136,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l3/m20-flashcards-large",
+"kind": "flashcards-large",
+"level": 3,
+"mission": 20,
+"path": "/downloads/l3/m20-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1156781,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l3/m20-homework",
+"kind": "homework",
+"level": 3,
+"mission": 20,
+"path": "/downloads/l3/m20-homework.pdf",
+"pages": 1,
+"bytes": 64580,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l4/m1-lesson-plan",
@@ -734,6 +2174,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l4/m1-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 1,
+"path": "/downloads/l4/m1-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1259672,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m1-homework",
+"kind": "homework",
+"level": 4,
+"mission": 1,
+"path": "/downloads/l4/m1-homework.pdf",
+"pages": 1,
+"bytes": 58137,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l4/m2-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -744,6 +2208,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l4/m2-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 2,
+"path": "/downloads/l4/m2-flashcards-large.pdf",
+"pages": 20,
+"bytes": 290652,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m2-homework",
+"kind": "homework",
+"level": 4,
+"mission": 2,
+"path": "/downloads/l4/m2-homework.pdf",
+"pages": 1,
+"bytes": 54936,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l4/m3-lesson-plan",
@@ -758,6 +2246,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l4/m3-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 3,
+"path": "/downloads/l4/m3-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1016619,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m3-homework",
+"kind": "homework",
+"level": 4,
+"mission": 3,
+"path": "/downloads/l4/m3-homework.pdf",
+"pages": 1,
+"bytes": 55604,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l4/m4-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -768,6 +2280,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l4/m4-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 4,
+"path": "/downloads/l4/m4-flashcards-large.pdf",
+"pages": 20,
+"bytes": 968472,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m4-homework",
+"kind": "homework",
+"level": 4,
+"mission": 4,
+"path": "/downloads/l4/m4-homework.pdf",
+"pages": 1,
+"bytes": 54611,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l4/m5-lesson-plan",
@@ -782,6 +2318,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l4/m5-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 5,
+"path": "/downloads/l4/m5-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1002615,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m5-homework",
+"kind": "homework",
+"level": 4,
+"mission": 5,
+"path": "/downloads/l4/m5-homework.pdf",
+"pages": 1,
+"bytes": 56990,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l4/m6-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -792,6 +2352,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l4/m6-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 6,
+"path": "/downloads/l4/m6-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1022788,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m6-homework",
+"kind": "homework",
+"level": 4,
+"mission": 6,
+"path": "/downloads/l4/m6-homework.pdf",
+"pages": 1,
+"bytes": 56597,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l4/m7-lesson-plan",
@@ -806,6 +2390,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l4/m7-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 7,
+"path": "/downloads/l4/m7-flashcards-large.pdf",
+"pages": 20,
+"bytes": 751405,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m7-homework",
+"kind": "homework",
+"level": 4,
+"mission": 7,
+"path": "/downloads/l4/m7-homework.pdf",
+"pages": 1,
+"bytes": 60055,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l4/m8-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -816,6 +2424,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l4/m8-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 8,
+"path": "/downloads/l4/m8-flashcards-large.pdf",
+"pages": 20,
+"bytes": 910824,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m8-homework",
+"kind": "homework",
+"level": 4,
+"mission": 8,
+"path": "/downloads/l4/m8-homework.pdf",
+"pages": 1,
+"bytes": 55541,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l4/m9-lesson-plan",
@@ -830,6 +2462,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l4/m9-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 9,
+"path": "/downloads/l4/m9-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1048230,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m9-homework",
+"kind": "homework",
+"level": 4,
+"mission": 9,
+"path": "/downloads/l4/m9-homework.pdf",
+"pages": 1,
+"bytes": 56173,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l4/m10-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -840,6 +2496,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l4/m10-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 10,
+"path": "/downloads/l4/m10-flashcards-large.pdf",
+"pages": 20,
+"bytes": 973090,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m10-homework",
+"kind": "homework",
+"level": 4,
+"mission": 10,
+"path": "/downloads/l4/m10-homework.pdf",
+"pages": 1,
+"bytes": 57507,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l4/m11-lesson-plan",
@@ -854,6 +2534,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l4/m11-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 11,
+"path": "/downloads/l4/m11-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1088900,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m11-homework",
+"kind": "homework",
+"level": 4,
+"mission": 11,
+"path": "/downloads/l4/m11-homework.pdf",
+"pages": 1,
+"bytes": 57524,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l4/m12-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -864,6 +2568,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l4/m12-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 12,
+"path": "/downloads/l4/m12-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1392844,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m12-homework",
+"kind": "homework",
+"level": 4,
+"mission": 12,
+"path": "/downloads/l4/m12-homework.pdf",
+"pages": 1,
+"bytes": 56598,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l4/m13-lesson-plan",
@@ -878,6 +2606,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l4/m13-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 13,
+"path": "/downloads/l4/m13-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1253397,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m13-homework",
+"kind": "homework",
+"level": 4,
+"mission": 13,
+"path": "/downloads/l4/m13-homework.pdf",
+"pages": 1,
+"bytes": 55176,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l4/m14-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -888,6 +2640,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l4/m14-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 14,
+"path": "/downloads/l4/m14-flashcards-large.pdf",
+"pages": 20,
+"bytes": 926885,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m14-homework",
+"kind": "homework",
+"level": 4,
+"mission": 14,
+"path": "/downloads/l4/m14-homework.pdf",
+"pages": 1,
+"bytes": 55165,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l4/m15-lesson-plan",
@@ -902,6 +2678,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l4/m15-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 15,
+"path": "/downloads/l4/m15-flashcards-large.pdf",
+"pages": 20,
+"bytes": 977308,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m15-homework",
+"kind": "homework",
+"level": 4,
+"mission": 15,
+"path": "/downloads/l4/m15-homework.pdf",
+"pages": 1,
+"bytes": 57083,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l4/m16-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -912,6 +2712,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l4/m16-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 16,
+"path": "/downloads/l4/m16-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1161454,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m16-homework",
+"kind": "homework",
+"level": 4,
+"mission": 16,
+"path": "/downloads/l4/m16-homework.pdf",
+"pages": 1,
+"bytes": 54575,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l4/m17-lesson-plan",
@@ -926,6 +2750,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l4/m17-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 17,
+"path": "/downloads/l4/m17-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1417001,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m17-homework",
+"kind": "homework",
+"level": 4,
+"mission": 17,
+"path": "/downloads/l4/m17-homework.pdf",
+"pages": 1,
+"bytes": 56738,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l4/m18-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -936,6 +2784,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l4/m18-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 18,
+"path": "/downloads/l4/m18-flashcards-large.pdf",
+"pages": 20,
+"bytes": 881337,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m18-homework",
+"kind": "homework",
+"level": 4,
+"mission": 18,
+"path": "/downloads/l4/m18-homework.pdf",
+"pages": 1,
+"bytes": 54258,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l4/m19-lesson-plan",
@@ -950,6 +2822,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l4/m19-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 19,
+"path": "/downloads/l4/m19-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1200770,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m19-homework",
+"kind": "homework",
+"level": 4,
+"mission": 19,
+"path": "/downloads/l4/m19-homework.pdf",
+"pages": 1,
+"bytes": 54544,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l4/m20-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -960,6 +2856,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l4/m20-flashcards-large",
+"kind": "flashcards-large",
+"level": 4,
+"mission": 20,
+"path": "/downloads/l4/m20-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1022996,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l4/m20-homework",
+"kind": "homework",
+"level": 4,
+"mission": 20,
+"path": "/downloads/l4/m20-homework.pdf",
+"pages": 1,
+"bytes": 61995,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l5/m1-lesson-plan",
@@ -974,6 +2894,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l5/m1-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 1,
+"path": "/downloads/l5/m1-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1227999,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m1-homework",
+"kind": "homework",
+"level": 5,
+"mission": 1,
+"path": "/downloads/l5/m1-homework.pdf",
+"pages": 1,
+"bytes": 56036,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l5/m2-lesson-plan",
 "kind": "lesson-plan",
 "level": 5,
@@ -984,6 +2928,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l5/m2-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 2,
+"path": "/downloads/l5/m2-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1290067,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m2-homework",
+"kind": "homework",
+"level": 5,
+"mission": 2,
+"path": "/downloads/l5/m2-homework.pdf",
+"pages": 1,
+"bytes": 57412,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l5/m3-lesson-plan",
@@ -998,6 +2966,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l5/m3-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 3,
+"path": "/downloads/l5/m3-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1198071,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m3-homework",
+"kind": "homework",
+"level": 5,
+"mission": 3,
+"path": "/downloads/l5/m3-homework.pdf",
+"pages": 1,
+"bytes": 56274,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l5/m4-lesson-plan",
 "kind": "lesson-plan",
 "level": 5,
@@ -1008,6 +3000,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l5/m4-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 4,
+"path": "/downloads/l5/m4-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1119331,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m4-homework",
+"kind": "homework",
+"level": 5,
+"mission": 4,
+"path": "/downloads/l5/m4-homework.pdf",
+"pages": 1,
+"bytes": 57714,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l5/m5-lesson-plan",
@@ -1022,6 +3038,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l5/m5-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 5,
+"path": "/downloads/l5/m5-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1279123,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m5-homework",
+"kind": "homework",
+"level": 5,
+"mission": 5,
+"path": "/downloads/l5/m5-homework.pdf",
+"pages": 1,
+"bytes": 57330,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l5/m6-lesson-plan",
 "kind": "lesson-plan",
 "level": 5,
@@ -1032,6 +3072,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l5/m6-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 6,
+"path": "/downloads/l5/m6-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1287781,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m6-homework",
+"kind": "homework",
+"level": 5,
+"mission": 6,
+"path": "/downloads/l5/m6-homework.pdf",
+"pages": 1,
+"bytes": 56924,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l5/m7-lesson-plan",
@@ -1046,6 +3110,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l5/m7-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 7,
+"path": "/downloads/l5/m7-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1431279,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m7-homework",
+"kind": "homework",
+"level": 5,
+"mission": 7,
+"path": "/downloads/l5/m7-homework.pdf",
+"pages": 1,
+"bytes": 57549,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l5/m8-lesson-plan",
 "kind": "lesson-plan",
 "level": 5,
@@ -1056,6 +3144,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l5/m8-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 8,
+"path": "/downloads/l5/m8-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1599137,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m8-homework",
+"kind": "homework",
+"level": 5,
+"mission": 8,
+"path": "/downloads/l5/m8-homework.pdf",
+"pages": 1,
+"bytes": 55797,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l5/m9-lesson-plan",
@@ -1070,6 +3182,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l5/m9-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 9,
+"path": "/downloads/l5/m9-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1193716,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m9-homework",
+"kind": "homework",
+"level": 5,
+"mission": 9,
+"path": "/downloads/l5/m9-homework.pdf",
+"pages": 1,
+"bytes": 57021,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l5/m10-lesson-plan",
 "kind": "lesson-plan",
 "level": 5,
@@ -1080,6 +3216,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l5/m10-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 10,
+"path": "/downloads/l5/m10-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1312081,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m10-homework",
+"kind": "homework",
+"level": 5,
+"mission": 10,
+"path": "/downloads/l5/m10-homework.pdf",
+"pages": 1,
+"bytes": 60795,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l5/m11-lesson-plan",
@@ -1094,6 +3254,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l5/m11-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 11,
+"path": "/downloads/l5/m11-flashcards-large.pdf",
+"pages": 20,
+"bytes": 634920,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m11-homework",
+"kind": "homework",
+"level": 5,
+"mission": 11,
+"path": "/downloads/l5/m11-homework.pdf",
+"pages": 1,
+"bytes": 55279,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l5/m12-lesson-plan",
 "kind": "lesson-plan",
 "level": 5,
@@ -1104,6 +3288,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l5/m12-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 12,
+"path": "/downloads/l5/m12-flashcards-large.pdf",
+"pages": 20,
+"bytes": 948141,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m12-homework",
+"kind": "homework",
+"level": 5,
+"mission": 12,
+"path": "/downloads/l5/m12-homework.pdf",
+"pages": 1,
+"bytes": 55614,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l5/m13-lesson-plan",
@@ -1118,6 +3326,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l5/m13-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 13,
+"path": "/downloads/l5/m13-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1511029,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m13-homework",
+"kind": "homework",
+"level": 5,
+"mission": 13,
+"path": "/downloads/l5/m13-homework.pdf",
+"pages": 1,
+"bytes": 57263,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l5/m14-lesson-plan",
 "kind": "lesson-plan",
 "level": 5,
@@ -1128,6 +3360,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l5/m14-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 14,
+"path": "/downloads/l5/m14-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1113279,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m14-homework",
+"kind": "homework",
+"level": 5,
+"mission": 14,
+"path": "/downloads/l5/m14-homework.pdf",
+"pages": 1,
+"bytes": 58543,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l5/m15-lesson-plan",
@@ -1142,6 +3398,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l5/m15-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 15,
+"path": "/downloads/l5/m15-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1167402,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m15-homework",
+"kind": "homework",
+"level": 5,
+"mission": 15,
+"path": "/downloads/l5/m15-homework.pdf",
+"pages": 1,
+"bytes": 61687,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l5/m16-lesson-plan",
 "kind": "lesson-plan",
 "level": 5,
@@ -1152,6 +3432,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l5/m16-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 16,
+"path": "/downloads/l5/m16-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1292884,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m16-homework",
+"kind": "homework",
+"level": 5,
+"mission": 16,
+"path": "/downloads/l5/m16-homework.pdf",
+"pages": 1,
+"bytes": 56095,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l5/m17-lesson-plan",
@@ -1166,6 +3470,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l5/m17-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 17,
+"path": "/downloads/l5/m17-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1336273,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m17-homework",
+"kind": "homework",
+"level": 5,
+"mission": 17,
+"path": "/downloads/l5/m17-homework.pdf",
+"pages": 1,
+"bytes": 56518,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l5/m18-lesson-plan",
 "kind": "lesson-plan",
 "level": 5,
@@ -1176,6 +3504,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l5/m18-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 18,
+"path": "/downloads/l5/m18-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1403969,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m18-homework",
+"kind": "homework",
+"level": 5,
+"mission": 18,
+"path": "/downloads/l5/m18-homework.pdf",
+"pages": 1,
+"bytes": 61261,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l5/m19-lesson-plan",
@@ -1190,6 +3542,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l5/m19-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 19,
+"path": "/downloads/l5/m19-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1383296,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m19-homework",
+"kind": "homework",
+"level": 5,
+"mission": 19,
+"path": "/downloads/l5/m19-homework.pdf",
+"pages": 1,
+"bytes": 62146,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l5/m20-lesson-plan",
 "kind": "lesson-plan",
 "level": 5,
@@ -1200,6 +3576,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l5/m20-flashcards-large",
+"kind": "flashcards-large",
+"level": 5,
+"mission": 20,
+"path": "/downloads/l5/m20-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1055281,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l5/m20-homework",
+"kind": "homework",
+"level": 5,
+"mission": 20,
+"path": "/downloads/l5/m20-homework.pdf",
+"pages": 1,
+"bytes": 63763,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l6/m1-lesson-plan",
@@ -1214,6 +3614,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l6/m1-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 1,
+"path": "/downloads/l6/m1-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1346817,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m1-homework",
+"kind": "homework",
+"level": 6,
+"mission": 1,
+"path": "/downloads/l6/m1-homework.pdf",
+"pages": 1,
+"bytes": 60678,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l6/m2-lesson-plan",
 "kind": "lesson-plan",
 "level": 6,
@@ -1224,6 +3648,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l6/m2-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 2,
+"path": "/downloads/l6/m2-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1291641,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m2-homework",
+"kind": "homework",
+"level": 6,
+"mission": 2,
+"path": "/downloads/l6/m2-homework.pdf",
+"pages": 1,
+"bytes": 61296,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l6/m3-lesson-plan",
@@ -1238,6 +3686,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l6/m3-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 3,
+"path": "/downloads/l6/m3-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1091695,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m3-homework",
+"kind": "homework",
+"level": 6,
+"mission": 3,
+"path": "/downloads/l6/m3-homework.pdf",
+"pages": 1,
+"bytes": 57696,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l6/m4-lesson-plan",
 "kind": "lesson-plan",
 "level": 6,
@@ -1248,6 +3720,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l6/m4-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 4,
+"path": "/downloads/l6/m4-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1427552,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m4-homework",
+"kind": "homework",
+"level": 6,
+"mission": 4,
+"path": "/downloads/l6/m4-homework.pdf",
+"pages": 1,
+"bytes": 56381,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l6/m5-lesson-plan",
@@ -1262,6 +3758,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l6/m5-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 5,
+"path": "/downloads/l6/m5-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1184012,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m5-homework",
+"kind": "homework",
+"level": 6,
+"mission": 5,
+"path": "/downloads/l6/m5-homework.pdf",
+"pages": 1,
+"bytes": 62984,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l6/m6-lesson-plan",
 "kind": "lesson-plan",
 "level": 6,
@@ -1272,6 +3792,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l6/m6-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 6,
+"path": "/downloads/l6/m6-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1142987,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m6-homework",
+"kind": "homework",
+"level": 6,
+"mission": 6,
+"path": "/downloads/l6/m6-homework.pdf",
+"pages": 1,
+"bytes": 58022,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l6/m7-lesson-plan",
@@ -1286,6 +3830,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l6/m7-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 7,
+"path": "/downloads/l6/m7-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1424702,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m7-homework",
+"kind": "homework",
+"level": 6,
+"mission": 7,
+"path": "/downloads/l6/m7-homework.pdf",
+"pages": 1,
+"bytes": 64081,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l6/m8-lesson-plan",
 "kind": "lesson-plan",
 "level": 6,
@@ -1296,6 +3864,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l6/m8-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 8,
+"path": "/downloads/l6/m8-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1541975,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m8-homework",
+"kind": "homework",
+"level": 6,
+"mission": 8,
+"path": "/downloads/l6/m8-homework.pdf",
+"pages": 1,
+"bytes": 61110,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l6/m9-lesson-plan",
@@ -1310,6 +3902,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l6/m9-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 9,
+"path": "/downloads/l6/m9-flashcards-large.pdf",
+"pages": 20,
+"bytes": 833886,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m9-homework",
+"kind": "homework",
+"level": 6,
+"mission": 9,
+"path": "/downloads/l6/m9-homework.pdf",
+"pages": 1,
+"bytes": 55585,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l6/m10-lesson-plan",
 "kind": "lesson-plan",
 "level": 6,
@@ -1320,6 +3936,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l6/m10-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 10,
+"path": "/downloads/l6/m10-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1194629,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m10-homework",
+"kind": "homework",
+"level": 6,
+"mission": 10,
+"path": "/downloads/l6/m10-homework.pdf",
+"pages": 1,
+"bytes": 61529,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l6/m11-lesson-plan",
@@ -1334,6 +3974,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l6/m11-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 11,
+"path": "/downloads/l6/m11-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1209633,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m11-homework",
+"kind": "homework",
+"level": 6,
+"mission": 11,
+"path": "/downloads/l6/m11-homework.pdf",
+"pages": 1,
+"bytes": 58014,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l6/m12-lesson-plan",
 "kind": "lesson-plan",
 "level": 6,
@@ -1344,6 +4008,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l6/m12-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 12,
+"path": "/downloads/l6/m12-flashcards-large.pdf",
+"pages": 18,
+"bytes": 1074733,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m12-homework",
+"kind": "homework",
+"level": 6,
+"mission": 12,
+"path": "/downloads/l6/m12-homework.pdf",
+"pages": 1,
+"bytes": 62845,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l6/m13-lesson-plan",
@@ -1358,6 +4046,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l6/m13-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 13,
+"path": "/downloads/l6/m13-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1419850,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m13-homework",
+"kind": "homework",
+"level": 6,
+"mission": 13,
+"path": "/downloads/l6/m13-homework.pdf",
+"pages": 1,
+"bytes": 57338,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l6/m14-lesson-plan",
 "kind": "lesson-plan",
 "level": 6,
@@ -1368,6 +4080,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l6/m14-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 14,
+"path": "/downloads/l6/m14-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1248199,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m14-homework",
+"kind": "homework",
+"level": 6,
+"mission": 14,
+"path": "/downloads/l6/m14-homework.pdf",
+"pages": 1,
+"bytes": 57407,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l6/m15-lesson-plan",
@@ -1382,6 +4118,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l6/m15-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 15,
+"path": "/downloads/l6/m15-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1401366,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m15-homework",
+"kind": "homework",
+"level": 6,
+"mission": 15,
+"path": "/downloads/l6/m15-homework.pdf",
+"pages": 1,
+"bytes": 61928,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l6/m16-lesson-plan",
 "kind": "lesson-plan",
 "level": 6,
@@ -1392,6 +4152,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l6/m16-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 16,
+"path": "/downloads/l6/m16-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1304355,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m16-homework",
+"kind": "homework",
+"level": 6,
+"mission": 16,
+"path": "/downloads/l6/m16-homework.pdf",
+"pages": 1,
+"bytes": 56211,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l6/m17-lesson-plan",
@@ -1406,6 +4190,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l6/m17-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 17,
+"path": "/downloads/l6/m17-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1258624,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m17-homework",
+"kind": "homework",
+"level": 6,
+"mission": 17,
+"path": "/downloads/l6/m17-homework.pdf",
+"pages": 1,
+"bytes": 57626,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l6/m18-lesson-plan",
 "kind": "lesson-plan",
 "level": 6,
@@ -1416,6 +4224,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l6/m18-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 18,
+"path": "/downloads/l6/m18-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1318804,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m18-homework",
+"kind": "homework",
+"level": 6,
+"mission": 18,
+"path": "/downloads/l6/m18-homework.pdf",
+"pages": 1,
+"bytes": 61900,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l6/m19-lesson-plan",
@@ -1430,6 +4262,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l6/m19-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 19,
+"path": "/downloads/l6/m19-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1213887,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m19-homework",
+"kind": "homework",
+"level": 6,
+"mission": 19,
+"path": "/downloads/l6/m19-homework.pdf",
+"pages": 1,
+"bytes": 57763,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l6/m20-lesson-plan",
 "kind": "lesson-plan",
 "level": 6,
@@ -1440,6 +4296,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l6/m20-flashcards-large",
+"kind": "flashcards-large",
+"level": 6,
+"mission": 20,
+"path": "/downloads/l6/m20-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1052037,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l6/m20-homework",
+"kind": "homework",
+"level": 6,
+"mission": 20,
+"path": "/downloads/l6/m20-homework.pdf",
+"pages": 1,
+"bytes": 65289,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l7/m1-lesson-plan",
@@ -1454,6 +4334,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l7/m1-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 1,
+"path": "/downloads/l7/m1-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1261402,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m1-homework",
+"kind": "homework",
+"level": 7,
+"mission": 1,
+"path": "/downloads/l7/m1-homework.pdf",
+"pages": 1,
+"bytes": 59474,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l7/m2-lesson-plan",
 "kind": "lesson-plan",
 "level": 7,
@@ -1464,6 +4368,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l7/m2-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 2,
+"path": "/downloads/l7/m2-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1141793,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m2-homework",
+"kind": "homework",
+"level": 7,
+"mission": 2,
+"path": "/downloads/l7/m2-homework.pdf",
+"pages": 1,
+"bytes": 55241,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l7/m3-lesson-plan",
@@ -1478,6 +4406,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l7/m3-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 3,
+"path": "/downloads/l7/m3-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1063217,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m3-homework",
+"kind": "homework",
+"level": 7,
+"mission": 3,
+"path": "/downloads/l7/m3-homework.pdf",
+"pages": 1,
+"bytes": 56505,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l7/m4-lesson-plan",
 "kind": "lesson-plan",
 "level": 7,
@@ -1488,6 +4440,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l7/m4-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 4,
+"path": "/downloads/l7/m4-flashcards-large.pdf",
+"pages": 20,
+"bytes": 980360,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m4-homework",
+"kind": "homework",
+"level": 7,
+"mission": 4,
+"path": "/downloads/l7/m4-homework.pdf",
+"pages": 1,
+"bytes": 56022,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l7/m5-lesson-plan",
@@ -1502,6 +4478,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l7/m5-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 5,
+"path": "/downloads/l7/m5-flashcards-large.pdf",
+"pages": 20,
+"bytes": 872882,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m5-homework",
+"kind": "homework",
+"level": 7,
+"mission": 5,
+"path": "/downloads/l7/m5-homework.pdf",
+"pages": 1,
+"bytes": 56480,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l7/m6-lesson-plan",
 "kind": "lesson-plan",
 "level": 7,
@@ -1512,6 +4512,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l7/m6-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 6,
+"path": "/downloads/l7/m6-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1063655,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m6-homework",
+"kind": "homework",
+"level": 7,
+"mission": 6,
+"path": "/downloads/l7/m6-homework.pdf",
+"pages": 1,
+"bytes": 58398,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l7/m7-lesson-plan",
@@ -1526,6 +4550,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l7/m7-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 7,
+"path": "/downloads/l7/m7-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1373550,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m7-homework",
+"kind": "homework",
+"level": 7,
+"mission": 7,
+"path": "/downloads/l7/m7-homework.pdf",
+"pages": 1,
+"bytes": 57198,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l7/m8-lesson-plan",
 "kind": "lesson-plan",
 "level": 7,
@@ -1536,6 +4584,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l7/m8-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 8,
+"path": "/downloads/l7/m8-flashcards-large.pdf",
+"pages": 20,
+"bytes": 999020,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m8-homework",
+"kind": "homework",
+"level": 7,
+"mission": 8,
+"path": "/downloads/l7/m8-homework.pdf",
+"pages": 1,
+"bytes": 55967,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l7/m9-lesson-plan",
@@ -1550,6 +4622,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l7/m9-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 9,
+"path": "/downloads/l7/m9-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1113809,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m9-homework",
+"kind": "homework",
+"level": 7,
+"mission": 9,
+"path": "/downloads/l7/m9-homework.pdf",
+"pages": 1,
+"bytes": 56347,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l7/m10-lesson-plan",
 "kind": "lesson-plan",
 "level": 7,
@@ -1560,6 +4656,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l7/m10-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 10,
+"path": "/downloads/l7/m10-flashcards-large.pdf",
+"pages": 20,
+"bytes": 891880,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m10-homework",
+"kind": "homework",
+"level": 7,
+"mission": 10,
+"path": "/downloads/l7/m10-homework.pdf",
+"pages": 1,
+"bytes": 62741,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l7/m11-lesson-plan",
@@ -1574,6 +4694,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l7/m11-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 11,
+"path": "/downloads/l7/m11-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1261393,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m11-homework",
+"kind": "homework",
+"level": 7,
+"mission": 11,
+"path": "/downloads/l7/m11-homework.pdf",
+"pages": 1,
+"bytes": 57363,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l7/m12-lesson-plan",
 "kind": "lesson-plan",
 "level": 7,
@@ -1584,6 +4728,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l7/m12-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 12,
+"path": "/downloads/l7/m12-flashcards-large.pdf",
+"pages": 20,
+"bytes": 962619,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m12-homework",
+"kind": "homework",
+"level": 7,
+"mission": 12,
+"path": "/downloads/l7/m12-homework.pdf",
+"pages": 1,
+"bytes": 55468,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l7/m13-lesson-plan",
@@ -1598,6 +4766,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l7/m13-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 13,
+"path": "/downloads/l7/m13-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1295933,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m13-homework",
+"kind": "homework",
+"level": 7,
+"mission": 13,
+"path": "/downloads/l7/m13-homework.pdf",
+"pages": 1,
+"bytes": 56621,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l7/m14-lesson-plan",
 "kind": "lesson-plan",
 "level": 7,
@@ -1608,6 +4800,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l7/m14-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 14,
+"path": "/downloads/l7/m14-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1246832,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m14-homework",
+"kind": "homework",
+"level": 7,
+"mission": 14,
+"path": "/downloads/l7/m14-homework.pdf",
+"pages": 1,
+"bytes": 57995,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l7/m15-lesson-plan",
@@ -1622,6 +4838,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l7/m15-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 15,
+"path": "/downloads/l7/m15-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1193965,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m15-homework",
+"kind": "homework",
+"level": 7,
+"mission": 15,
+"path": "/downloads/l7/m15-homework.pdf",
+"pages": 1,
+"bytes": 58065,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l7/m16-lesson-plan",
 "kind": "lesson-plan",
 "level": 7,
@@ -1632,6 +4872,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l7/m16-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 16,
+"path": "/downloads/l7/m16-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1340461,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m16-homework",
+"kind": "homework",
+"level": 7,
+"mission": 16,
+"path": "/downloads/l7/m16-homework.pdf",
+"pages": 1,
+"bytes": 60525,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l7/m17-lesson-plan",
@@ -1646,6 +4910,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l7/m17-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 17,
+"path": "/downloads/l7/m17-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1183930,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m17-homework",
+"kind": "homework",
+"level": 7,
+"mission": 17,
+"path": "/downloads/l7/m17-homework.pdf",
+"pages": 1,
+"bytes": 55940,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l7/m18-lesson-plan",
 "kind": "lesson-plan",
 "level": 7,
@@ -1656,6 +4944,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l7/m18-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 18,
+"path": "/downloads/l7/m18-flashcards-large.pdf",
+"pages": 20,
+"bytes": 833974,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m18-homework",
+"kind": "homework",
+"level": 7,
+"mission": 18,
+"path": "/downloads/l7/m18-homework.pdf",
+"pages": 1,
+"bytes": 60163,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l7/m19-lesson-plan",
@@ -1670,6 +4982,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l7/m19-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 19,
+"path": "/downloads/l7/m19-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1302707,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m19-homework",
+"kind": "homework",
+"level": 7,
+"mission": 19,
+"path": "/downloads/l7/m19-homework.pdf",
+"pages": 1,
+"bytes": 60391,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l7/m20-lesson-plan",
 "kind": "lesson-plan",
 "level": 7,
@@ -1680,6 +5016,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l7/m20-flashcards-large",
+"kind": "flashcards-large",
+"level": 7,
+"mission": 20,
+"path": "/downloads/l7/m20-flashcards-large.pdf",
+"pages": 20,
+"bytes": 865824,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l7/m20-homework",
+"kind": "homework",
+"level": 7,
+"mission": 20,
+"path": "/downloads/l7/m20-homework.pdf",
+"pages": 1,
+"bytes": 62607,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l8/m1-lesson-plan",
@@ -1694,6 +5054,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l8/m1-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 1,
+"path": "/downloads/l8/m1-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1121015,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m1-homework",
+"kind": "homework",
+"level": 8,
+"mission": 1,
+"path": "/downloads/l8/m1-homework.pdf",
+"pages": 1,
+"bytes": 56220,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l8/m2-lesson-plan",
 "kind": "lesson-plan",
 "level": 8,
@@ -1704,6 +5088,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l8/m2-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 2,
+"path": "/downloads/l8/m2-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1291079,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m2-homework",
+"kind": "homework",
+"level": 8,
+"mission": 2,
+"path": "/downloads/l8/m2-homework.pdf",
+"pages": 1,
+"bytes": 54687,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l8/m3-lesson-plan",
@@ -1718,6 +5126,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l8/m3-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 3,
+"path": "/downloads/l8/m3-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1338005,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m3-homework",
+"kind": "homework",
+"level": 8,
+"mission": 3,
+"path": "/downloads/l8/m3-homework.pdf",
+"pages": 1,
+"bytes": 55035,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l8/m4-lesson-plan",
 "kind": "lesson-plan",
 "level": 8,
@@ -1728,6 +5160,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l8/m4-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 4,
+"path": "/downloads/l8/m4-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1219183,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m4-homework",
+"kind": "homework",
+"level": 8,
+"mission": 4,
+"path": "/downloads/l8/m4-homework.pdf",
+"pages": 1,
+"bytes": 56368,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l8/m5-lesson-plan",
@@ -1742,6 +5198,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l8/m5-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 5,
+"path": "/downloads/l8/m5-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1450977,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m5-homework",
+"kind": "homework",
+"level": 8,
+"mission": 5,
+"path": "/downloads/l8/m5-homework.pdf",
+"pages": 1,
+"bytes": 56300,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l8/m6-lesson-plan",
 "kind": "lesson-plan",
 "level": 8,
@@ -1752,6 +5232,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l8/m6-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 6,
+"path": "/downloads/l8/m6-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1362330,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m6-homework",
+"kind": "homework",
+"level": 8,
+"mission": 6,
+"path": "/downloads/l8/m6-homework.pdf",
+"pages": 1,
+"bytes": 56412,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l8/m7-lesson-plan",
@@ -1766,6 +5270,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l8/m7-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 7,
+"path": "/downloads/l8/m7-flashcards-large.pdf",
+"pages": 20,
+"bytes": 988441,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m7-homework",
+"kind": "homework",
+"level": 8,
+"mission": 7,
+"path": "/downloads/l8/m7-homework.pdf",
+"pages": 1,
+"bytes": 57120,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l8/m8-lesson-plan",
 "kind": "lesson-plan",
 "level": 8,
@@ -1776,6 +5304,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l8/m8-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 8,
+"path": "/downloads/l8/m8-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1064196,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m8-homework",
+"kind": "homework",
+"level": 8,
+"mission": 8,
+"path": "/downloads/l8/m8-homework.pdf",
+"pages": 1,
+"bytes": 56448,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l8/m9-lesson-plan",
@@ -1790,6 +5342,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l8/m9-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 9,
+"path": "/downloads/l8/m9-flashcards-large.pdf",
+"pages": 20,
+"bytes": 957660,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m9-homework",
+"kind": "homework",
+"level": 8,
+"mission": 9,
+"path": "/downloads/l8/m9-homework.pdf",
+"pages": 1,
+"bytes": 56541,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l8/m10-lesson-plan",
 "kind": "lesson-plan",
 "level": 8,
@@ -1800,6 +5376,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l8/m10-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 10,
+"path": "/downloads/l8/m10-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1031280,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m10-homework",
+"kind": "homework",
+"level": 8,
+"mission": 10,
+"path": "/downloads/l8/m10-homework.pdf",
+"pages": 1,
+"bytes": 58021,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l8/m11-lesson-plan",
@@ -1814,6 +5414,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l8/m11-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 11,
+"path": "/downloads/l8/m11-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1013223,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m11-homework",
+"kind": "homework",
+"level": 8,
+"mission": 11,
+"path": "/downloads/l8/m11-homework.pdf",
+"pages": 1,
+"bytes": 56855,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l8/m12-lesson-plan",
 "kind": "lesson-plan",
 "level": 8,
@@ -1824,6 +5448,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l8/m12-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 12,
+"path": "/downloads/l8/m12-flashcards-large.pdf",
+"pages": 20,
+"bytes": 886647,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m12-homework",
+"kind": "homework",
+"level": 8,
+"mission": 12,
+"path": "/downloads/l8/m12-homework.pdf",
+"pages": 1,
+"bytes": 60198,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l8/m13-lesson-plan",
@@ -1838,6 +5486,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l8/m13-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 13,
+"path": "/downloads/l8/m13-flashcards-large.pdf",
+"pages": 20,
+"bytes": 955261,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m13-homework",
+"kind": "homework",
+"level": 8,
+"mission": 13,
+"path": "/downloads/l8/m13-homework.pdf",
+"pages": 1,
+"bytes": 55964,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l8/m14-lesson-plan",
 "kind": "lesson-plan",
 "level": 8,
@@ -1848,6 +5520,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l8/m14-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 14,
+"path": "/downloads/l8/m14-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1401239,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m14-homework",
+"kind": "homework",
+"level": 8,
+"mission": 14,
+"path": "/downloads/l8/m14-homework.pdf",
+"pages": 1,
+"bytes": 58225,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l8/m15-lesson-plan",
@@ -1862,6 +5558,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l8/m15-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 15,
+"path": "/downloads/l8/m15-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1140508,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m15-homework",
+"kind": "homework",
+"level": 8,
+"mission": 15,
+"path": "/downloads/l8/m15-homework.pdf",
+"pages": 1,
+"bytes": 60428,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l8/m16-lesson-plan",
 "kind": "lesson-plan",
 "level": 8,
@@ -1872,6 +5592,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l8/m16-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 16,
+"path": "/downloads/l8/m16-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1132512,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m16-homework",
+"kind": "homework",
+"level": 8,
+"mission": 16,
+"path": "/downloads/l8/m16-homework.pdf",
+"pages": 1,
+"bytes": 60252,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l8/m17-lesson-plan",
@@ -1886,6 +5630,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l8/m17-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 17,
+"path": "/downloads/l8/m17-flashcards-large.pdf",
+"pages": 20,
+"bytes": 780054,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m17-homework",
+"kind": "homework",
+"level": 8,
+"mission": 17,
+"path": "/downloads/l8/m17-homework.pdf",
+"pages": 1,
+"bytes": 56161,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l8/m18-lesson-plan",
 "kind": "lesson-plan",
 "level": 8,
@@ -1896,6 +5664,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l8/m18-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 18,
+"path": "/downloads/l8/m18-flashcards-large.pdf",
+"pages": 20,
+"bytes": 667974,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m18-homework",
+"kind": "homework",
+"level": 8,
+"mission": 18,
+"path": "/downloads/l8/m18-homework.pdf",
+"pages": 1,
+"bytes": 55614,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l8/m19-lesson-plan",
@@ -1910,6 +5702,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l8/m19-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 19,
+"path": "/downloads/l8/m19-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1457019,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m19-homework",
+"kind": "homework",
+"level": 8,
+"mission": 19,
+"path": "/downloads/l8/m19-homework.pdf",
+"pages": 1,
+"bytes": 55540,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l8/m20-lesson-plan",
 "kind": "lesson-plan",
 "level": 8,
@@ -1920,6 +5736,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l8/m20-flashcards-large",
+"kind": "flashcards-large",
+"level": 8,
+"mission": 20,
+"path": "/downloads/l8/m20-flashcards-large.pdf",
+"pages": 20,
+"bytes": 825999,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l8/m20-homework",
+"kind": "homework",
+"level": 8,
+"mission": 20,
+"path": "/downloads/l8/m20-homework.pdf",
+"pages": 1,
+"bytes": 61356,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l9/m1-lesson-plan",
@@ -1934,6 +5774,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l9/m1-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 1,
+"path": "/downloads/l9/m1-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1177295,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m1-homework",
+"kind": "homework",
+"level": 9,
+"mission": 1,
+"path": "/downloads/l9/m1-homework.pdf",
+"pages": 1,
+"bytes": 60338,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l9/m2-lesson-plan",
 "kind": "lesson-plan",
 "level": 9,
@@ -1944,6 +5808,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l9/m2-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 2,
+"path": "/downloads/l9/m2-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1223024,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m2-homework",
+"kind": "homework",
+"level": 9,
+"mission": 2,
+"path": "/downloads/l9/m2-homework.pdf",
+"pages": 1,
+"bytes": 56289,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l9/m3-lesson-plan",
@@ -1958,6 +5846,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l9/m3-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 3,
+"path": "/downloads/l9/m3-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1160790,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m3-homework",
+"kind": "homework",
+"level": 9,
+"mission": 3,
+"path": "/downloads/l9/m3-homework.pdf",
+"pages": 1,
+"bytes": 60278,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l9/m4-lesson-plan",
 "kind": "lesson-plan",
 "level": 9,
@@ -1968,6 +5880,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l9/m4-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 4,
+"path": "/downloads/l9/m4-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1360880,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m4-homework",
+"kind": "homework",
+"level": 9,
+"mission": 4,
+"path": "/downloads/l9/m4-homework.pdf",
+"pages": 1,
+"bytes": 61134,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l9/m5-lesson-plan",
@@ -1982,6 +5918,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l9/m5-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 5,
+"path": "/downloads/l9/m5-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1386572,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m5-homework",
+"kind": "homework",
+"level": 9,
+"mission": 5,
+"path": "/downloads/l9/m5-homework.pdf",
+"pages": 1,
+"bytes": 61784,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l9/m6-lesson-plan",
 "kind": "lesson-plan",
 "level": 9,
@@ -1992,6 +5952,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l9/m6-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 6,
+"path": "/downloads/l9/m6-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1104040,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m6-homework",
+"kind": "homework",
+"level": 9,
+"mission": 6,
+"path": "/downloads/l9/m6-homework.pdf",
+"pages": 1,
+"bytes": 56760,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l9/m7-lesson-plan",
@@ -2006,6 +5990,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l9/m7-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 7,
+"path": "/downloads/l9/m7-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1062364,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m7-homework",
+"kind": "homework",
+"level": 9,
+"mission": 7,
+"path": "/downloads/l9/m7-homework.pdf",
+"pages": 1,
+"bytes": 60231,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l9/m8-lesson-plan",
 "kind": "lesson-plan",
 "level": 9,
@@ -2016,6 +6024,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l9/m8-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 8,
+"path": "/downloads/l9/m8-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1376201,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m8-homework",
+"kind": "homework",
+"level": 9,
+"mission": 8,
+"path": "/downloads/l9/m8-homework.pdf",
+"pages": 1,
+"bytes": 60285,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l9/m9-lesson-plan",
@@ -2030,6 +6062,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l9/m9-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 9,
+"path": "/downloads/l9/m9-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1172826,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m9-homework",
+"kind": "homework",
+"level": 9,
+"mission": 9,
+"path": "/downloads/l9/m9-homework.pdf",
+"pages": 1,
+"bytes": 60458,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l9/m10-lesson-plan",
 "kind": "lesson-plan",
 "level": 9,
@@ -2040,6 +6096,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l9/m10-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 10,
+"path": "/downloads/l9/m10-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1150353,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m10-homework",
+"kind": "homework",
+"level": 9,
+"mission": 10,
+"path": "/downloads/l9/m10-homework.pdf",
+"pages": 1,
+"bytes": 60695,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l9/m11-lesson-plan",
@@ -2054,6 +6134,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l9/m11-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 11,
+"path": "/downloads/l9/m11-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1213229,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m11-homework",
+"kind": "homework",
+"level": 9,
+"mission": 11,
+"path": "/downloads/l9/m11-homework.pdf",
+"pages": 1,
+"bytes": 56661,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l9/m12-lesson-plan",
 "kind": "lesson-plan",
 "level": 9,
@@ -2064,6 +6168,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l9/m12-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 12,
+"path": "/downloads/l9/m12-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1223407,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m12-homework",
+"kind": "homework",
+"level": 9,
+"mission": 12,
+"path": "/downloads/l9/m12-homework.pdf",
+"pages": 1,
+"bytes": 60675,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l9/m13-lesson-plan",
@@ -2078,6 +6206,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l9/m13-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 13,
+"path": "/downloads/l9/m13-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1307253,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m13-homework",
+"kind": "homework",
+"level": 9,
+"mission": 13,
+"path": "/downloads/l9/m13-homework.pdf",
+"pages": 1,
+"bytes": 60030,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l9/m14-lesson-plan",
 "kind": "lesson-plan",
 "level": 9,
@@ -2088,6 +6240,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l9/m14-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 14,
+"path": "/downloads/l9/m14-flashcards-large.pdf",
+"pages": 20,
+"bytes": 828509,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m14-homework",
+"kind": "homework",
+"level": 9,
+"mission": 14,
+"path": "/downloads/l9/m14-homework.pdf",
+"pages": 1,
+"bytes": 57288,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l9/m15-lesson-plan",
@@ -2102,6 +6278,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l9/m15-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 15,
+"path": "/downloads/l9/m15-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1090731,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m15-homework",
+"kind": "homework",
+"level": 9,
+"mission": 15,
+"path": "/downloads/l9/m15-homework.pdf",
+"pages": 1,
+"bytes": 61433,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l9/m16-lesson-plan",
 "kind": "lesson-plan",
 "level": 9,
@@ -2112,6 +6312,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l9/m16-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 16,
+"path": "/downloads/l9/m16-flashcards-large.pdf",
+"pages": 20,
+"bytes": 937570,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m16-homework",
+"kind": "homework",
+"level": 9,
+"mission": 16,
+"path": "/downloads/l9/m16-homework.pdf",
+"pages": 1,
+"bytes": 60977,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l9/m17-lesson-plan",
@@ -2126,6 +6350,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l9/m17-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 17,
+"path": "/downloads/l9/m17-flashcards-large.pdf",
+"pages": 20,
+"bytes": 981050,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m17-homework",
+"kind": "homework",
+"level": 9,
+"mission": 17,
+"path": "/downloads/l9/m17-homework.pdf",
+"pages": 1,
+"bytes": 60895,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l9/m18-lesson-plan",
 "kind": "lesson-plan",
 "level": 9,
@@ -2136,6 +6384,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l9/m18-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 18,
+"path": "/downloads/l9/m18-flashcards-large.pdf",
+"pages": 20,
+"bytes": 993457,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m18-homework",
+"kind": "homework",
+"level": 9,
+"mission": 18,
+"path": "/downloads/l9/m18-homework.pdf",
+"pages": 1,
+"bytes": 59839,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l9/m19-lesson-plan",
@@ -2150,6 +6422,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l9/m19-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 19,
+"path": "/downloads/l9/m19-flashcards-large.pdf",
+"pages": 20,
+"bytes": 858887,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m19-homework",
+"kind": "homework",
+"level": 9,
+"mission": 19,
+"path": "/downloads/l9/m19-homework.pdf",
+"pages": 1,
+"bytes": 60742,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l9/m20-lesson-plan",
 "kind": "lesson-plan",
 "level": 9,
@@ -2160,6 +6456,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l9/m20-flashcards-large",
+"kind": "flashcards-large",
+"level": 9,
+"mission": 20,
+"path": "/downloads/l9/m20-flashcards-large.pdf",
+"pages": 20,
+"bytes": 544992,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l9/m20-homework",
+"kind": "homework",
+"level": 9,
+"mission": 20,
+"path": "/downloads/l9/m20-homework.pdf",
+"pages": 1,
+"bytes": 61873,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l10/m1-lesson-plan",
@@ -2174,6 +6494,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l10/m1-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 1,
+"path": "/downloads/l10/m1-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1274136,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m1-homework",
+"kind": "homework",
+"level": 10,
+"mission": 1,
+"path": "/downloads/l10/m1-homework.pdf",
+"pages": 1,
+"bytes": 60329,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l10/m2-lesson-plan",
 "kind": "lesson-plan",
 "level": 10,
@@ -2184,6 +6528,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l10/m2-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 2,
+"path": "/downloads/l10/m2-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1260231,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m2-homework",
+"kind": "homework",
+"level": 10,
+"mission": 2,
+"path": "/downloads/l10/m2-homework.pdf",
+"pages": 1,
+"bytes": 60575,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l10/m3-lesson-plan",
@@ -2198,6 +6566,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l10/m3-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 3,
+"path": "/downloads/l10/m3-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1328624,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m3-homework",
+"kind": "homework",
+"level": 10,
+"mission": 3,
+"path": "/downloads/l10/m3-homework.pdf",
+"pages": 1,
+"bytes": 60965,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l10/m4-lesson-plan",
 "kind": "lesson-plan",
 "level": 10,
@@ -2208,6 +6600,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l10/m4-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 4,
+"path": "/downloads/l10/m4-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1247948,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m4-homework",
+"kind": "homework",
+"level": 10,
+"mission": 4,
+"path": "/downloads/l10/m4-homework.pdf",
+"pages": 1,
+"bytes": 62166,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l10/m5-lesson-plan",
@@ -2222,6 +6638,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l10/m5-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 5,
+"path": "/downloads/l10/m5-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1181347,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m5-homework",
+"kind": "homework",
+"level": 10,
+"mission": 5,
+"path": "/downloads/l10/m5-homework.pdf",
+"pages": 1,
+"bytes": 61942,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l10/m6-lesson-plan",
 "kind": "lesson-plan",
 "level": 10,
@@ -2232,6 +6672,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l10/m6-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 6,
+"path": "/downloads/l10/m6-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1497399,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m6-homework",
+"kind": "homework",
+"level": 10,
+"mission": 6,
+"path": "/downloads/l10/m6-homework.pdf",
+"pages": 1,
+"bytes": 63977,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l10/m7-lesson-plan",
@@ -2246,6 +6710,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l10/m7-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 7,
+"path": "/downloads/l10/m7-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1093841,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m7-homework",
+"kind": "homework",
+"level": 10,
+"mission": 7,
+"path": "/downloads/l10/m7-homework.pdf",
+"pages": 1,
+"bytes": 63080,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l10/m8-lesson-plan",
 "kind": "lesson-plan",
 "level": 10,
@@ -2256,6 +6744,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l10/m8-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 8,
+"path": "/downloads/l10/m8-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1259703,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m8-homework",
+"kind": "homework",
+"level": 10,
+"mission": 8,
+"path": "/downloads/l10/m8-homework.pdf",
+"pages": 1,
+"bytes": 57690,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l10/m9-lesson-plan",
@@ -2270,6 +6782,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l10/m9-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 9,
+"path": "/downloads/l10/m9-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1438967,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m9-homework",
+"kind": "homework",
+"level": 10,
+"mission": 9,
+"path": "/downloads/l10/m9-homework.pdf",
+"pages": 1,
+"bytes": 62275,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l10/m10-lesson-plan",
 "kind": "lesson-plan",
 "level": 10,
@@ -2280,6 +6816,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l10/m10-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 10,
+"path": "/downloads/l10/m10-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1331635,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m10-homework",
+"kind": "homework",
+"level": 10,
+"mission": 10,
+"path": "/downloads/l10/m10-homework.pdf",
+"pages": 1,
+"bytes": 63413,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l10/m11-lesson-plan",
@@ -2294,6 +6854,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l10/m11-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 11,
+"path": "/downloads/l10/m11-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1340924,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m11-homework",
+"kind": "homework",
+"level": 10,
+"mission": 11,
+"path": "/downloads/l10/m11-homework.pdf",
+"pages": 1,
+"bytes": 55980,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l10/m12-lesson-plan",
 "kind": "lesson-plan",
 "level": 10,
@@ -2304,6 +6888,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l10/m12-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 12,
+"path": "/downloads/l10/m12-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1297108,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m12-homework",
+"kind": "homework",
+"level": 10,
+"mission": 12,
+"path": "/downloads/l10/m12-homework.pdf",
+"pages": 1,
+"bytes": 57628,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l10/m13-lesson-plan",
@@ -2318,6 +6926,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l10/m13-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 13,
+"path": "/downloads/l10/m13-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1198326,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m13-homework",
+"kind": "homework",
+"level": 10,
+"mission": 13,
+"path": "/downloads/l10/m13-homework.pdf",
+"pages": 1,
+"bytes": 60128,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l10/m14-lesson-plan",
 "kind": "lesson-plan",
 "level": 10,
@@ -2328,6 +6960,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l10/m14-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 14,
+"path": "/downloads/l10/m14-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1068750,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m14-homework",
+"kind": "homework",
+"level": 10,
+"mission": 14,
+"path": "/downloads/l10/m14-homework.pdf",
+"pages": 1,
+"bytes": 58074,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l10/m15-lesson-plan",
@@ -2342,6 +6998,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l10/m15-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 15,
+"path": "/downloads/l10/m15-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1313753,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m15-homework",
+"kind": "homework",
+"level": 10,
+"mission": 15,
+"path": "/downloads/l10/m15-homework.pdf",
+"pages": 1,
+"bytes": 60305,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l10/m16-lesson-plan",
 "kind": "lesson-plan",
 "level": 10,
@@ -2352,6 +7032,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l10/m16-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 16,
+"path": "/downloads/l10/m16-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1316853,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m16-homework",
+"kind": "homework",
+"level": 10,
+"mission": 16,
+"path": "/downloads/l10/m16-homework.pdf",
+"pages": 1,
+"bytes": 61786,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l10/m17-lesson-plan",
@@ -2366,6 +7070,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l10/m17-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 17,
+"path": "/downloads/l10/m17-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1288859,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m17-homework",
+"kind": "homework",
+"level": 10,
+"mission": 17,
+"path": "/downloads/l10/m17-homework.pdf",
+"pages": 1,
+"bytes": 60043,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l10/m18-lesson-plan",
 "kind": "lesson-plan",
 "level": 10,
@@ -2376,6 +7104,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l10/m18-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 18,
+"path": "/downloads/l10/m18-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1322733,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m18-homework",
+"kind": "homework",
+"level": 10,
+"mission": 18,
+"path": "/downloads/l10/m18-homework.pdf",
+"pages": 1,
+"bytes": 57547,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l10/m19-lesson-plan",
@@ -2390,6 +7142,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l10/m19-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 19,
+"path": "/downloads/l10/m19-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1460355,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m19-homework",
+"kind": "homework",
+"level": 10,
+"mission": 19,
+"path": "/downloads/l10/m19-homework.pdf",
+"pages": 1,
+"bytes": 62501,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l10/m20-lesson-plan",
 "kind": "lesson-plan",
 "level": 10,
@@ -2400,6 +7176,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l10/m20-flashcards-large",
+"kind": "flashcards-large",
+"level": 10,
+"mission": 20,
+"path": "/downloads/l10/m20-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1172907,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l10/m20-homework",
+"kind": "homework",
+"level": 10,
+"mission": 20,
+"path": "/downloads/l10/m20-homework.pdf",
+"pages": 1,
+"bytes": 64161,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l11/m1-lesson-plan",
@@ -2414,6 +7214,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l11/m1-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 1,
+"path": "/downloads/l11/m1-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1276430,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m1-homework",
+"kind": "homework",
+"level": 11,
+"mission": 1,
+"path": "/downloads/l11/m1-homework.pdf",
+"pages": 1,
+"bytes": 62271,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l11/m2-lesson-plan",
 "kind": "lesson-plan",
 "level": 11,
@@ -2424,6 +7248,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l11/m2-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 2,
+"path": "/downloads/l11/m2-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1013141,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m2-homework",
+"kind": "homework",
+"level": 11,
+"mission": 2,
+"path": "/downloads/l11/m2-homework.pdf",
+"pages": 1,
+"bytes": 61039,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l11/m3-lesson-plan",
@@ -2438,6 +7286,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l11/m3-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 3,
+"path": "/downloads/l11/m3-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1110170,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m3-homework",
+"kind": "homework",
+"level": 11,
+"mission": 3,
+"path": "/downloads/l11/m3-homework.pdf",
+"pages": 1,
+"bytes": 61455,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l11/m4-lesson-plan",
 "kind": "lesson-plan",
 "level": 11,
@@ -2448,6 +7320,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l11/m4-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 4,
+"path": "/downloads/l11/m4-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1015762,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m4-homework",
+"kind": "homework",
+"level": 11,
+"mission": 4,
+"path": "/downloads/l11/m4-homework.pdf",
+"pages": 1,
+"bytes": 59994,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l11/m5-lesson-plan",
@@ -2462,6 +7358,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l11/m5-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 5,
+"path": "/downloads/l11/m5-flashcards-large.pdf",
+"pages": 20,
+"bytes": 974332,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m5-homework",
+"kind": "homework",
+"level": 11,
+"mission": 5,
+"path": "/downloads/l11/m5-homework.pdf",
+"pages": 1,
+"bytes": 64455,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l11/m6-lesson-plan",
 "kind": "lesson-plan",
 "level": 11,
@@ -2472,6 +7392,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l11/m6-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 6,
+"path": "/downloads/l11/m6-flashcards-large.pdf",
+"pages": 20,
+"bytes": 401874,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m6-homework",
+"kind": "homework",
+"level": 11,
+"mission": 6,
+"path": "/downloads/l11/m6-homework.pdf",
+"pages": 1,
+"bytes": 60528,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l11/m7-lesson-plan",
@@ -2486,6 +7430,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l11/m7-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 7,
+"path": "/downloads/l11/m7-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1320697,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m7-homework",
+"kind": "homework",
+"level": 11,
+"mission": 7,
+"path": "/downloads/l11/m7-homework.pdf",
+"pages": 1,
+"bytes": 61576,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l11/m8-lesson-plan",
 "kind": "lesson-plan",
 "level": 11,
@@ -2496,6 +7464,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l11/m8-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 8,
+"path": "/downloads/l11/m8-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1021634,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m8-homework",
+"kind": "homework",
+"level": 11,
+"mission": 8,
+"path": "/downloads/l11/m8-homework.pdf",
+"pages": 1,
+"bytes": 60499,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l11/m9-lesson-plan",
@@ -2510,6 +7502,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l11/m9-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 9,
+"path": "/downloads/l11/m9-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1271731,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m9-homework",
+"kind": "homework",
+"level": 11,
+"mission": 9,
+"path": "/downloads/l11/m9-homework.pdf",
+"pages": 1,
+"bytes": 61142,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l11/m10-lesson-plan",
 "kind": "lesson-plan",
 "level": 11,
@@ -2520,6 +7536,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l11/m10-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 10,
+"path": "/downloads/l11/m10-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1023306,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m10-homework",
+"kind": "homework",
+"level": 11,
+"mission": 10,
+"path": "/downloads/l11/m10-homework.pdf",
+"pages": 1,
+"bytes": 61452,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l11/m11-lesson-plan",
@@ -2534,6 +7574,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l11/m11-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 11,
+"path": "/downloads/l11/m11-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1058504,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m11-homework",
+"kind": "homework",
+"level": 11,
+"mission": 11,
+"path": "/downloads/l11/m11-homework.pdf",
+"pages": 1,
+"bytes": 60933,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l11/m12-lesson-plan",
 "kind": "lesson-plan",
 "level": 11,
@@ -2544,6 +7608,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l11/m12-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 12,
+"path": "/downloads/l11/m12-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1182912,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m12-homework",
+"kind": "homework",
+"level": 11,
+"mission": 12,
+"path": "/downloads/l11/m12-homework.pdf",
+"pages": 1,
+"bytes": 63198,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l11/m13-lesson-plan",
@@ -2558,6 +7646,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l11/m13-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 13,
+"path": "/downloads/l11/m13-flashcards-large.pdf",
+"pages": 18,
+"bytes": 1106502,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m13-homework",
+"kind": "homework",
+"level": 11,
+"mission": 13,
+"path": "/downloads/l11/m13-homework.pdf",
+"pages": 1,
+"bytes": 63660,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l11/m14-lesson-plan",
 "kind": "lesson-plan",
 "level": 11,
@@ -2568,6 +7680,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l11/m14-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 14,
+"path": "/downloads/l11/m14-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1423543,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m14-homework",
+"kind": "homework",
+"level": 11,
+"mission": 14,
+"path": "/downloads/l11/m14-homework.pdf",
+"pages": 1,
+"bytes": 62885,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l11/m15-lesson-plan",
@@ -2582,6 +7718,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l11/m15-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 15,
+"path": "/downloads/l11/m15-flashcards-large.pdf",
+"pages": 20,
+"bytes": 880292,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m15-homework",
+"kind": "homework",
+"level": 11,
+"mission": 15,
+"path": "/downloads/l11/m15-homework.pdf",
+"pages": 1,
+"bytes": 66191,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l11/m16-lesson-plan",
 "kind": "lesson-plan",
 "level": 11,
@@ -2592,6 +7752,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l11/m16-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 16,
+"path": "/downloads/l11/m16-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1107790,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m16-homework",
+"kind": "homework",
+"level": 11,
+"mission": 16,
+"path": "/downloads/l11/m16-homework.pdf",
+"pages": 1,
+"bytes": 61994,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l11/m17-lesson-plan",
@@ -2606,6 +7790,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l11/m17-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 17,
+"path": "/downloads/l11/m17-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1511025,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m17-homework",
+"kind": "homework",
+"level": 11,
+"mission": 17,
+"path": "/downloads/l11/m17-homework.pdf",
+"pages": 1,
+"bytes": 63411,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l11/m18-lesson-plan",
 "kind": "lesson-plan",
 "level": 11,
@@ -2616,6 +7824,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l11/m18-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 18,
+"path": "/downloads/l11/m18-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1042079,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m18-homework",
+"kind": "homework",
+"level": 11,
+"mission": 18,
+"path": "/downloads/l11/m18-homework.pdf",
+"pages": 1,
+"bytes": 56297,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l11/m19-lesson-plan",
@@ -2630,6 +7862,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l11/m19-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 19,
+"path": "/downloads/l11/m19-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1428903,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m19-homework",
+"kind": "homework",
+"level": 11,
+"mission": 19,
+"path": "/downloads/l11/m19-homework.pdf",
+"pages": 1,
+"bytes": 63141,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l11/m20-lesson-plan",
 "kind": "lesson-plan",
 "level": 11,
@@ -2640,6 +7896,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l11/m20-flashcards-large",
+"kind": "flashcards-large",
+"level": 11,
+"mission": 20,
+"path": "/downloads/l11/m20-flashcards-large.pdf",
+"pages": 20,
+"bytes": 991418,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l11/m20-homework",
+"kind": "homework",
+"level": 11,
+"mission": 20,
+"path": "/downloads/l11/m20-homework.pdf",
+"pages": 1,
+"bytes": 67754,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l12/m1-lesson-plan",
@@ -2654,6 +7934,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l12/m1-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 1,
+"path": "/downloads/l12/m1-flashcards-large.pdf",
+"pages": 20,
+"bytes": 753628,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m1-homework",
+"kind": "homework",
+"level": 12,
+"mission": 1,
+"path": "/downloads/l12/m1-homework.pdf",
+"pages": 1,
+"bytes": 63185,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l12/m2-lesson-plan",
 "kind": "lesson-plan",
 "level": 12,
@@ -2664,6 +7968,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l12/m2-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 2,
+"path": "/downloads/l12/m2-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1147921,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m2-homework",
+"kind": "homework",
+"level": 12,
+"mission": 2,
+"path": "/downloads/l12/m2-homework.pdf",
+"pages": 1,
+"bytes": 63976,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l12/m3-lesson-plan",
@@ -2678,6 +8006,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l12/m3-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 3,
+"path": "/downloads/l12/m3-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1406847,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m3-homework",
+"kind": "homework",
+"level": 12,
+"mission": 3,
+"path": "/downloads/l12/m3-homework.pdf",
+"pages": 1,
+"bytes": 61646,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l12/m4-lesson-plan",
 "kind": "lesson-plan",
 "level": 12,
@@ -2688,6 +8040,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l12/m4-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 4,
+"path": "/downloads/l12/m4-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1575838,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m4-homework",
+"kind": "homework",
+"level": 12,
+"mission": 4,
+"path": "/downloads/l12/m4-homework.pdf",
+"pages": 1,
+"bytes": 61696,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l12/m5-lesson-plan",
@@ -2702,6 +8078,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l12/m5-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 5,
+"path": "/downloads/l12/m5-flashcards-large.pdf",
+"pages": 20,
+"bytes": 941749,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m5-homework",
+"kind": "homework",
+"level": 12,
+"mission": 5,
+"path": "/downloads/l12/m5-homework.pdf",
+"pages": 1,
+"bytes": 66009,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l12/m6-lesson-plan",
 "kind": "lesson-plan",
 "level": 12,
@@ -2712,6 +8112,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l12/m6-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 6,
+"path": "/downloads/l12/m6-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1242958,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m6-homework",
+"kind": "homework",
+"level": 12,
+"mission": 6,
+"path": "/downloads/l12/m6-homework.pdf",
+"pages": 1,
+"bytes": 63550,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l12/m7-lesson-plan",
@@ -2726,6 +8150,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l12/m7-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 7,
+"path": "/downloads/l12/m7-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1272274,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m7-homework",
+"kind": "homework",
+"level": 12,
+"mission": 7,
+"path": "/downloads/l12/m7-homework.pdf",
+"pages": 1,
+"bytes": 62219,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l12/m8-lesson-plan",
 "kind": "lesson-plan",
 "level": 12,
@@ -2736,6 +8184,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l12/m8-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 8,
+"path": "/downloads/l12/m8-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1351021,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m8-homework",
+"kind": "homework",
+"level": 12,
+"mission": 8,
+"path": "/downloads/l12/m8-homework.pdf",
+"pages": 1,
+"bytes": 60764,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l12/m9-lesson-plan",
@@ -2750,6 +8222,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l12/m9-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 9,
+"path": "/downloads/l12/m9-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1412377,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m9-homework",
+"kind": "homework",
+"level": 12,
+"mission": 9,
+"path": "/downloads/l12/m9-homework.pdf",
+"pages": 1,
+"bytes": 63956,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l12/m10-lesson-plan",
 "kind": "lesson-plan",
 "level": 12,
@@ -2760,6 +8256,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l12/m10-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 10,
+"path": "/downloads/l12/m10-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1270823,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m10-homework",
+"kind": "homework",
+"level": 12,
+"mission": 10,
+"path": "/downloads/l12/m10-homework.pdf",
+"pages": 1,
+"bytes": 62471,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l12/m11-lesson-plan",
@@ -2774,6 +8294,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l12/m11-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 11,
+"path": "/downloads/l12/m11-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1040628,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m11-homework",
+"kind": "homework",
+"level": 12,
+"mission": 11,
+"path": "/downloads/l12/m11-homework.pdf",
+"pages": 1,
+"bytes": 62667,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l12/m12-lesson-plan",
 "kind": "lesson-plan",
 "level": 12,
@@ -2784,6 +8328,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l12/m12-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 12,
+"path": "/downloads/l12/m12-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1256312,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m12-homework",
+"kind": "homework",
+"level": 12,
+"mission": 12,
+"path": "/downloads/l12/m12-homework.pdf",
+"pages": 1,
+"bytes": 61058,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l12/m13-lesson-plan",
@@ -2798,6 +8366,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l12/m13-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 13,
+"path": "/downloads/l12/m13-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1184671,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m13-homework",
+"kind": "homework",
+"level": 12,
+"mission": 13,
+"path": "/downloads/l12/m13-homework.pdf",
+"pages": 1,
+"bytes": 64041,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l12/m14-lesson-plan",
 "kind": "lesson-plan",
 "level": 12,
@@ -2808,6 +8400,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l12/m14-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 14,
+"path": "/downloads/l12/m14-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1224767,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m14-homework",
+"kind": "homework",
+"level": 12,
+"mission": 14,
+"path": "/downloads/l12/m14-homework.pdf",
+"pages": 1,
+"bytes": 63319,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l12/m15-lesson-plan",
@@ -2822,6 +8438,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l12/m15-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 15,
+"path": "/downloads/l12/m15-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1232998,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m15-homework",
+"kind": "homework",
+"level": 12,
+"mission": 15,
+"path": "/downloads/l12/m15-homework.pdf",
+"pages": 1,
+"bytes": 63291,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l12/m16-lesson-plan",
 "kind": "lesson-plan",
 "level": 12,
@@ -2832,6 +8472,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l12/m16-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 16,
+"path": "/downloads/l12/m16-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1334441,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m16-homework",
+"kind": "homework",
+"level": 12,
+"mission": 16,
+"path": "/downloads/l12/m16-homework.pdf",
+"pages": 1,
+"bytes": 62022,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l12/m17-lesson-plan",
@@ -2846,6 +8510,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l12/m17-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 17,
+"path": "/downloads/l12/m17-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1312258,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m17-homework",
+"kind": "homework",
+"level": 12,
+"mission": 17,
+"path": "/downloads/l12/m17-homework.pdf",
+"pages": 1,
+"bytes": 61373,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l12/m18-lesson-plan",
 "kind": "lesson-plan",
 "level": 12,
@@ -2856,6 +8544,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l12/m18-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 18,
+"path": "/downloads/l12/m18-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1626184,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m18-homework",
+"kind": "homework",
+"level": 12,
+"mission": 18,
+"path": "/downloads/l12/m18-homework.pdf",
+"pages": 1,
+"bytes": 62231,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 },
 {
 "id": "l12/m19-lesson-plan",
@@ -2870,6 +8582,30 @@
 "type": "lesson plan"
 },
 {
+"id": "l12/m19-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 19,
+"path": "/downloads/l12/m19-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1360568,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m19-homework",
+"kind": "homework",
+"level": 12,
+"mission": 19,
+"path": "/downloads/l12/m19-homework.pdf",
+"pages": 1,
+"bytes": 62062,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
+},
+{
 "id": "l12/m20-lesson-plan",
 "kind": "lesson-plan",
 "level": 12,
@@ -2880,6 +8616,30 @@
 "role": "teacher",
 "title": "老師教案＋課堂流程",
 "type": "lesson plan"
+},
+{
+"id": "l12/m20-flashcards-large",
+"kind": "flashcards-large",
+"level": 12,
+"mission": 20,
+"path": "/downloads/l12/m20-flashcards-large.pdf",
+"pages": 20,
+"bytes": 1328325,
+"role": "teacher",
+"title": "閃卡大圖版",
+"type": "flashcards"
+},
+{
+"id": "l12/m20-homework",
+"kind": "homework",
+"level": 12,
+"mission": 20,
+"path": "/downloads/l12/m20-homework.pdf",
+"pages": 1,
+"bytes": 65122,
+"role": "parent",
+"title": "回家練習單",
+"type": "worksheet"
 }
 ]
 }

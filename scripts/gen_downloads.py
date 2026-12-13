@@ -362,8 +362,190 @@ def build_lesson_plan(data, course, m, path):
     return doc.page
 
 
+# ─────────────────────────── 版型 2：老師閃卡大圖版 ───────────────────────────
+def word_image(en):
+    p = WORDS_IMG / f"{re.sub(r'[^a-z]', '', en.lower())}.png"
+    return p if p.exists() else None
+
+
+def build_flashcards_large(data, course, m, path):
+    """A4 橫式，一字兩頁（正面：圖＋英文大字；背面：中文、KK、例句），雙面列印對摺就是一張卡。
+    無圖單字（約 13%）正面改成大字＋KK。"""
+    L = m['level']
+    W, H = landscape(A4)
+    c = __import__('reportlab.pdfgen.canvas', fromlist=['Canvas']).Canvas(str(path), pagesize=landscape(A4))
+    c.setTitle(f"{clean(m['title'])} 閃卡大圖版｜{course['island']} 第 {m['id']} 課｜{BRAND}")
+    c.setAuthor(BRAND)
+    col = colors.HexColor(ISLAND_COLORS[L])
+    url = mission_url(course, m)
+
+    def frame(label):
+        c.setStrokeColor(col)
+        c.setLineWidth(2)
+        c.roundRect(10 * mm, 10 * mm, W - 20 * mm, H - 20 * mm, 6 * mm, stroke=1, fill=0)
+        c.setFillColor(col)
+        c.setFont('TC', 9)
+        c.drawString(16 * mm, H - 16 * mm, f"{course['island']}・第 {m['id']} 課　{clean(m['title'])}　{label}")
+        c.setFillColor(colors.HexColor('#777777'))
+        c.setFont('TC', 7.5)
+        c.drawString(16 * mm, 13 * mm, f"english.chparenting.com ｜ {BRAND} ｜ {LICENSE}")
+        renderPDF.draw(qr_drawing(url, 14 * mm), c, W - 32 * mm, 12 * mm)
+
+    def fit_font(text, font, max_size, max_w):
+        size = max_size
+        while size > 20 and pdfmetrics.stringWidth(text, font, size) > max_w:
+            size -= 4
+        return size
+
+    for w in m['words']:
+        # 正面
+        frame('正面')
+        img = word_image(w['en'])
+        en = clean(w['en'])
+        if img:
+            iw = ih = 95 * mm
+            c.drawImage(str(img), (W - iw) / 2, H / 2 - 18 * mm, iw, ih, mask='auto', preserveAspectRatio=True, anchor='c')
+            fs = fit_font(en, 'TC-Bold', 72, W - 60 * mm)
+            c.setFillColor(colors.HexColor('#222222'))
+            c.setFont('TC-Bold', fs)
+            c.drawCentredString(W / 2, 32 * mm, en)
+        else:
+            fs = fit_font(en, 'TC-Bold', 120, W - 60 * mm)
+            c.setFillColor(colors.HexColor('#222222'))
+            c.setFont('TC-Bold', fs)
+            c.drawCentredString(W / 2, H / 2 - 8 * mm, en)
+            if w['kk']:
+                c.setFont('KK', 30)
+                c.setFillColor(colors.HexColor('#666666'))
+                c.drawCentredString(W / 2, H / 2 - 32 * mm, clean(w['kk']))
+        c.showPage()
+        # 背面
+        frame('背面')
+        c.setFillColor(colors.HexColor('#222222'))
+        c.setFont('TC-Bold', 64)
+        c.drawCentredString(W / 2, H / 2 + 22 * mm, clean(w['zh']))
+        c.setFillColor(colors.HexColor('#555555'))
+        c.setFont('TC-Bold', 36)
+        c.drawCentredString(W / 2, H / 2 - 6 * mm, en)
+        if w['kk']:
+            c.setFont('KK', 26)
+            c.drawCentredString(W / 2, H / 2 - 22 * mm, clean(w['kk']))
+        if w['exampleSentence'] and w['exampleSentence'].lower() != w['en'].lower():
+            c.setFillColor(colors.HexColor('#333333'))
+            c.setFont('TC', 22)
+            c.drawCentredString(W / 2, H / 2 - 48 * mm, clean(w['exampleSentence']))
+            if w['exampleZh']:
+                c.setFillColor(colors.HexColor('#777777'))
+                c.setFont('TC', 15)
+                c.drawCentredString(W / 2, H / 2 - 60 * mm, clean(w['exampleZh']))
+        c.showPage()
+    c.save()
+    return len(m['words']) * 2
+
+
+# ─────────────────────────── 版型 3：回家練習單 ───────────────────────────
+def four_lines(width, rows=1, row_h=11 * mm):
+    """四線格（英文書寫練習）。"""
+    from reportlab.platypus import Flowable
+
+    class FourLines(Flowable):
+        def __init__(self):
+            super().__init__()
+            self.width, self.height = width, rows * row_h
+
+        def draw(self):
+            c = self.canv
+            for r in range(rows):
+                y0 = self.height - r * row_h
+                for i, dash in enumerate((False, True, False, False)):
+                    y = y0 - i * (row_h / 3.6) - 1
+                    c.setStrokeColor(colors.HexColor('#9FB3D9' if i in (0, 3) else '#C7D3EA'))
+                    c.setLineWidth(0.6)
+                    c.setDash([2, 2] if dash else [])
+                    c.line(0, y, width, y)
+                c.setDash([])
+    return FourLines()
+
+
+def build_homework(data, course, m, path):
+    """一頁 A4：單字表、三句句型、一個小任務、家長簽名欄、大 QR。老師發回家或家長自己印。"""
+    L = m['level']
+    body = S('body', 10)
+    story = []
+    story.append(P(f"<b>本週學到</b>　{esc(m['focus'] or m['theme'])}", S('intro', 10.5, color='#333333', space_after=4)))
+
+    story.append(section_title('① 今天的單字：請孩子看英文說中文，再看中文說英文', L))
+    words = m['words']
+    half = (len(words) + 1) // 2
+    cell = S('cell', 10, leading=14)
+    rows = []
+    for i in range(half):
+        row = []
+        for w in (words[i], words[i + half] if i + half < len(words) else None):
+            if w:
+                row += [P(f"<b>{esc(w['en'])}</b> {kk(w['kk'])}", cell), P(esc(w['zh']), cell), P('□ 會了', S('chk', 8.5, color='#888888'))]
+            else:
+                row += ['', '', '']
+        rows.append(row)
+    t = Table(rows, colWidths=[44 * mm, 27 * mm, 17 * mm] * 2)
+    t.setStyle(TableStyle([('GRID', (0, 0), (-1, -1), 0.4, colors.HexColor('#DDDDDD')), ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
+                           ('TOPPADDING', (0, 0), (-1, -1), 3), ('BOTTOMPADDING', (0, 0), (-1, -1), 3)]))
+    story += [t, Spacer(1, 3 * mm)]
+
+    story.append(section_title('② 三句話：爸媽唸中文，孩子說英文（說不出來爸媽先說一次，孩子跟一次）', L))
+    srows = [[P(f"<b>{esc(s['en'])}</b>", S('en', 11)), P(esc(s['zh']), S('zh', 9.5, color='#555555'))] for s in m['sentences'][:3]]
+    st = Table(srows, colWidths=[None, 62 * mm])
+    st.setStyle(TableStyle([('GRID', (0, 0), (-1, -1), 0.4, colors.HexColor('#DDDDDD')), ('TOPPADDING', (0, 0), (-1, -1), 4), ('BOTTOMPADDING', (0, 0), (-1, -1), 4)]))
+    story += [st, Spacer(1, 3 * mm)]
+
+    story.append(section_title('③ 寫寫看：把今天最喜歡的兩個單字寫在四線格裡', L))
+    story += [four_lines(182 * mm, rows=2, row_h=13 * mm), Spacer(1, 4 * mm)]
+
+    task = m['talkTimePrompts'][0] if m['talkTimePrompts'] else '用今天的單字說一句話。'
+    story.append(section_title('④ 開口任務：做到就打勾', L))
+    story.append(P(f"□ 對爸媽說：<b>{esc(task)}</b><br/>□ 打開網站這一課（掃右邊 QR），聽一次影片或故事，跟著念一遍。", S('task', 10.5, leading=17)))
+    story.append(Spacer(1, 5 * mm))
+
+    sig = Table([[P('家長簽名：______________________　日期：______________', S('sig', 10.5)),
+                  qr_drawing(mission_url(course, m), 30 * mm)]], colWidths=[None, 34 * mm])
+    sig.setStyle(TableStyle([('VALIGN', (0, 0), (-1, -1), 'MIDDLE'), ('LEFTPADDING', (0, 0), (-1, -1), 0)]))
+    story.append(sig)
+    story.append(P('掃 QR 回到網站看這一課的影片、玩遊戲；下一課的練習單每週四在 english.chparenting.com/downloads 上新。', S('note', 8.5, color='#777777')))
+
+    doc = LessonDoc(path, course, m, '回家練習單・親子 10 分鐘')
+    doc.build(story)
+    return doc.page
+
+
+# ─────────────────────────── 版型 4：著色圖 ───────────────────────────
+def build_coloring(data, course, m, path):
+    """A4 直式：線稿大圖（public/coloring/l{n}-m{id}.png，AI 批次生、Vega 抽查）、單字英中、四線格一行、QR。
+    沒有線稿的課不產（回 None）。"""
+    png = COLORING_DIR / f"l{m['level']}-m{m['id']}.png"
+    if not png.exists():
+        return None
+    L = m['level']
+    prompts = data.get('coloringWords', {}).get(f"l{L}-m{m['id']}")
+    words = prompts or [{'en': w['en'], 'zh': w['zh']} for w in m['words'][:2]]
+    story = []
+    size = 150 * mm
+    img = Image(str(png), width=size, height=size, kind='proportional')
+    img.hAlign = 'CENTER'
+    story += [img, Spacer(1, 4 * mm)]
+    label = '　　'.join(f"<b>{esc(w['en'])}</b> <font size=14 color='#555555'>{esc(w['zh'])}</font>" for w in words)
+    story.append(P(label, S('cw', 26, leading=34, align=TA_CENTER)))
+    story.append(Spacer(1, 4 * mm))
+    story.append(P('寫寫看：', S('lbl', 10, color='#666666')))
+    story.append(four_lines(182 * mm, rows=1, row_h=14 * mm))
+    story.append(Spacer(1, 3 * mm))
+    story.append(P('塗好顏色後，掃右上角 QR 到網站聽這個字怎麼念。', S('note', 9, color='#777777', align=TA_CENTER)))
+    doc = LessonDoc(path, course, m, '著色圖・塗完掃 QR 聽發音')
+    doc.build(story)
+    return doc.page
+
+
 # ─────────────────────────── 主流程 ───────────────────────────
-BUILDERS = {'lesson-plan': build_lesson_plan}
+BUILDERS = {'lesson-plan': build_lesson_plan, 'flashcards-large': build_flashcards_large, 'homework': build_homework, 'coloring': build_coloring}
 KIND_META = {
     'lesson-plan': {'role': 'teacher', 'title': '老師教案＋課堂流程', 'type': 'lesson plan'},
     'flashcards-large': {'role': 'teacher', 'title': '閃卡大圖版', 'type': 'flashcards'},
@@ -381,6 +563,8 @@ def main():
     kinds = [k for k in args.kinds.split(',') if k in BUILDERS]
 
     data = json.loads((CACHE / 'missions.json').read_text())
+    cp = CACHE / 'coloring-prompts.json'
+    data['coloringWords'] = {it['id']: it['words'] for it in json.loads(cp.read_text())} if cp.exists() else {}
     courses = {c['level']: c for c in data['courses']}
     missions = data['missions']
     if args.only:
