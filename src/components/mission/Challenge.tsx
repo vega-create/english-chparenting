@@ -10,6 +10,7 @@ import { playPraise, playReward } from '@/lib/vega-audio';
 import { track } from '@/lib/analytics';
 import { bumpDaily } from '@/lib/missionProgress';
 import SentenceMic from '@/components/mission/SentenceMic';
+import Zhuyin, { useZhuyin } from '@/components/Zhuyin';
 
 interface Props {
   challenges: QuizQuestion[];
@@ -83,6 +84,10 @@ export default function Challenge({ challenges, onComplete, praiseLevel = 'low',
 
   const q = challenges[current];
   const info = typeLabel[q.type] || typeLabel['fill-blank'];
+  // L1–L2 還不識字：題目國字上面標注音，家長可關（Vega 2026-12-13）
+  const ZHUYIN_MAX_LEVEL = 2;
+  const [zhuyinOn, toggleZhuyin] = useZhuyin();
+  const showZhuyin = level <= ZHUYIN_MAX_LEVEL;
 
   // speak imported from @/lib/speech
 
@@ -144,6 +149,12 @@ export default function Challenge({ challenges, onComplete, praiseLevel = 'low',
             }`} />
           ))}
         </div>
+        {showZhuyin && (
+          <button onClick={toggleZhuyin} aria-pressed={zhuyinOn} aria-label="注音開關"
+            className={`px-2 py-0.5 rounded-full text-xs font-bold border cursor-pointer ${zhuyinOn ? 'bg-sky-100 border-sky-300 text-sky-700' : 'bg-gray-100 border-gray-200 text-gray-400'}`}>
+            ㄅㄆㄇ
+          </button>
+        )}
         {combo >= 3 && (
           <div className="bg-orange-500 text-white px-3 py-1 rounded-full text-sm font-bold animate-bounce">
             🔥 Combo x{combo}!
@@ -194,7 +205,7 @@ export default function Challenge({ challenges, onComplete, praiseLevel = 'low',
           className="block w-full text-xl font-bold text-center text-gray-800 mb-6 active:scale-[0.99] transition cursor-pointer"
           aria-label="唸出題目"
         >
-          {q.question} <span className="text-base align-middle text-gray-400">🔊</span>
+          {showZhuyin ? <Zhuyin text={q.question} on={zhuyinOn} /> : q.question} <span className="text-base align-middle text-gray-400">🔊</span>
         </button>
 
         {/* 聽力題：加播放按鈕 */}

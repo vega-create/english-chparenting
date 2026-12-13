@@ -495,3 +495,8 @@ body {
   100% { transform: translateX(calc(var(--critter-dir,1) * -114vw)) translateY(0) scaleX(var(--critter-dir,1)) scale(1); opacity: 0; }
 }
 .ae-critter { animation-name: ae-critter-fly; animation-timing-function: ease-in-out; animation-fill-mode: both; filter: drop-shadow(0 3px 4px rgba(60,40,90,0.25)); }
+
+/* 注音：國字上方小字（Zhuyin.tsx）。行高拉開才放得下 rt */
+.zhuyin { line-height: 2.1; }
+.zhuyin ruby { ruby-position: over; ruby-align: center; }
+.zhuyin rt { font-size: 0.42em; font-weight: 400; letter-spacing: 0.02em; color: #64748b; }
