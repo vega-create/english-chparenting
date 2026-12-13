@@ -1,3 +1,4 @@
+-- ⚠️ 2026-12 已搬到 Cloudflare D1，現行 schema 見 migrations/d1/0001_init.sql；本檔留作對照，不要再執行。
 -- 冒險英語 ae_events 第二版欄位：版本標記 / A-B 分組 / 音檔來源
 -- 專案：lexcvcinmphkmavgswgn（與 learn / kids-studio / 記帳共用）
 --

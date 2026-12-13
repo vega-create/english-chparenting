@@ -1,5 +1,5 @@
 'use client';
-import { supa } from './supabase';
+import { api } from './api';
 import { APP_VERSION } from './version';
 import { defaultBucket } from './experiment';
 import { CONSENT_VERSION } from './research';
@@ -16,6 +16,10 @@ import { CONSENT_VERSION } from './research';
  */
 
 const CONSENT_KEY = 'ae_research_consent';
+
+/** 目前登入的帳號 id（AuthProvider 設定）。只用來判斷「要不要打需要登入的端點」，不會送到伺服器。 */
+let userId: string | null = null;
+export function setAnalyticsUser(id: string | null) { userId = id; }
 
 export type EventKind =
   | 'lesson_start' | 'lesson_end' | 'answer' | 'replay' | 'speak' | 'session'
@@ -61,24 +65,15 @@ export async function setConsent(on: boolean): Promise<boolean> {
   if (typeof window === 'undefined') return false;
   if (on) localStorage.setItem(CONSENT_KEY, '1');
   else localStorage.removeItem(CONSENT_KEY);
-  try {
-    const { data } = await supa().auth.getUser();
-    const uid = data.user?.id;
-    if (!uid) return false;
-    return await recordConsent(uid, on);
-  } catch {
-    return false;
-  }
+  if (!userId) return false;           // 沒登入：只存本機，登入時 syncConsentToCloud 會補
+  return recordConsent(userId, on);
 }
 
-/** 寫一筆同意／撤回紀錄。supabase-js 不會 throw，要看回傳的 error。 */
+/** 寫一筆同意／撤回紀錄到 /api/me/consents（伺服器用 cookie 認人；沒登入會回 401 → false） */
 async function recordConsent(uid: string, on: boolean): Promise<boolean> {
-  const { error } = await supa().from('ae_consents').insert({
-    user_id: uid,
-    consented: on,
-    consent_version: CONSENT_VERSION,
-    device_id: deviceId(),
-    app_version: APP_VERSION,
+  const { error } = await api('/api/me/consents', {
+    method: 'POST',
+    json: { consented: on, consent_version: CONSENT_VERSION, device_id: deviceId(), app_version: APP_VERSION },
   });
   if (error) return false;
   try { localStorage.setItem(CONSENT_SYNCED_KEY, uid); } catch { /* ignore */ }
@@ -96,9 +91,6 @@ export async function syncConsentToCloud(uid: string): Promise<void> {
 // ── 批次送出 ────────────────────────────────────────────
 let queue: Record<string, unknown>[] = [];
 let timer: ReturnType<typeof setTimeout> | null = null;
-let userId: string | null = null;
-
-export function setAnalyticsUser(id: string | null) { userId = id; }
 
 const MAX_QUEUE = 200;   // 離線太久就丟掉最舊的，不讓記憶體無限長
 
@@ -107,12 +99,12 @@ async function flush() {
   if (!queue.length) return;
   const batch = queue;
   queue = [];
-  try {
-    const { error } = await supa().from('ae_events').insert(batch);
-    if (error) throw error;
-  } catch {
-    // 記錄失敗不影響學習；先放回佇列，恢復連線（online）或下一批時再送
-    queue = [...batch, ...queue].slice(-MAX_QUEUE);
+  // 一次最多 50 筆（伺服器上限）；失敗的放回佇列，恢復連線（online）或下一批時再送。記錄失敗不影響學習。
+  for (let i = 0; i < batch.length; i += 50) {
+    const chunk = batch.slice(i, i + 50);
+    const { error } = await api('/api/events', { method: 'POST', json: chunk });
+    if (error && error.status !== 400) queue = [...chunk, ...queue].slice(-MAX_QUEUE);
+    // 400 = 伺服器判定格式不合，重送也不會過，直接丟掉這批
   }
 }
 
@@ -127,7 +119,7 @@ export function track(e: LearnEvent) {
   if (typeof window === 'undefined' || !hasConsent()) return;
   queue.push({
     device_id: deviceId(),
-    user_id: userId,
+    // user_id 不由前端填：伺服器從 session cookie 決定（有登入才有）
     app_version: APP_VERSION,   // 改版後的資料才切得開
     bucket: defaultBucket(),    // A/B 分組，之後要做因果推論用
     kind: e.kind,
@@ -149,7 +141,7 @@ export function track(e: LearnEvent) {
 /**
  * 退出時的匿名狀態快照，給退出問卷一起寫入。
  * 完全不含身分欄位——只回答「退出時大概是什麼狀態」，不回答「是誰」。
- * 沒登入的話多半拿不到事件數（RLS 讀不到），回傳 null 就好，不要硬猜。
+ * 沒登入的話拿不到事件數（伺服器只回自己的），回傳 null 就好，不要硬猜。
  */
 export async function exitContext(): Promise<{
   events_count: number | null; lessons_done: number | null;
@@ -157,21 +149,10 @@ export async function exitContext(): Promise<{
 }> {
   const base = { events_count: null, lessons_done: null, had_pretest: false,
                  bucket: defaultBucket(), app_version: APP_VERSION };
-  try {
-    const { data } = await supa().auth.getUser();
-    const uid = data.user?.id;
-    if (!uid) return base;
-    const { data: rows } = await supa().from('ae_events').select('kind').eq('user_id', uid);
-    if (!rows) return base;
-    return {
-      ...base,
-      events_count: rows.length,
-      lessons_done: rows.filter(r => r.kind === 'lesson_end').length,
-      had_pretest: rows.some(r => r.kind === 'pretest'),
-    };
-  } catch {
-    return base;
-  }
+  if (!userId) return base;
+  const { data } = await api<{ events_count: number; lessons_done: number; had_pretest: boolean }>('/api/me/events/summary');
+  if (!data) return base;
+  return { ...base, events_count: data.events_count, lessons_done: data.lessons_done, had_pretest: data.had_pretest };
 }
 
 /**
@@ -190,21 +171,15 @@ export async function exitContext(): Promise<{
 export async function deleteMyResearchData(): Promise<'ok' | 'not-logged-in' | 'error'> {
   queue = [];                       // 還沒送出的先丟掉，不然刪完又被補寫進去
   if (timer) { clearTimeout(timer); timer = null; }
-  try {
-    const { data } = await supa().auth.getUser();
-    const uid = data.user?.id;
-    if (!uid) return 'not-logged-in';
-
-    const { error } = await supa().from('ae_events').delete().eq('user_id', uid);
-    if (error) return 'error';
-    // 撤回也要留紀錄（consented=false），跟 setConsent 走同一張表
-    try { localStorage.removeItem(CONSENT_KEY); } catch { /* ignore */ }
-    // 撤回紀錄沒寫成功也算失敗：資料已刪，但審計軌跡缺一筆，讓 UI 顯示錯誤、使用者可再按一次
-    const recorded = await recordConsent(uid, false);
-    return recorded ? 'ok' : 'error';
-  } catch {
-    return 'error';
-  }
+  if (!userId) return 'not-logged-in';
+  // 伺服器端一個交易：刪掉自己的事件 ＋ 寫一筆 consented=false 的撤回紀錄，一起成功或一起失敗（審計軌跡不會缺）
+  const { error } = await api('/api/me/events', {
+    method: 'DELETE',
+    json: { consent_version: CONSENT_VERSION, device_id: deviceId(), app_version: APP_VERSION },
+  });
+  if (error) return error.status === 401 ? 'not-logged-in' : 'error';
+  try { localStorage.removeItem(CONSENT_KEY); localStorage.setItem(CONSENT_SYNCED_KEY, userId); } catch { /* ignore */ }
+  return 'ok';
 }
 
 /** 關頁前把還沒送的補送掉 */

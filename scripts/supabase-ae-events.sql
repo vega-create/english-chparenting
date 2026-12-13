@@ -1,3 +1,4 @@
+-- ⚠️ 2026-12 已搬到 Cloudflare D1，現行 schema 見 migrations/d1/0001_init.sql；本檔留作對照，不要再執行。
 -- 冒險英語：學習行為記錄（給日後論文用的資料）
 -- 專案：lexcvcinmphkmavgswgn（與 learn / kids-studio / 記帳共用）
 --

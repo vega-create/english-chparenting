@@ -1,3 +1,4 @@
+-- ⚠️ 2026-12 已搬到 Cloudflare D1，現行 schema 見 migrations/d1/0001_init.sql；本檔留作對照，不要再執行。
 -- 冒險英語：讓家長可以刪掉自己孩子的研究資料（撤回權）
 -- 專案：lexcvcinmphkmavgswgn（與 learn / kids-studio / 記帳共用）
 --

@@ -1,0 +1,20 @@
+{
+  // Cloudflare Pages 設定：靜態輸出（out/）＋ functions/ 裡的 Pages Functions。
+  // `wrangler pages deploy out` 與 `wrangler pages dev out` 都會讀這個檔，D1 binding 跟著走。
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "english-chparenting",
+  "compatibility_date": "2024-09-23",
+  "compatibility_flags": ["nodejs_compat"],
+  "pages_build_output_dir": "out",
+  // D1：使用者、孩子進度、研究事件、同意／退出紀錄（schema 在 migrations/d1/）。
+  // database_id 由 Vega 執行 `npx wrangler d1 create adventure-english` 後貼進來（見 README「切換步驟」）。
+  // 本機 `wrangler pages dev` 不需要真實 id，佔位字串也能跑在本機 D1（.wrangler/state）。
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "adventure-english",
+      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "migrations_dir": "migrations/d1"
+    }
+  ]
+}

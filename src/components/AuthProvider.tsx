@@ -1,7 +1,6 @@
 'use client';
 import { createContext, useContext, useEffect, useState, useCallback } from 'react';
-import { supa } from '@/lib/supabase';
-import { toAuthUser, syncKids, pushProgress, retryPendingSync, deleteKidCloud, signInWithGoogle, signOut, type AuthUser } from '@/lib/auth';
+import { getUser, syncKids, pushProgress, retryPendingSync, deleteKidCloud, signInWithGoogle, signOut, type AuthUser } from '@/lib/auth';
 import type { Progress } from '@/lib/missionProgress';
 import { setAnalyticsUser, syncConsentToCloud, flushPendingEvents } from '@/lib/analytics';
 
@@ -16,34 +15,33 @@ const AuthCtx = createContext<Ctx>({ user: null, loading: true, signIn: () => {}
 
 export const useAuth = () => useContext(AuthCtx);
 
+/** Google 導回來時網址會帶 ?signed_in=1：拿掉它並回傳 true，當成「剛登入」事件 */
+function consumeSignedInFlag(): boolean {
+  if (typeof window === 'undefined') return false;
+  const url = new URL(window.location.href);
+  if (url.searchParams.get('signed_in') !== '1') return false;
+  url.searchParams.delete('signed_in');
+  window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash);
+  return true;
+}
+
 export default function AuthProvider({ children }: { children: React.ReactNode }) {
   const [user, setUser] = useState<AuthUser | null>(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     let alive = true;
-
-    supa().auth.getSession().then(({ data }) => {
+    const justSignedIn = consumeSignedInFlag();
+    getUser().then(u => {
       if (!alive) return;
-      const u = toAuthUser(data.session?.user ?? null);
       setUser(u);
       setAnalyticsUser(u?.id ?? null);
       setLoading(false);
-      if (u) syncKids(u.id).then(() => retryPendingSync(u.id));   // 登入狀態還在 → 合併雲端與本機，再補送上次沒成功的存檔
+      if (!u) return;
+      syncKids(u.id).then(() => retryPendingSync(u.id));   // 登入狀態還在 → 合併雲端與本機，再補送上次沒成功的存檔
+      if (justSignedIn) syncConsentToCloud(u.id);          // 剛登入：登入前就在本機同意過的話，補一筆同意紀錄
     });
-
-    const { data: sub } = supa().auth.onAuthStateChange((event, session) => {
-      const u = toAuthUser(session?.user ?? null);
-      setUser(u);
-      setAnalyticsUser(u?.id ?? null);
-      setLoading(false);
-      if (u && event === 'SIGNED_IN') {
-        syncKids(u.id).then(() => retryPendingSync(u.id));   // 剛登入 → 搬家
-        syncConsentToCloud(u.id);                            // 登入前就在本機同意過的話，補一筆同意紀錄
-      }
-    });
-
-    return () => { alive = false; sub.subscription.unsubscribe(); };
+    return () => { alive = false; };
   }, []);
 
   // 進度存檔時，有登入就同步「正在玩的孩子」上雲端；刪孩子也同步刪雲端
@@ -70,7 +68,9 @@ export default function AuthProvider({ children }: { children: React.ReactNode }
   }, [user]);
 
   const signIn = useCallback((redirectPath?: string) => { signInWithGoogle(redirectPath); }, []);
-  const logout = useCallback(() => { signOut().then(() => setUser(null)); }, []);
+  const logout = useCallback(() => {
+    signOut().then(() => { setUser(null); setAnalyticsUser(null); });
+  }, []);
 
   return (
     <AuthCtx.Provider value={{ user, loading, signIn, logout }}>

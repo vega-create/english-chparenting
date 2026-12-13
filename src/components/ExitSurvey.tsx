@@ -1,6 +1,6 @@
 'use client';
 import { useState } from 'react';
-import { supa } from '@/lib/supabase';
+import { api } from '@/lib/api';
 import { playClick } from '@/lib/sfx';
 
 /**
@@ -47,14 +47,16 @@ export default function ExitSurvey({ exitType, context, onClose }: Props) {
    * 只在有填時才寫的話，流失率會被嚴重低估。
    */
   async function record(withAnswers: boolean) {
-    try {
-      await supa().from('ae_withdrawals').insert({
+    // 寫不進去也不擋使用者，當事人的權利優先於研究方便（api() 不會 throw）
+    await api('/api/withdrawals', {
+      method: 'POST',
+      json: {
         ...context,
         exit_type: exitType,
         reason: withAnswers ? reason : null,
         comment: withAnswers ? (comment.trim() || null) : null,
-      });
-    } catch { /* 寫不進去也不擋使用者，當事人的權利優先於研究方便 */ }
+      },
+    });
   }
 
   async function send() {

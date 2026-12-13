@@ -6,9 +6,9 @@
  * - 靜態資源（圖片/字型/JS/CSS）：cache-first —— 這些檔名有 hash，不會過期
  * - 音檔（R2）：stale-while-revalidate —— 先播快取（不用等），同時背景抓新版，
  *   下次就是新的。（v1 用 cache-first，結果換了音檔使用者永遠聽到舊的）
- * - 不快取：AdSense、任何第三方追蹤
+ * - 不碰：/api/*（登入導向、進度同步，一律直接走網路，連 navigate 的 fallback 都不接手）、AdSense、任何第三方追蹤
  */
-const VERSION = 'v3';   // 改版號會自動清掉舊快取（v3：2026-08-09 換了 7 個中文旁白與角色音檔）
+const VERSION = 'v4';   // 改版號會自動清掉舊快取（v4：2026-12 /api/* 不經 SW；v3：2026-08-09 換了 7 個中文旁白與角色音檔）
 const PAGE_CACHE = `pages-${VERSION}`;
 const ASSET_CACHE = `assets-${VERSION}`;
 const AUDIO_CACHE = `audio-${VERSION}`;
@@ -39,7 +39,8 @@ function isAsset(url) {
          /\.(webp|png|jpg|jpeg|svg|woff2?|css|js)$/.test(url.pathname);
 }
 function skip(url) {
-  return url.hostname.includes('googlesyndication') ||
+  return (url.origin === self.location.origin && url.pathname.startsWith('/api/')) ||
+         url.hostname.includes('googlesyndication') ||
          url.hostname.includes('googletagmanager') ||
          url.hostname.includes('google-analytics') ||
          url.hostname.includes('doubleclick');
