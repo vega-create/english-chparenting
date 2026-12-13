@@ -14,7 +14,7 @@
 - **節奏**：每週固定上新一「週包」（老師包＋家長包），沿用部落格排程建置的 `NEXT_PUBLIC_BUILD_DATE` 機制。
 - **第一版（MVP）順序**：老師教案 PDF → 課堂音檔 zip → 老師閃卡 → 著色圖，加上雙入口下載頁與每份素材的獨立頁，約 5–6 個工作天（著色圖另需 Vega 產圖時間）。單字卡、連連看、家長教案移到第二版。
 - **量測**：下載事件寫 Cloudflare D1（與 Supabase 搬遷計畫對齊），用 Pages Function 收，能看老師與家長各自的週回訪。
-- **需要 Vega 決定的**：教案的課堂流程固定文字、著色圖怎麼產、老師端要不要登入、音檔授權文字、上新星期幾、LINE／Email 等（第 5.4 節共 15 項）。
+- **已定案**（第 5.4 節）：全部免登入、週四上新、白底印刷風、每頁印 QR、第一版不做 LINE／Email、12 級同步各一課、Vega 寫 L3 教案範本、著色圖 AI 批次先做 L1–L4、授權文字「可課堂使用與影印、不得販售或上傳」、年級三段對應、整島合集第二版、首頁底部加老師小卡。
 
 ## 1. 網站現況盤點：哪些東西已經可以直接變成下載素材
 
@@ -193,7 +193,7 @@ L1–L2 題目的國字注音，由 `scripts/gen_zhuyin.py` 用 pypinyin 產生�
 
 - **內容**：每課一張 A4 線稿，主題是該課 1–2 個代表單字（`words[0..1]`）或 `story[]` 場景，下方印英文單字與中文、四線格描寫一行、本課 QR。低年級家長最常搜「英文 著色 下載」，也是最容易被分享到社群的素材。
 - **為什麼不能全自動**：現有 897 張 `public/words` 是彩色去背圖，用 Pillow 邊緣偵測轉線稿品質參差，Vega 之前也判斷不可行。要新產線稿。
-- **產出方式（兩案擇一，見 5.4 待決）**：
+- **產出方式（Vega 已定 A 案，先做 L1–L4；B 案保留備用）**：
   - A. **AI 批次生圖**：沿用 repo 既有的生圖指令文件（`單字圖生成指令.md`、`課程介紹頁生圖指令.md`）風格，寫一份「兒童著色線稿」提示詞模板，由腳本依 240 課的代表單字批次送出，產 `public/coloring/l{n}-m{id}.png`；Vega 抽查替換不好的。成本看模型，240 張約數百元台幣。
   - B. **Canva 批次**：用 Canva 的線稿元素與批次建立功能，一島 20 張一次做；品質穩但手工多，適合先做 L1–L4 的 80 張。
 - **PDF 組版**：有線稿檔後，排版（加單字、四線格、QR、頁尾）由同一支 `gen_downloads.py` 自動做。
@@ -226,7 +226,7 @@ scripts/gen_downloads.py
 - **為什麼不用 Node 產 PDF**：pdfkit／pdf-lib 處理中文字型與排版比 reportlab 麻煩，且 repo 內 Pillow 工具鏈已經成熟。只用 Node 做「TS → JSON」這一步，避免用正規表示式解析 16,000 行的 TS。
 - **為什麼建置時產而不是先產好 commit 進 repo**：240 課 × 多種 ≈ 1,500–2,000 個 PDF，約 400–800 MB，commit 進 git 會讓 repo 膨脹，Cloudflare Pages 也有單檔 25 MB 與總檔數 20,000 的限制（檔數沒問題，大小要注意「整島單字卡」別超過 25 MB）。建置時產出 1–2 分鐘可接受。
 - **替代方案（如果建置時間介意）**：產好後上傳 R2（`adventure-audio` bucket 已有，或新開 `adventure-downloads`），網站只放連結。缺點是「排程露出」要自己管 R2 的檔名，建議第一版先放 `public/downloads/`，之後再搬。
-- **PDF 內嵌版權與來源**：每頁頁尾印「english.chparenting.com ｜ 冒險英語 ｜ 免費下載，可用於課堂教學，請勿販售」，分享出去的 PDF 本身就是導流。老師端素材的授權文字要明確允許課堂使用與影印（見 5.4）。
+- **PDF 內嵌版權與來源**：每頁頁尾印「english.chparenting.com ｜ 冒險英語 ｜ 可用於課堂教學與影印，不得販售或上傳到其他平台」（Vega 已定），分享出去的 PDF 本身就是導流。
 
 ---
 
@@ -274,7 +274,7 @@ scripts/gen_downloads.py
   ```
   用 `inline` 讓手機點了直接預覽，再由瀏覽器分享或列印。音檔 zip 在 R2，用 R2 自己的 `Content-Disposition: attachment` 設定。
 
-### 3.4 Email／LINE 提醒的可行性
+### 3.4 Email／LINE 提醒的可行性（Vega 已定：第一版都不做，保留為第二版選項）
 
 | 方案 | 可行性 | 成本 | 說明 |
 |---|---|---|---|
@@ -283,7 +283,7 @@ scripts/gen_downloads.py
 | **Email 電子報** | 中 | 現有登入已收 Email，但**沒有行銷同意**，不能直接拿來發電子報 | 要另外加「訂閱每週教案／單字卡」勾選框，存 D1 `ae_subscribers` 表（老師端尤其值得做：備課老師最願意留 Email）；寄送用 Cloudflare Email Service（repo 有 cloudflare-email-service skill 可參考）或 Resend 免費額度 3,000 封/月。每週四由 GitHub Actions 排程觸發一個 Worker 寄出。工作量約 2 天。 |
 | **瀏覽器推播（Web Push）** | 低 | 已有 `sw.js`／PWA，但 iOS 家長裝 PWA 的比例低 | 不建議。 |
 
-建議順序：LINE 官方帳號人工發（第一週就能做）→ Email 訂閱（第二階段，自動化）→ LINE API（好友過 200 再評估）。
+第二版若要做，建議順序：LINE 官方帳號人工發 → Email 訂閱（D1 存名單，老師端最願意留 Email）→ LINE API（好友過 200 再評估）。
 
 ### 3.5 讓家長「回來」的其他小機制
 
@@ -339,7 +339,7 @@ Google Search Console 替 `/downloads/` 路徑建一個篩選器，每月看曝�
 
 ---
 
-## 5. 實作順序、要改的檔案、工作量、待決事項
+## 5. 實作順序、要改的檔案、工作量、決定紀錄
 
 ### 5.1 第一版（MVP）：約 5–6 個工作天，老師線優先
 
@@ -349,13 +349,13 @@ Google Search Console 替 `/downloads/` 路徑建一個篩選器，每月看曝�
 |---|---|---|---|
 | 1 | TS → JSON：`npm i -D tsx`；`scripts/dump-missions.ts` 用 tsx 把 `MISSIONS`、`COURSES` 輸出到 `.cache/missions.json`；`package.json` 加 `"predownloads"` 與 `"downloads"` script，`build` 前串接 | `scripts/dump-missions.ts`、`package.json`、`.gitignore`（加 `.cache/`、`public/downloads/`） | 0.5 天 |
 | 2 | **老師教案 PDF**（2A.1）：`scripts/gen_downloads.py` 的第一個版型，四段課堂流程＋單字句型總表＋QR；放字型 `scripts/fonts/NotoSansTC-*.otf`；輸出 `public/downloads/...` 與 `src/data/downloads.json` | `scripts/gen_downloads.py`、`scripts/fonts/`、`scripts/requirements.txt` | 1.5 天 |
-| 2b | 教案固定文字：Vega 寫四段「怎麼帶」（老師版約 10 段）、12 段島級教學提醒；家長版可先沿用 | `src/data/lesson-plan-text.ts` | Vega 半天 |
+| 2b | 教案固定文字：**Vega 先寫 L3 一課完整教案當範本**，實作者抽成四段「怎麼帶」約 10 段與 12 島教學提醒，存成資料檔；範本到手前用佔位文字跑版型 | `src/data/lesson-plan-text.ts` | Vega 半天＋抽句型 0.25 天 |
 | 3 | **課堂音檔 zip**（2A.3）：`scripts/build_audio_zips.py` 依 `lessonPath` 規則組網址、HEAD 檢查覆蓋率、下載、zip（含 README.txt）、`wrangler r2 object put` 上傳；輸出覆蓋率報表給 Vega 看哪些級沒有拆讀音 | `scripts/build_audio_zips.py`、`downloads.json` 加 zip 連結 | 1 天 |
 | 4 | **老師閃卡大圖版**（2A.2）＋**回家練習單**（2B.9）：兩個簡單版型加進 `gen_downloads.py` | `scripts/gen_downloads.py` | 0.5 天 |
-| 5 | **著色圖**（2B.8）：線稿由 Vega 決定 A／B 案後產出到 `public/coloring/`；腳本只做排版（單字、四線格、QR） | `public/coloring/`、`scripts/gen_downloads.py`、（A 案）`scripts/gen_coloring_prompts.py` | 排版 0.25 天；線稿另計（A 案批次約半天＋Vega 抽查；B 案 Canva 手工 L1–L4 約 2 天） |
+| 5 | **著色圖**（2B.8）：已定 A 案，AI 批次生 L1–L4 共 80 張線稿到 `public/coloring/`，Vega 抽查；腳本做排版（單字、四線格、QR） | `public/coloring/`、`scripts/gen_coloring_prompts.py`、`scripts/gen_downloads.py` | 提示詞與批次 0.5 天、排版 0.25 天、Vega 抽查另計 |
 | 6 | 排程表：`src/data/download-schedule.ts`，20 週 × 12 級；`publishAt` 從 Vega 決定的起始週四開始 | `src/data/download-schedule.ts` | 0.25 天 |
 | 7 | 頁面：雙入口 `/downloads`、`/downloads/teachers`、`/downloads/parents`、各自的島頁與素材獨立頁；metadata、JSON-LD、預覽圖；老師端「你教幾年級」、家長端讀孩子進度 | `src/app/downloads/**`、`src/lib/downloads.ts` | 1.25 天 |
-| 8 | 導流入口：`/parents` 的 `SUPPLY` 加卡；`MissionComplete.tsx` 加「印這課的回家練習單」；`Footer.tsx` 加「老師資源」「家長下載」；首頁加一張「給老師」卡 | `src/app/parents/page.tsx`、`src/components/mission/MissionComplete.tsx`、`src/components/Footer.tsx`、`src/app/home/page.tsx` | 0.25 天 |
+| 8 | 導流入口：`/parents` 的 `SUPPLY` 加卡；`MissionComplete.tsx` 加「印這課的回家練習單」；`Footer.tsx` 加「老師資源」「家長下載」；首頁**底部**加一張「給老師」小卡（不動主視覺） | `src/app/parents/page.tsx`、`src/components/mission/MissionComplete.tsx`、`src/components/Footer.tsx`、`src/app/home/page.tsx` | 0.25 天 |
 | 9 | 量測：Pages Function `functions/api/events.ts` 寫 D1；`analytics.ts` 加 `trackPublic`；`/privacy` 補說明 | `functions/api/events.ts`、`wrangler.jsonc`（D1 binding）、`src/lib/analytics.ts`、`src/app/privacy/page.tsx` | 0.5 天（若搬遷計畫已建好 D1 與 API，降為 0.25） |
 | 10 | 建置與排程：兩個 workflow 加 `setup-python` ＋ `pip install -r scripts/requirements.txt` ＋ `npm run downloads`；`scheduled-publish.yml` 到期判斷加 `download-schedule.ts`；`sitemap.ts` 加下載頁；`_headers` 加 PDF 規則 | `.github/workflows/deploy.yml`、`.github/workflows/scheduled-publish.yml`、`src/app/sitemap.ts`、`public/_headers` | 0.25 天 |
 
@@ -384,30 +384,25 @@ Google Search Console 替 `/downloads/` 路徑建一個篩選器，每月看曝�
 - **音檔授權**：ElevenLabs 合成語音的商用授權允許散布音檔，但 zip 流到外面後無法控制用途，授權文字要寫清楚「限課堂教學、不得販售或上傳到其他平台」。
 - **著色圖品質**：AI 線稿常有斷線、閉合不全，印出來孩子不好塗；每張都要 Vega 看過，這是第一版唯一無法全自動的環節。
 
-### 5.4 需要 Vega 決定的事項
+### 5.4 決定紀錄（Vega 2026-12-13 已定案）
 
-1. **下載要不要登入？** 建議不用：免登入才有 SEO 與分享外溢；「個人化證書」與「整島合集」留給登入用戶當誘因。
-2. **每週上新的星期幾與第一個上新日？** 建議週四，第一週選 MVP 上線後的第一個週四。
-3. **PDF 的美術方向**：跟網站一樣的羊皮紙＋木牌風（可重用 `public/images/ui/`），還是乾淨的白底印刷風（省墨、家長更願意印）？建議白底、只在標頭用島嶼色，單字圖彩色。
-4. **要不要在 PDF 印 QR Code** 連回那一課的網頁？（reportlab 內建 QR，零成本，建議要。）
-5. **LINE 官方帳號**：現在有沒有？要不要以冒險英語名義開一個，還是用 chparenting 既有帳號？
-6. **Email 訂閱要不要做**、用 Cloudflare Email Service 還是 Resend？
-7. **隱私頁要補匿名下載統計的說明**，文字由 Vega 定稿。
-8. **「本週推薦課」是 12 級同步各一課**（本文建議），還是只推低年級 L1–L4（流量主力）？
-9. **教案的固定文字由誰寫、什麼時候寫？** 腳本做好前就要有初稿，建議 Vega 先寫 L1 一課的完整教案當範本，再抽成固定句型。
-10. **連連看類第一版要收哪幾個題型？** 建議英中連連看、圈出正確的字、找一找三個必有，填空圈選與拼拼看 L3 起才出。
+| # | 事項 | 決定 | 對實作的影響 |
+|---|---|---|---|
+| 1 | 下載要不要登入／留 Email | **全部免登入**，含老師端音檔 zip | 不做訂閱表單；zip 之後再視數據當訂閱誘因 |
+| 2 | 每週上新日 | **週四** 台北 00:10 | `download-schedule.ts` 的 `publishAt` 全部落在週四；第一個上新日＝MVP 上線後第一個週四 |
+| 3 | PDF 美術方向 | **白底印刷風**，標頭用島嶼色，單字圖彩色 | `gen_downloads.py` 不載入羊皮紙背景圖，省墨也省檔案大小 |
+| 4 | PDF 印 QR 連回課程頁 | **要**，每份都印 | reportlab 內建 QR，老師教案、回家練習單、著色圖都放 |
+| 5 | 提醒管道（LINE／Email） | **第一版都不做**，先靠 SEO 與社群貼文 | 3.4 節保留為第二版選項；每週四的 FB／IG 貼文仍建議做 |
+| 6 | 隱私頁文字 | 採用：「下載行為會以匿名方式記錄，用來統計受歡迎的素材，不含任何個人資料」 | 直接寫進 `src/app/privacy/page.tsx` |
+| 7 | 本週推薦課範圍 | **12 級同步各一課**，20 週走完一輪 | 排程表 20 × 12 |
+| 8 | 老師教案固定文字 | **Vega 自己寫 L3 一課的完整教案當範本**，再由實作者抽成固定句型與 12 島提醒 | 步驟 2b 改為「等 Vega 的 L3 範本」；範本到手前先用佔位文字跑版型 |
+| 9 | 著色圖線稿 | **AI 批次生圖，先做 L1–L4 共 80 張**，Vega 抽查替換 | 新增 `scripts/gen_coloring_prompts.py` 產提示詞；L5 以上看數據再補 |
+| 10 | 授權文字 | 白話一句：**「可用於課堂教學與影印，不得販售或上傳到其他平台」** | 印在每頁頁尾與 zip 的 README.txt |
+| 11 | 老師端年級對應 | **小一二→L1–L4、小三四→L5–L8、小五六→L9–L12** | `src/lib/downloads.ts` 的 `gradeToLevels()` |
+| 12 | 老師整島合集 | **要，第二版再做** | 第一版只出每課單檔 |
+| 13 | 首頁老師入口 | **底部加一張小卡**（「給爸媽的文章」區旁），不動主視覺；Footer 也加連結 | 步驤 8 的 `src/app/home/page.tsx` 改動限底部 |
 
----
-
-**老師線新增（Vega 2026-12-13 指示後）**
-
-11. **老師教案的課堂流程固定文字由誰寫？** 四段 35 分鐘的「怎麼帶」約 10 段，建議 Vega 先寫 L3 一課的完整版當範本。要不要請一位現職國小英語老師看過一輪？
-12. **著色圖用 A 案（AI 批次生線稿）還是 B 案（Canva 手工）？** 先做 L1–L4 的 80 張，還是 240 張一次做？
-13. **老師端要不要登入或留 Email 才能下載 zip？** 建議第一版不要（回訪先建立起來），但 zip 是最有價值的素材，之後可以當「留 Email 訂閱」的誘因。
-14. **音檔與 PDF 的授權文字**：「可課堂使用與影印、不得販售、不得上傳到其他平台」這樣寫可以嗎？要不要標 CC BY-NC-ND？
-15. **「你教幾年級」的對應**：小一二→L1–L4、小三四→L5–L8、小五六→L9–L12 這樣分可以嗎？還是依 `courses.ts` 的 `tag` 另有對應？
-16. **老師端要不要有「整島合集」**（20 課教案一本、閃卡一本）？檔案會接近 25 MB 上限，可能要拆上下冊。
-17. **首頁要不要加「給老師」入口？** 目前首頁全是給孩子與家長的視覺，加老師卡會改到首頁版面。
+未定、第二版再問：連連看類第一版要收哪幾個題型（已整個移到第二版）、老師端評量單是否要答案頁分開下載。
 
 ## 附錄 A：PDF 版面草稿（文字示意）
 
