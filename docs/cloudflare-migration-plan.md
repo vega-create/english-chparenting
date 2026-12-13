@@ -2,6 +2,8 @@
 
 > 2026-12-13 階段一（盤點＋計畫，不改程式）。照 `~/Desktop/learn-chparenting` 的做法。
 > 看完請直接回「照這個做」或指出要改的地方，再進階段二。
+>
+> **2026-12-13 Vega 已確認「照這個做」，階段二已實作**（八項待決依本文建議值：D1 `adventure-english`、沿用同一個 OAuth 用戶端、`ae_public_events` 一起建、`CONSENT_VERSION` 不升版；本機登入用 `scripts/mock-google.mjs`）。操作步驟以 README「切換步驟」為準。實作時多發現一件事：`public/sw.js` 的 navigate fallback 會把 `/api/auth/callback/google` 的導向吃掉、回傳快取的首頁，已改成 Service Worker 不碰 `/api/*`（v4）。
 
 ---
 

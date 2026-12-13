@@ -1,3 +1,4 @@
+-- ⚠️ 2026-12 已搬到 Cloudflare D1，現行 schema 見 migrations/d1/0001_init.sql；本檔留作對照，不要再執行。
 -- 冒險英語：多孩子帳號（一個家長 Google 帳號底下可有多個孩子，各自一份進度）
 -- 2026-08-22。在 Supabase SQL Editor 執行一次即可。ae_progress 保留當舊資料來源（登入時會搬進 ae_kids）。
 

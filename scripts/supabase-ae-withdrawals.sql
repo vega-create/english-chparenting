@@ -1,3 +1,4 @@
+-- ⚠️ 2026-12 已搬到 Cloudflare D1，現行 schema 見 migrations/d1/0001_init.sql；本檔留作對照，不要再執行。
 -- 冒險英語：退出紀錄（撤回研究同意時留下的匿名「墓碑」）
 -- 專案：lexcvcinmphkmavgswgn（與 learn / kids-studio / 記帳共用）
 --

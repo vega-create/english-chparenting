@@ -6,6 +6,18 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "dev"],
       "port": 3000
+    },
+    {
+      "name": "pages-dev",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["wrangler", "pages", "dev", "out", "--port", "8788"],
+      "port": 8788
+    },
+    {
+      "name": "mock-google",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["scripts/mock-google.mjs"],
+      "port": 8799
     }
   ]
 }

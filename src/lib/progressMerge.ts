@@ -1,4 +1,4 @@
-// 兩份進度合併（本機 × 雲端、孩子 × 孩子）。純函式、不碰 supabase，方便單獨測試。
+// 兩份進度合併（本機 × 雲端、孩子 × 孩子）。純函式、不碰網路，方便單獨測試。
 import { normalizeProgress, parseDay, type Progress } from './missionProgress';
 
 /** a 比 b 晚（或一樣）就回 a；解析不了的日期視為最早 */

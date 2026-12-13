@@ -121,7 +121,7 @@ export default function PrivacyPage() {
 
         <Section title="五、資料放在哪">
           <p>
-            登入與進度資料存在 Supabase（資料庫服務），連線全程加密。
+            登入與進度資料存在 Cloudflare D1（資料庫服務），連線全程加密。
             音檔存在 Cloudflare R2。網站本身由 Cloudflare Pages 提供。
             這些服務可能位於台灣境外。
           </p>
