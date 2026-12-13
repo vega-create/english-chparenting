@@ -96,6 +96,13 @@ export default function PrivacyPage() {
           </p>
         </Section>
 
+        <Section title="三之一、下載素材">
+          <p>
+            下載行為會以匿名方式記錄，用來統計受歡迎的素材，不含任何個人資料。
+            記錄的只有隨機裝置代號、下載了哪一份、從哪個頁面點的；不需要登入，也不受上面研究同意的影響。
+          </p>
+        </Section>
+
         <Section title="四、廣告與 Cookie">
           <p>
             這個網站是免費的，靠 Google AdSense 的廣告維持營運成本。

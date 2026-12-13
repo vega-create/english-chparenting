@@ -3,6 +3,7 @@ import { COURSES, WORLDS } from '@/data/courses';
 import { ISLANDS } from './adventure-map/island/[slug]/page';
 import { MISSIONS } from '@/data/missions';
 import { BLOG_POSTS } from '@/data/blog-posts';
+import { publishedItems, itemPagePath, islandPagePath, KINDS_FOR_ROLE } from '@/lib/downloads';
 
 const BASE = 'https://english.chparenting.com';
 
@@ -94,6 +95,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'yearly',
       priority: 0.6,
     });
+  }
+
+  // 下載頁（docs/downloads-plan.md 3.3）：雙入口、島頁、已上新的素材獨立頁；未到 publishAt 的不列
+  for (const path of ['/downloads', '/downloads/teachers', '/downloads/parents']) {
+    entries.push({ url: `${BASE}${path}`, lastModified: now, changeFrequency: 'weekly', priority: 0.8 });
+  }
+  for (const role of ['teacher', 'parent'] as const) {
+    for (const course of COURSES) {
+      entries.push({ url: `${BASE}${islandPagePath(role, course.level)}`, lastModified: now, changeFrequency: 'weekly', priority: 0.6 });
+    }
+    for (const item of publishedItems()) {
+      if (!KINDS_FOR_ROLE[role].includes(item.kind) || (item.kind === 'homework' && role !== 'parent')) continue;
+      entries.push({ url: `${BASE}${itemPagePath(item, role)}`, lastModified: new Date(item.publishAt), changeFrequency: 'weekly', priority: 0.7 });
+    }
   }
 
   return entries;

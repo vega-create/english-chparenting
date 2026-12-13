@@ -5,3 +5,10 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: geolocation=(), microphone=(self), camera=(), payment=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+# 下載素材 PDF：快取一週；inline 讓手機點了直接預覽再列印（docs/downloads-plan.md 3.3）
+/downloads/*.pdf
+  Cache-Control: public, max-age=604800
+  Content-Disposition: inline
+/downloads/previews/*
+  Cache-Control: public, max-age=604800

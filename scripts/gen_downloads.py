@@ -544,13 +544,67 @@ def build_coloring(data, course, m, path):
     return doc.page
 
 
+# ─────────────────────────── 預覽圖（素材獨立頁的 OG 圖，1200×630）───────────────────────────
+PREVIEW_DIR = OUT_DIR / 'previews'
+_pil_fonts = {}
+
+
+def _pf(size, bold=False):
+    from PIL import ImageFont
+    key = (size, bold)
+    if key not in _pil_fonts:
+        _pil_fonts[key] = ImageFont.truetype(str(CACHE / ('NotoSansTC-Bold.ttf' if bold else 'NotoSansTC-Regular.ttf')), size)
+    return _pil_fonts[key]
+
+
+def build_preview(course, m, kind, path):
+    """用 Pillow 直接畫（不依賴 poppler）：島色帶、課名、素材種類、單字列。"""
+    from PIL import Image as PImage, ImageDraw
+    W, H = 1200, 630
+    col = ISLAND_COLORS[m['level']]
+    im = PImage.new('RGB', (W, H), 'white')
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, W, 150], fill=col)
+    d.text((60, 36), f"{course['world']}・{course['island']}　第 {m['id']} 課", font=_pf(30), fill='white')
+    d.text((60, 80), clean(m['title']), font=_pf(48, True), fill='white')
+    d.text((60, 190), KIND_META[kind]['title'], font=_pf(44, True), fill='#222222')
+    d.text((60, 255), f"{clean(m['titleEn'])}　｜　{KIND_META[kind]['blurb']}", font=_pf(26), fill='#555555')
+    y = 330
+    line, lines = [], []
+    for w in m['words']:
+        token = f"{clean(w['en'])} {clean(w['zh'])}"
+        if sum(len(t) for t in line) + len(token) > 46 and line:
+            lines.append(line)
+            line = []
+        line.append(token)
+    if line:
+        lines.append(line)
+    for ln in lines[:3]:
+        d.text((60, y), '　'.join(ln), font=_pf(30), fill='#333333')
+        y += 50
+    d.rectangle([0, H - 70, W, H], fill='#F4F4F4')
+    d.text((60, H - 52), f"english.chparenting.com/downloads　免費下載・{LICENSE}", font=_pf(22), fill='#666666')
+    # 右側放島圖
+    img_rel = course.get('image')
+    if img_rel:
+        ip = ROOT / 'public' / img_rel.lstrip('/')
+        if ip.exists():
+            try:
+                isl = PImage.open(ip).convert('RGBA')
+                isl.thumbnail((300, 300))
+                im.paste(isl, (W - isl.width - 60, 170), isl)
+            except Exception:  # noqa: BLE001
+                pass
+    im.save(path, optimize=True)
+
+
 # ─────────────────────────── 主流程 ───────────────────────────
 BUILDERS = {'lesson-plan': build_lesson_plan, 'flashcards-large': build_flashcards_large, 'homework': build_homework, 'coloring': build_coloring}
 KIND_META = {
-    'lesson-plan': {'role': 'teacher', 'title': '老師教案＋課堂流程', 'type': 'lesson plan'},
-    'flashcards-large': {'role': 'teacher', 'title': '閃卡大圖版', 'type': 'flashcards'},
-    'homework': {'role': 'parent', 'title': '回家練習單', 'type': 'worksheet'},
-    'coloring': {'role': 'parent', 'title': '著色圖', 'type': 'worksheet'},
+    'lesson-plan': {'role': 'teacher', 'title': '老師教案＋課堂流程', 'type': 'lesson plan', 'blurb': '35 分鐘四段流程、單字句型總表、字謎'},
+    'flashcards-large': {'role': 'teacher', 'title': '閃卡大圖版', 'type': 'flashcards', 'blurb': 'A4 一字一張，正面圖＋英文、背面中文 KK 例句'},
+    'homework': {'role': 'parent', 'title': '回家練習單', 'type': 'worksheet', 'blurb': '單字、三句話、四線格、開口任務、家長簽名'},
+    'coloring': {'role': 'parent', 'title': '著色圖', 'type': 'worksheet', 'blurb': '線稿、單字、四線格，塗完掃 QR 聽發音'},
 }
 
 
@@ -582,9 +636,12 @@ def main():
             pages = BUILDERS[kind](data, course, m, path)
             if pages is None:
                 continue
+            PREVIEW_DIR.mkdir(parents=True, exist_ok=True)
+            build_preview(course, m, kind, PREVIEW_DIR / f"l{m['level']}-m{m['id']}-{kind}.png")
             items.append({'id': f"l{m['level']}/m{m['id']}-{kind}", 'kind': kind, 'level': m['level'], 'mission': m['id'],
                           'path': f"/downloads/l{m['level']}/m{m['id']}-{kind}.pdf", 'pages': pages, 'bytes': path.stat().st_size,
-                          **KIND_META[kind]})
+                          'preview': f"/downloads/previews/l{m['level']}-m{m['id']}-{kind}.png",
+                          'role': KIND_META[kind]['role'], 'title': KIND_META[kind]['title'], 'type': KIND_META[kind]['type']})
     print(f'產出 {len(items)} 份 PDF → {OUT_DIR.relative_to(ROOT)}')
     if not args.only and not args.no_manifest:
         MANIFEST.write_text(json.dumps({'generatedAt': data['generatedAt'], 'items': items}, ensure_ascii=False, indent=0) + '\n')
