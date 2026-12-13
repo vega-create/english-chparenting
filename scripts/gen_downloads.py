@@ -595,7 +595,7 @@ def build_preview(course, m, kind, path):
                 im.paste(isl, (W - isl.width - 60, 170), isl)
             except Exception:  # noqa: BLE001
                 pass
-    im.save(path, optimize=True)
+    im.save(path, quality=82, optimize=True)
 
 
 # ─────────────────────────── 主流程 ───────────────────────────
@@ -637,10 +637,10 @@ def main():
             if pages is None:
                 continue
             PREVIEW_DIR.mkdir(parents=True, exist_ok=True)
-            build_preview(course, m, kind, PREVIEW_DIR / f"l{m['level']}-m{m['id']}-{kind}.png")
+            build_preview(course, m, kind, PREVIEW_DIR / f"l{m['level']}-m{m['id']}-{kind}.jpg")
             items.append({'id': f"l{m['level']}/m{m['id']}-{kind}", 'kind': kind, 'level': m['level'], 'mission': m['id'],
                           'path': f"/downloads/l{m['level']}/m{m['id']}-{kind}.pdf", 'pages': pages, 'bytes': path.stat().st_size,
-                          'preview': f"/downloads/previews/l{m['level']}-m{m['id']}-{kind}.png",
+                          'preview': f"/downloads/previews/l{m['level']}-m{m['id']}-{kind}.jpg",
                           'role': KIND_META[kind]['role'], 'title': KIND_META[kind]['title'], 'type': KIND_META[kind]['type']})
     print(f'產出 {len(items)} 份 PDF → {OUT_DIR.relative_to(ROOT)}')
     if not args.only and not args.no_manifest:
