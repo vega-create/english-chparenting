@@ -4,7 +4,7 @@ import { speakChinese } from '@/lib/speech';
 import GameButton from '@/components/GameButton';
 import type { QuizQuestion } from '@/data/missions';
 import { speak } from '@/lib/speech';
-import { playLesson, findLessonAudio, SLOW_CLIP_RATE, SLOW_TTS_RATE, type LessonAudioIndex } from '@/lib/audio';
+import { playLesson, playZhQuestion, findLessonAudio, SLOW_CLIP_RATE, SLOW_TTS_RATE, type LessonAudioIndex } from '@/lib/audio';
 import { playCorrect, playWrong } from '@/lib/sfx';
 import { playPraise, playReward } from '@/lib/vega-audio';
 import { track } from '@/lib/analytics';
@@ -55,13 +55,18 @@ export default function Challenge({ challenges, onComplete, praiseLevel = 'low',
     // 拼字題：題目是「拼拼看：h _ l l o」，中文語音念不出底線那串（孩子按喇叭沒聲音）。
     // 改成只念「拼拼看」，接著播那個單字的錄音——先聽到字，再拼。
     if (q.type === 'spell') {
-      const t1 = setTimeout(() => speakChinese('拼拼看'), 350);
+      const t1 = setTimeout(() => sayZh('拼拼看'), 350);
       const t2 = setTimeout(() => sayAnswer(q.answer), 1500);
       return () => { clearTimeout(t1); clearTimeout(t2); };
     }
-    const t = setTimeout(() => speakChinese(q.question), 350);
+    const t = setTimeout(() => sayZh(q.question), 350);
     return () => clearTimeout(t);
   }, [current]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // 中文題目：先播 Anna Su 預錄（Vega 2026-12-13：手機機器語音太難聽），沒錄到的才用機器語音
+  async function sayZh(text: string) {
+    if (!(await playZhQuestion(text))) speakChinese(text);
+  }
 
   // 題目的答案多半是課文單字，先試真人錄音，沒有才用 TTS
   // slow：🐢 慢速再聽一次
@@ -185,7 +190,7 @@ export default function Challenge({ challenges, onComplete, praiseLevel = 'low',
         )}
 
         <button
-          onClick={() => (q.type === 'spell' ? sayAnswer(q.answer) : speakChinese(q.question))}
+          onClick={() => (q.type === 'spell' ? sayAnswer(q.answer) : sayZh(q.question))}
           className="block w-full text-xl font-bold text-center text-gray-800 mb-6 active:scale-[0.99] transition cursor-pointer"
           aria-label="唸出題目"
         >

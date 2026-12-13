@@ -95,6 +95,22 @@ export const lessonPath = {
   letter:   (c: string, kind: 'capital' | 'lower' | 'word') => `letters/${c.toUpperCase()}-${kind}.mp3`,
 };
 
+/** 中文題目錄音檔名：題目原文 UTF-8 的 FNV-1a 32 位元 hex。
+ *  必須跟 scripts/gen_zh_questions.py 的 fnv1a() 一致。R2：lessons/zh/<hash>.mp3 */
+export function zhSlug(text: string): string {
+  let h = 0x811c9dc5;
+  for (const b of new TextEncoder().encode(text)) {
+    h ^= b;
+    h = Math.imul(h, 0x01000193) >>> 0;
+  }
+  return h.toString(16).padStart(8, '0');
+}
+
+/** 播中文題目：先播 Anna Su 預錄（v3），沒有錄音才回 false，呼叫端改用機器語音 */
+export function playZhQuestion(text: string): Promise<boolean> {
+  return playLesson(`zh/${zhSlug(text)}.mp3`);
+}
+
 /** 題目答案當檔名：小寫、非字母數字換底線、去掉頭尾底線。
  *  跟 wordSlug 不同——這裡要保留字間分隔，不然 "a cat" 和 "acat" 會撞在一起。 */
 export function quizSlug(text: string): string {
