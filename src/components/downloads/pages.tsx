@@ -6,7 +6,7 @@ import { DOWNLOAD_SCHEDULE, publishAtFor } from '@/data/download-schedule';
 import {
   BUILD_DATE, KIND_INFO, KINDS_FOR_ROLE, ROLE_INFO, courseOf, currentWeek, findItem, fmtBytes, fmtDate, isPublished,
   islandPagePath, itemPagePath, itemsForMission, itemsForRole, missionOf, nextWeek, publishedItems, seoDescription, seoTitle,
-  type Role,
+  type DownloadKind, type Role,
 } from '@/lib/downloads';
 import ItemCard from './ItemCard';
 import ThisWeekPicker from './ThisWeekPicker';
@@ -169,9 +169,12 @@ export function IslandPage({ role, slug }: { role: Role; slug: string }) {
 // ── 素材獨立頁（/downloads/teachers/l3-market-street/m5-lesson-plan）──────────────────────
 /** 只產已上新的頁（3.3「未上架頁面策略」）；回家練習單只在家長端有獨立頁 */
 export function itemParams(role: Role) {
-  return publishedItems()
-    .filter(i => KINDS_FOR_ROLE[role].includes(i.kind) && (i.kind !== 'homework' || role === 'parent'))
-    .map(i => ({ island: courseOf(i.level).slug, item: `m${i.mission}-${i.kind}` }));
+  const ok = (i: { kind: DownloadKind }) => KINDS_FOR_ROLE[role].includes(i.kind) && (i.kind !== 'homework' || role === 'parent');
+  let items = publishedItems().filter(ok);
+  // output: export 不接受空的 generateStaticParams（第一個週四之前還沒有任何素材上新）：
+  // 退回第一份未上新的素材當佔位頁，它不在 sitemap、也沒有任何連結指過去（過關頁本來就可印這一課）。
+  if (items.length === 0) items = itemsForRole(role, { publishedOnly: false }).filter(ok).slice(0, 1);
+  return items.map(i => ({ island: courseOf(i.level).slug, item: `m${i.mission}-${i.kind}` }));
 }
 
 export function itemMetadata(role: Role, slug: string, itemSlug: string): Metadata {
