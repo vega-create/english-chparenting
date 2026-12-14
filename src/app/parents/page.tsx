@@ -18,6 +18,7 @@ const SUPPLY = [
   { img: '/images/parents/card-books.webp', t: '推薦書單', d: '精選英文繪本與橋樑書', href: '/books', btn: 'from-green-500 to-green-700' },
   { img: '/images/parents/card-blog.webp', t: '學習攻略', d: '家長必讀的英文學習方法', href: '/blog', btn: 'from-orange-500 to-orange-600' },
   { img: '/images/parents/card-map.webp', t: '學習地圖', d: '看看各島嶼學習重點與對應能力', href: '/adventure-map', btn: 'from-blue-500 to-blue-700' },
+  { img: '/images/parents/card-blog.webp', t: '本週下載', d: '著色圖、回家練習單，每週四上新', href: '/downloads/parents', btn: 'from-pink-500 to-rose-600' },
 ];
 
 /**

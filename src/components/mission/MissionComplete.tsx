@@ -13,6 +13,7 @@ import { SLOW_TTS_RATE } from '@/lib/audio';
 import { recordMissionComplete } from '@/lib/missionProgress';
 import Link from 'next/link';
 import { postsForLevel } from '@/data/blog-posts';
+import { itemsForMission } from '@/lib/downloads';
 
 interface Props {
   missionTitle: string;
@@ -56,6 +57,8 @@ export default function MissionComplete({ missionTitle, missionTitleEn, stars, s
   const maxStars = scoredMax;
   const courseLevel = Number(courseSlug.match(/^l(\d+)-/)?.[1] ?? 0);
   const parentPost = courseLevel ? postsForLevel(courseLevel, 1)[0] : undefined;
+  // 這一課的回家練習單：過關頁永遠可印，不受每週排程限制（docs/downloads-plan.md 3.1）
+  const homework = courseLevel ? itemsForMission(courseLevel, missionId).find(i => i.kind === 'homework') : undefined;
   const [quizDone, setQuizDone] = useState(false);
   const [quizCurrent, setQuizCurrent] = useState(0);
   const [quizScore, setQuizScore] = useState(0);
@@ -228,6 +231,17 @@ export default function MissionComplete({ missionTitle, missionTitleEn, stars, s
 
           {/* 剛拿到星星，這是最有說服力的時機講「不登入會不見」 */}
           <LoginNudge variant="inline" />
+
+          {/* 給旁邊的爸媽：印這課的回家練習單（PDF 直接開） */}
+          {homework && (
+            <a href={homework.url} target="_blank" rel="noopener" className="no-underline text-left bg-white/80 border border-amber-100 rounded-2xl px-4 py-3 flex items-center gap-3 hover:bg-amber-50 transition">
+              <span className="text-2xl flex-shrink-0">🖨</span>
+              <span>
+                <span className="block text-[11px] font-bold text-amber-600">給爸媽：印這課的回家練習單</span>
+                <span className="block text-sm font-bold text-gray-700 leading-snug">單字、三句話、開口任務，一頁 A4 · 免費</span>
+              </span>
+            </a>
+          )}
 
           {/* 給旁邊的爸媽：這個 Level 的陪玩配套文（小小的，不搶孩子的按鈕） */}
           {parentPost && (

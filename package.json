@@ -4,6 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "dump:missions": "tsx scripts/dump-missions.ts",
+    "downloads": "npm run dump:missions && python3 scripts/gen_downloads.py",
+    "prebuild": "npm run downloads",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
@@ -23,6 +26,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.1.7",
     "tailwindcss": "^4",
+    "tsx": "^4.23.16",
     "typescript": "^5"
   }
 }

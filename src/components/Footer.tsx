@@ -21,6 +21,8 @@ export default function Footer() {
             <li><Link href="/guide" className="hover:text-purple-600 no-underline">冒險規則</Link></li>
             <li><Link href="/books" className="hover:text-purple-600 no-underline">推薦書單</Link></li>
             <li><Link href="/parents" className="hover:text-purple-600 no-underline">家長中心</Link></li>
+            <li><Link href="/downloads/teachers" className="hover:text-purple-600 no-underline">老師資源：教案・音檔・閃卡</Link></li>
+            <li><Link href="/downloads/parents" className="hover:text-purple-600 no-underline">家長下載：著色圖・練習單</Link></li>
             {/* AdSense 規定放廣告的站必須有可從各頁到達的隱私權說明 */}
             <li><Link href="/privacy" className="hover:text-purple-600 no-underline">隱私權與資料使用</Link></li>
           </ul>

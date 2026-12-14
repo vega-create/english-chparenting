@@ -727,6 +727,20 @@ export default function LayeredBanner() {
         </div>
       </section>
 
+      {/* ===== 給老師的小卡（5.4 #13：只在底部加一張，不動主視覺） ===== */}
+      <section className="px-3 sm:px-4 md:px-6 pb-8" style={{ background: "#fdf0d5" }}>
+        <div className="max-w-6xl mx-auto">
+          <Link href="/downloads/teachers" onClick={() => playClick()}
+            className="no-underline flex items-center gap-4 bg-white rounded-3xl border-2 border-amber-200 shadow-md px-5 py-4 hover:-translate-y-0.5 hover:shadow-lg transition">
+            <span className="text-4xl flex-shrink-0">🧑‍🏫</span>
+            <span className="min-w-0">
+              <span className="block font-black text-purple-800 text-base md:text-lg">老師備課資源：每課教案、課堂音檔、閃卡，免登入免費下載</span>
+              <span className="block text-xs md:text-sm text-gray-500 mt-0.5">每週四上新 12 級各一課，印出來照著上 50 分鐘 →</span>
+            </span>
+          </Link>
+        </div>
+      </section>
+
       {/* ===== Footer（用 div 不用 footer，避開 layout 的 body footer{display:none}） ===== */}
       <div className="py-6 px-4 text-center" style={{ background: "#fdf0d5" }}>
         <div className="flex flex-wrap justify-center gap-4 text-sm text-gray-500 mb-2">

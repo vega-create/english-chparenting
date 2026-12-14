@@ -19,6 +19,14 @@ jobs:
           cache: npm
 
       - run: npm ci
+
+      # 下載素材（PDF）在建置時用 Python reportlab 產生（docs/downloads-plan.md 2C）
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r scripts/requirements.txt
+
       - run: npm run build
 
       - uses: cloudflare/wrangler-action@v3
