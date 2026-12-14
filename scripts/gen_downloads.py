@@ -252,7 +252,10 @@ def word_search_table(grid, cell=5.8 * mm):
 def build_lesson_plan(data, course, m, path):
     L = m['level']
     text = data['lessonPlanText']
-    segs = {s['key']: s for s in text['segments']}
+    variant = 'l1' if L == 1 else 'l2' if L == 2 else 'grammar' if L >= 7 else 'default'
+    seg_list = text['segmentVariants'][variant]
+    segs = {s['key']: s for s in seg_list}
+    total_min = sum(s['minutes'] for s in seg_list)
     body = S('body', 9, color='#222222')
     small = S('small', 8, color='#555555')
     en = S('en', 9.5, bold=True)
@@ -264,7 +267,7 @@ def build_lesson_plan(data, course, m, path):
     focus = m['focus'] or f"主題：{m['theme']}"
     phon = '、'.join(x for x in m['phonicsLetters'] if x and x != 'review') or '—'
     summary = [[P(f"<b>學習目標</b>　{esc(focus)}", body),
-                P(f"<b>單字</b> {n_words} 個　<b>句型</b> {n_sent} 句　<b>自然發音</b> {esc(phon)}　<b>時間</b> 35 分鐘", body)]]
+                P(f"<b>單字</b> {n_words} 個　<b>句型</b> {n_sent} 句　<b>自然發音</b> {esc(phon)}　<b>時間</b> {total_min} 分鐘", body)]]
     st = Table(summary, colWidths=[None, 72 * mm])
     st.setStyle(TableStyle([('VALIGN', (0, 0), (-1, -1), 'TOP'), ('BOTTOMPADDING', (0, 0), (-1, -1), 4),
                             ('LEFTPADDING', (0, 0), (-1, -1), 0), ('LINEBELOW', (0, 0), (-1, 0), 0.6, colors.HexColor(ISLAND_COLORS[L]))]))
@@ -272,7 +275,7 @@ def build_lesson_plan(data, course, m, path):
 
     def steps_para(seg, extra=None):
         lines = []
-        goal = (m['goal'] or '完成今天的任務').rstrip('。')
+        goal = (m['goal'] or '完成本課任務').rstrip('。')
         for i, s in enumerate(seg['steps'], 1):
             lines.append(f"{i}. {esc(s.replace('{goal}', goal))}")
         if extra:
@@ -292,7 +295,7 @@ def build_lesson_plan(data, course, m, path):
     # 單字：en 中文 KK（兩欄塞成一段）
     wparts = []
     for w in m['words']:
-        snd = f" <font color='#777777'>{esc(w['phonicsSound'])}</font>" if w['phonicsSound'] else ''
+        snd = ' ' + kk(w['phonicsSound'], '#777777') if w['phonicsSound'] else ''
         wparts.append(f"<b>{esc(w['en'])}</b> {esc(w['zh'])} {kk(w['kk'])}{snd}")
     words_extra = ['　｜　'.join(wparts[i:i + 2]) for i in range(0, len(wparts), 2)]
     # 對話：videoScript 4 行 + 句型 6 句
@@ -307,7 +310,8 @@ def build_lesson_plan(data, course, m, path):
             [seg_cell(segs['warmup']), steps_para(segs['warmup'], warm_extra)],
             [seg_cell(segs['words']), steps_para(segs['words'], words_extra)],
             [seg_cell(segs['dialogue']), steps_para(segs['dialogue'], dia_extra)],
-            [seg_cell(segs['game']), steps_para(segs['game'], game_extra)]]
+            [seg_cell(segs['game']), steps_para(segs['game'], game_extra)],
+            [seg_cell(segs['wrap']), steps_para(segs['wrap'])]]
     t = Table(rows, colWidths=[22 * mm, None], repeatRows=1)
     t.setStyle(TableStyle([
         ('BACKGROUND', (0, 0), (-1, 0), colors.HexColor(ISLAND_COLORS[L])),
@@ -323,6 +327,9 @@ def build_lesson_plan(data, course, m, path):
     story.append(P(f"<b>教學提醒</b>　{esc(tip)}", body))
     story.append(Spacer(1, 1.5 * mm))
     story.append(P(f"<b>課後作業</b>　{esc(text['homeworkNote'])}（回家練習單：{SITE}/downloads/parents/{course['slug']}/m{m['id']}-homework）", small))
+    nxt = next((x for x in data['missions'] if x['level'] == L and x['id'] == m['id'] + 1), None)
+    if nxt:
+        story.append(P(f"<b>下一課</b>　第 {nxt['id']} 課「{esc(nxt['title'])}」，教案每週四在 {SITE}/downloads/teachers 上新。", small))
 
     # ── 第 2 頁：總表 ──
     story.append(PageBreak())
@@ -336,7 +343,7 @@ def build_lesson_plan(data, course, m, path):
             ex += f"　<font color='#777777'>{esc(w['exampleZh'])}</font>"
         row = [P(f"<b>{esc(w['en'])}</b>", cell), P(kk(w['kk'], '#222222'), cell), P(esc(w['zh']), cell)]
         if has_sound:
-            row.append(P(esc(w['phonicsSound']) or '—', cell))
+            row.append(P(kk(w['phonicsSound']) or '—', cell))
         row.append(P(ex, cell))
         wrows.append(row)
     widths = [30 * mm, 27 * mm, 22 * mm] + ([18 * mm] if has_sound else []) + [None]
@@ -357,7 +364,7 @@ def build_lesson_plan(data, course, m, path):
     gt.setStyle(TableStyle([('VALIGN', (0, 0), (-1, -1), 'TOP'), ('LEFTPADDING', (0, 0), (-1, -1), 0)]))
     story += [ws_title, gt]
 
-    doc = LessonDoc(path, course, m, '老師教案・35 分鐘課堂流程')
+    doc = LessonDoc(path, course, m, f'老師教案・{total_min} 分鐘課堂流程')
     doc.build(story)
     return doc.page
 
@@ -601,7 +608,7 @@ def build_preview(course, m, kind, path):
 # ─────────────────────────── 主流程 ───────────────────────────
 BUILDERS = {'lesson-plan': build_lesson_plan, 'flashcards-large': build_flashcards_large, 'homework': build_homework, 'coloring': build_coloring}
 KIND_META = {
-    'lesson-plan': {'role': 'teacher', 'title': '老師教案＋課堂流程', 'type': 'lesson plan', 'blurb': '35 分鐘四段流程、單字句型總表、字謎'},
+    'lesson-plan': {'role': 'teacher', 'title': '老師教案＋課堂流程', 'type': 'lesson plan', 'blurb': '50 分鐘五段流程、單字句型總表、字謎'},
     'flashcards-large': {'role': 'teacher', 'title': '閃卡大圖版', 'type': 'flashcards', 'blurb': 'A4 一字一張，正面圖＋英文、背面中文 KK 例句'},
     'homework': {'role': 'parent', 'title': '回家練習單', 'type': 'worksheet', 'blurb': '單字、三句話、四線格、開口任務、家長簽名'},
     'coloring': {'role': 'parent', 'title': '著色圖', 'type': 'worksheet', 'blurb': '線稿、單字、四線格，塗完掃 QR 聽發音'},

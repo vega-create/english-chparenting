@@ -735,7 +735,7 @@ export default function LayeredBanner() {
             <span className="text-4xl flex-shrink-0">🧑‍🏫</span>
             <span className="min-w-0">
               <span className="block font-black text-purple-800 text-base md:text-lg">老師備課資源：每課教案、課堂音檔、閃卡，免登入免費下載</span>
-              <span className="block text-xs md:text-sm text-gray-500 mt-0.5">每週四上新 12 級各一課，印出來照著上 35 分鐘 →</span>
+              <span className="block text-xs md:text-sm text-gray-500 mt-0.5">每週四上新 12 級各一課，印出來照著上 50 分鐘 →</span>
             </span>
           </Link>
         </div>

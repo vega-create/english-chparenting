@@ -37,7 +37,7 @@ export interface DownloadItem {
 export const BUILD_DATE: string = process.env.NEXT_PUBLIC_BUILD_DATE || new Date().toISOString().slice(0, 10);
 
 export const KIND_INFO: Record<DownloadKind, { title: string; short: string; blurb: string; icon: string; lrType: string; role: Role }> = {
-  'lesson-plan':      { title: '老師教案＋課堂流程', short: '教案', blurb: '2 頁 A4：35 分鐘四段流程、單字句型總表、找一找字謎、口試題', icon: '📋', lrType: 'lesson plan', role: 'teacher' },
+  'lesson-plan':      { title: '老師教案＋課堂流程', short: '教案', blurb: '2 頁 A4：50 分鐘五段流程、單字句型總表、找一找字謎、口試題', icon: '📋', lrType: 'lesson plan', role: 'teacher' },
   'audio-zip':        { title: '課堂音檔 zip', short: '音檔', blurb: '本課單字、拆讀、例句、對話、句型帶讀的 mp3，附檔名對照表；教室沒網路也能放', icon: '🔊', lrType: 'audio', role: 'teacher' },
   'flashcards-large': { title: '閃卡大圖版', short: '閃卡', blurb: 'A4 橫式一字一張：正面圖＋英文大字、背面中文、KK、例句，雙面列印對摺即可', icon: '🃏', lrType: 'flashcards', role: 'teacher' },
   'homework':         { title: '回家練習單', short: '練習單', blurb: '1 頁 A4：單字表、三句話、四線格、開口任務、家長簽名欄、QR 連回本課', icon: '📝', lrType: 'worksheet', role: 'parent' },
@@ -162,14 +162,14 @@ export function fmtBytes(n: number): string {
   return n >= 1e6 ? `${(n / 1e6).toFixed(1)} MB` : `${Math.round(n / 1e3)} KB`;
 }
 
-/** SEO 標題（3.3）：老師端「{課名} 英語教案 PDF 免費下載｜{島名} 第 {n} 課｜35 分鐘課堂流程」 */
+/** SEO 標題（3.3）：老師端「{課名} 英語教案 PDF 免費下載｜{島名} 第 {n} 課｜50 分鐘課堂流程」 */
 export function seoTitle(item: DownloadItem): string {
   const course = courseOf(item.level);
   const m = missionOf(item);
   const name = m?.title ?? '';
   const tail = `${course.island} 第 ${item.mission} 課`;
   switch (item.kind) {
-    case 'lesson-plan':      return `${name} 英語教案 PDF 免費下載｜${tail}｜35 分鐘課堂流程`;
+    case 'lesson-plan':      return `${name} 英語教案 PDF 免費下載｜${tail}｜50 分鐘課堂流程`;
     case 'audio-zip':        return `${name} 課堂英語音檔下載（mp3 zip）｜${tail}`;
     case 'flashcards-large': return `${name} 英文單字閃卡 PDF 免費下載｜${tail}｜A4 大圖版`;
     case 'homework':         return `${name} 英文回家練習單 PDF 免費下載｜${tail}`;

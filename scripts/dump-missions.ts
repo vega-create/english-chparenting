@@ -8,12 +8,12 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { MISSIONS } from '../src/data/missions';
 import { COURSES, ISLAND_IMAGES } from '../src/data/courses';
-import { LESSON_SEGMENTS, ISLAND_TEACHING_TIPS, HOMEWORK_NOTE } from '../src/data/lesson-plan-text';
+import { LESSON_SEGMENT_VARIANTS, ISLAND_TEACHING_TIPS, HOMEWORK_NOTE } from '../src/data/lesson-plan-text';
 
 mkdirSync('.cache', { recursive: true });
 const out = {
   generatedAt: new Date().toISOString(),
-  lessonPlanText: { segments: LESSON_SEGMENTS, islandTips: ISLAND_TEACHING_TIPS, homeworkNote: HOMEWORK_NOTE },
+  lessonPlanText: { segmentVariants: LESSON_SEGMENT_VARIANTS, islandTips: ISLAND_TEACHING_TIPS, homeworkNote: HOMEWORK_NOTE },
   courses: COURSES.map((c) => ({
     level: c.level, slug: c.slug, island: c.island, islandEn: c.islandEn,
     world: c.world, worldEmoji: c.worldEmoji, tag: c.tag, description: c.description,
