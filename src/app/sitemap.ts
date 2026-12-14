@@ -4,6 +4,8 @@ import { ISLANDS } from './adventure-map/island/[slug]/page';
 import { MISSIONS } from '@/data/missions';
 import { BLOG_POSTS } from '@/data/blog-posts';
 import { publishedItems, itemPagePath, islandPagePath, KINDS_FOR_ROLE } from '@/lib/downloads';
+import { HOLIDAYS } from '@/data/holiday-lessons';
+import { HOLIDAYS_PATH, VERB_FORMS_PATH, holidayPath } from '@/lib/topics';
 
 const BASE = 'https://english.chparenting.com';
 
@@ -109,6 +111,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       if (!KINDS_FOR_ROLE[role].includes(item.kind) || (item.kind === 'homework' && role !== 'parent')) continue;
       entries.push({ url: `${BASE}${itemPagePath(item, role)}`, lastModified: new Date(item.publishAt), changeFrequency: 'weekly', priority: 0.7 });
     }
+  }
+
+  // 主題素材（不綁排程，一上線就全部列）：動詞三態、節慶總覽、每個節慶一頁
+  entries.push({ url: `${BASE}${VERB_FORMS_PATH}`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 });
+  entries.push({ url: `${BASE}${HOLIDAYS_PATH}`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 });
+  for (const h of HOLIDAYS) {
+    entries.push({ url: `${BASE}${holidayPath(h)}`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 });
   }
 
   return entries;

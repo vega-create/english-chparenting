@@ -11,6 +11,7 @@ import {
 import ItemCard from './ItemCard';
 import ThisWeekPicker from './ThisWeekPicker';
 import DownloadButton from './DownloadButton';
+import { TopicSection } from './topicPages';
 
 const SITE = 'https://english.chparenting.com';
 
@@ -73,6 +74,8 @@ export function RoleOverview({ role }: { role: Role }) {
           <ThisWeekPicker role={role} items={weekItems} week={w.week} />
         </section>
       )}
+
+      <TopicSection role={role} />
 
       <section id="all" className="mb-10">
         <h2 className="text-xl font-black text-purple-800 mb-3">依島嶼瀏覽（12 級 × 20 課）</h2>
