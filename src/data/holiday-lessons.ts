@@ -14,6 +14,11 @@
 import type { QuizQuestion } from './missions';
 import type { LessonSegment } from './lesson-plan-text';
 import { CHRISTMAS } from './holidays/christmas';
+import { HALLOWEEN } from './holidays/halloween';
+import { EASTER } from './holidays/easter';
+import { THANKSGIVING } from './holidays/thanksgiving';
+import { LUNAR_NEW_YEAR } from './holidays/lunar-new-year';
+import { FAMILY_DAY } from './holidays/family-day';
 
 export interface HolidayWord { en: string; zh: string; kk: string }
 export interface HolidaySentence { en: string; zh: string }
@@ -92,7 +97,7 @@ export const HOLIDAY_SEGMENTS: LessonSegment[] = [
   },
 ];
 
-export const HOLIDAYS: HolidayLesson[] = [CHRISTMAS];
+export const HOLIDAYS: HolidayLesson[] = [CHRISTMAS, LUNAR_NEW_YEAR, EASTER, FAMILY_DAY, HALLOWEEN, THANKSGIVING];
 
 export function holidayBySlug(slug: string): HolidayLesson | undefined {
   return HOLIDAYS.find(h => h.slug === slug);

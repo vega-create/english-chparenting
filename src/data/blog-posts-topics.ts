@@ -1,5 +1,10 @@
 import type { BlogPost } from './blog-posts';
 import { POST as CHRISTMAS_POST } from './blog-posts-holiday-christmas';
+import { POST as LUNAR_NEW_YEAR_POST } from './blog-posts-holiday-lunar-new-year';
+import { POST as EASTER_POST } from './blog-posts-holiday-easter';
+import { POST as FAMILY_DAY_POST } from './blog-posts-holiday-family-day';
+import { POST as HALLOWEEN_POST } from './blog-posts-holiday-halloween';
+import { POST as THANKSGIVING_POST } from './blog-posts-holiday-thanksgiving';
 
 /**
  * 主題素材的配套文章：動詞三態一篇、六個節慶各一篇（節慶文章的 date 排在節慶前 4 週）。
@@ -117,5 +122,5 @@ KK 是給老師和家長確認發音用的，孩子不用會看。掃總表右�
 };
 
 export const TOPIC_POSTS: BlogPost[] = [
-  VERB_FORMS_POST, CHRISTMAS_POST,
+  VERB_FORMS_POST, CHRISTMAS_POST, LUNAR_NEW_YEAR_POST, EASTER_POST, FAMILY_DAY_POST, HALLOWEEN_POST, THANKSGIVING_POST,
 ];
