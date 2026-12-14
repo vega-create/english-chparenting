@@ -1,4 +1,5 @@
 import { SCHEDULED_POSTS } from './blog-posts-scheduled';
+import { TOPIC_POSTS } from './blog-posts-topics';
 
 export interface BlogPost {
   slug: string;
@@ -726,6 +727,6 @@ export const BOOKS = [
 const BUILD_DATE = process.env.NEXT_PUBLIC_BUILD_DATE || new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Taipei' });
 
 /** 全部文章（含未到期），最新在前 */
-export const ALL_BLOG_POSTS: BlogPost[] = [...SCHEDULED_POSTS, ...POSTS_2026_03_09].sort((a, b) => (a.date < b.date ? 1 : -1));
+export const ALL_BLOG_POSTS: BlogPost[] = [...SCHEDULED_POSTS, ...TOPIC_POSTS, ...POSTS_2026_03_09].sort((a, b) => (a.date < b.date ? 1 : -1));
 /** 已上架的文章（date <= 建置日期），最新在前。全站只用這個。 */
 export const BLOG_POSTS: BlogPost[] = ALL_BLOG_POSTS.filter(p => p.date <= BUILD_DATE);

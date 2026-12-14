@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "dump:missions": "tsx scripts/dump-missions.ts",
-    "downloads": "npm run dump:missions && python3 scripts/gen_downloads.py",
+    "dump:topics": "tsx scripts/dump-topics.ts",
+    "downloads": "npm run dump:missions && npm run dump:topics && python3 scripts/gen_downloads.py && python3 scripts/gen_topics.py",
     "prebuild": "npm run downloads",
     "build": "next build",
     "start": "next start",

@@ -5,7 +5,8 @@ import { isoWeek } from '@/data/download-schedule';
 
 /** 下載鈕：點了記一筆匿名事件再開檔案（PDF 用 inline 預覽，zip 直接下載） */
 export default function DownloadButton({ item, role, from, label, className }: {
-  item: Pick<DownloadItem, 'id' | 'kind' | 'level' | 'mission' | 'url' | 'external'>;
+  /** 課程素材用 DownloadItem；主題素材（動詞三態、節慶包）沒有 level／mission，kind 也不在 DownloadKind 裡 */
+  item: Pick<DownloadItem, 'id' | 'url' | 'external'> & { kind: string; level?: number; mission?: number };
   role: Role; from: string; label?: string; className?: string;
 }) {
   const onClick = () => trackPublic({
