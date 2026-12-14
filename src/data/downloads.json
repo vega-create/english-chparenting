@@ -1,5 +1,5 @@
 {
-"generatedAt": "2026-12-13T14:25:02.955Z",
+"generatedAt": "2026-12-14T00:21:44.912Z",
 "items": [
 {
 "id": "l1/m1-lesson-plan",
@@ -38,6 +38,19 @@
 "preview": "/downloads/previews/l1-m1-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l1/m1-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 1,
+"path": "/downloads/l1/m1-coloring.pdf",
+"pages": 1,
+"bytes": 133679,
+"preview": "/downloads/previews/l1-m1-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -80,6 +93,19 @@
 "type": "worksheet"
 },
 {
+"id": "l1/m2-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 2,
+"path": "/downloads/l1/m2-coloring.pdf",
+"pages": 1,
+"bytes": 91715,
+"preview": "/downloads/previews/l1-m2-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l1/m3-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -116,6 +142,19 @@
 "preview": "/downloads/previews/l1-m3-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l1/m3-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 3,
+"path": "/downloads/l1/m3-coloring.pdf",
+"pages": 1,
+"bytes": 145396,
+"preview": "/downloads/previews/l1-m3-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -158,6 +197,19 @@
 "type": "worksheet"
 },
 {
+"id": "l1/m4-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 4,
+"path": "/downloads/l1/m4-coloring.pdf",
+"pages": 1,
+"bytes": 120043,
+"preview": "/downloads/previews/l1-m4-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l1/m5-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -194,6 +246,19 @@
 "preview": "/downloads/previews/l1-m5-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l1/m5-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 5,
+"path": "/downloads/l1/m5-coloring.pdf",
+"pages": 1,
+"bytes": 116612,
+"preview": "/downloads/previews/l1-m5-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -236,6 +301,19 @@
 "type": "worksheet"
 },
 {
+"id": "l1/m6-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 6,
+"path": "/downloads/l1/m6-coloring.pdf",
+"pages": 1,
+"bytes": 129468,
+"preview": "/downloads/previews/l1-m6-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l1/m7-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -272,6 +350,19 @@
 "preview": "/downloads/previews/l1-m7-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l1/m7-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 7,
+"path": "/downloads/l1/m7-coloring.pdf",
+"pages": 1,
+"bytes": 153551,
+"preview": "/downloads/previews/l1-m7-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -314,6 +405,19 @@
 "type": "worksheet"
 },
 {
+"id": "l1/m8-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 8,
+"path": "/downloads/l1/m8-coloring.pdf",
+"pages": 1,
+"bytes": 108613,
+"preview": "/downloads/previews/l1-m8-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l1/m9-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -350,6 +454,19 @@
 "preview": "/downloads/previews/l1-m9-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l1/m9-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 9,
+"path": "/downloads/l1/m9-coloring.pdf",
+"pages": 1,
+"bytes": 128486,
+"preview": "/downloads/previews/l1-m9-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -392,6 +509,19 @@
 "type": "worksheet"
 },
 {
+"id": "l1/m10-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 10,
+"path": "/downloads/l1/m10-coloring.pdf",
+"pages": 1,
+"bytes": 176523,
+"preview": "/downloads/previews/l1-m10-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l1/m11-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -428,6 +558,19 @@
 "preview": "/downloads/previews/l1-m11-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l1/m11-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 11,
+"path": "/downloads/l1/m11-coloring.pdf",
+"pages": 1,
+"bytes": 151611,
+"preview": "/downloads/previews/l1-m11-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -470,6 +613,19 @@
 "type": "worksheet"
 },
 {
+"id": "l1/m12-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 12,
+"path": "/downloads/l1/m12-coloring.pdf",
+"pages": 1,
+"bytes": 126877,
+"preview": "/downloads/previews/l1-m12-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l1/m13-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -506,6 +662,19 @@
 "preview": "/downloads/previews/l1-m13-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l1/m13-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 13,
+"path": "/downloads/l1/m13-coloring.pdf",
+"pages": 1,
+"bytes": 119845,
+"preview": "/downloads/previews/l1-m13-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -548,6 +717,19 @@
 "type": "worksheet"
 },
 {
+"id": "l1/m14-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 14,
+"path": "/downloads/l1/m14-coloring.pdf",
+"pages": 1,
+"bytes": 117807,
+"preview": "/downloads/previews/l1-m14-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l1/m15-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -584,6 +766,19 @@
 "preview": "/downloads/previews/l1-m15-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l1/m15-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 15,
+"path": "/downloads/l1/m15-coloring.pdf",
+"pages": 1,
+"bytes": 115222,
+"preview": "/downloads/previews/l1-m15-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -626,6 +821,19 @@
 "type": "worksheet"
 },
 {
+"id": "l1/m16-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 16,
+"path": "/downloads/l1/m16-coloring.pdf",
+"pages": 1,
+"bytes": 96772,
+"preview": "/downloads/previews/l1-m16-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l1/m17-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -662,6 +870,19 @@
 "preview": "/downloads/previews/l1-m17-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l1/m17-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 17,
+"path": "/downloads/l1/m17-coloring.pdf",
+"pages": 1,
+"bytes": 121285,
+"preview": "/downloads/previews/l1-m17-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -704,6 +925,19 @@
 "type": "worksheet"
 },
 {
+"id": "l1/m18-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 18,
+"path": "/downloads/l1/m18-coloring.pdf",
+"pages": 1,
+"bytes": 113892,
+"preview": "/downloads/previews/l1-m18-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l1/m19-lesson-plan",
 "kind": "lesson-plan",
 "level": 1,
@@ -740,6 +974,19 @@
 "preview": "/downloads/previews/l1-m19-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l1/m19-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 19,
+"path": "/downloads/l1/m19-coloring.pdf",
+"pages": 1,
+"bytes": 102427,
+"preview": "/downloads/previews/l1-m19-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -782,6 +1029,19 @@
 "type": "worksheet"
 },
 {
+"id": "l1/m20-coloring",
+"kind": "coloring",
+"level": 1,
+"mission": 20,
+"path": "/downloads/l1/m20-coloring.pdf",
+"pages": 1,
+"bytes": 109080,
+"preview": "/downloads/previews/l1-m20-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l2/m1-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -818,6 +1078,19 @@
 "preview": "/downloads/previews/l2-m1-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l2/m1-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 1,
+"path": "/downloads/l2/m1-coloring.pdf",
+"pages": 1,
+"bytes": 97586,
+"preview": "/downloads/previews/l2-m1-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -860,6 +1133,19 @@
 "type": "worksheet"
 },
 {
+"id": "l2/m2-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 2,
+"path": "/downloads/l2/m2-coloring.pdf",
+"pages": 1,
+"bytes": 99236,
+"preview": "/downloads/previews/l2-m2-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l2/m3-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -896,6 +1182,19 @@
 "preview": "/downloads/previews/l2-m3-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l2/m3-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 3,
+"path": "/downloads/l2/m3-coloring.pdf",
+"pages": 1,
+"bytes": 132667,
+"preview": "/downloads/previews/l2-m3-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -938,6 +1237,19 @@
 "type": "worksheet"
 },
 {
+"id": "l2/m4-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 4,
+"path": "/downloads/l2/m4-coloring.pdf",
+"pages": 1,
+"bytes": 96493,
+"preview": "/downloads/previews/l2-m4-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l2/m5-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -974,6 +1286,19 @@
 "preview": "/downloads/previews/l2-m5-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l2/m5-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 5,
+"path": "/downloads/l2/m5-coloring.pdf",
+"pages": 1,
+"bytes": 119971,
+"preview": "/downloads/previews/l2-m5-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -1016,6 +1341,19 @@
 "type": "worksheet"
 },
 {
+"id": "l2/m6-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 6,
+"path": "/downloads/l2/m6-coloring.pdf",
+"pages": 1,
+"bytes": 92861,
+"preview": "/downloads/previews/l2-m6-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l2/m7-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -1052,6 +1390,19 @@
 "preview": "/downloads/previews/l2-m7-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l2/m7-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 7,
+"path": "/downloads/l2/m7-coloring.pdf",
+"pages": 1,
+"bytes": 123652,
+"preview": "/downloads/previews/l2-m7-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -1094,6 +1445,19 @@
 "type": "worksheet"
 },
 {
+"id": "l2/m8-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 8,
+"path": "/downloads/l2/m8-coloring.pdf",
+"pages": 1,
+"bytes": 121559,
+"preview": "/downloads/previews/l2-m8-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l2/m9-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -1130,6 +1494,19 @@
 "preview": "/downloads/previews/l2-m9-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l2/m9-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 9,
+"path": "/downloads/l2/m9-coloring.pdf",
+"pages": 1,
+"bytes": 114333,
+"preview": "/downloads/previews/l2-m9-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -1172,6 +1549,19 @@
 "type": "worksheet"
 },
 {
+"id": "l2/m10-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 10,
+"path": "/downloads/l2/m10-coloring.pdf",
+"pages": 1,
+"bytes": 109625,
+"preview": "/downloads/previews/l2-m10-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l2/m11-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -1208,6 +1598,19 @@
 "preview": "/downloads/previews/l2-m11-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l2/m11-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 11,
+"path": "/downloads/l2/m11-coloring.pdf",
+"pages": 1,
+"bytes": 113857,
+"preview": "/downloads/previews/l2-m11-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -1250,6 +1653,19 @@
 "type": "worksheet"
 },
 {
+"id": "l2/m12-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 12,
+"path": "/downloads/l2/m12-coloring.pdf",
+"pages": 1,
+"bytes": 85917,
+"preview": "/downloads/previews/l2-m12-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l2/m13-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -1286,6 +1702,19 @@
 "preview": "/downloads/previews/l2-m13-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l2/m13-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 13,
+"path": "/downloads/l2/m13-coloring.pdf",
+"pages": 1,
+"bytes": 114208,
+"preview": "/downloads/previews/l2-m13-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -1328,6 +1757,19 @@
 "type": "worksheet"
 },
 {
+"id": "l2/m14-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 14,
+"path": "/downloads/l2/m14-coloring.pdf",
+"pages": 1,
+"bytes": 107362,
+"preview": "/downloads/previews/l2-m14-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l2/m15-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -1364,6 +1806,19 @@
 "preview": "/downloads/previews/l2-m15-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l2/m15-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 15,
+"path": "/downloads/l2/m15-coloring.pdf",
+"pages": 1,
+"bytes": 143462,
+"preview": "/downloads/previews/l2-m15-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -1406,6 +1861,19 @@
 "type": "worksheet"
 },
 {
+"id": "l2/m16-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 16,
+"path": "/downloads/l2/m16-coloring.pdf",
+"pages": 1,
+"bytes": 102670,
+"preview": "/downloads/previews/l2-m16-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l2/m17-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -1442,6 +1910,19 @@
 "preview": "/downloads/previews/l2-m17-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l2/m17-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 17,
+"path": "/downloads/l2/m17-coloring.pdf",
+"pages": 1,
+"bytes": 130596,
+"preview": "/downloads/previews/l2-m17-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -1484,6 +1965,19 @@
 "type": "worksheet"
 },
 {
+"id": "l2/m18-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 18,
+"path": "/downloads/l2/m18-coloring.pdf",
+"pages": 1,
+"bytes": 91238,
+"preview": "/downloads/previews/l2-m18-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l2/m19-lesson-plan",
 "kind": "lesson-plan",
 "level": 2,
@@ -1520,6 +2014,19 @@
 "preview": "/downloads/previews/l2-m19-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l2/m19-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 19,
+"path": "/downloads/l2/m19-coloring.pdf",
+"pages": 1,
+"bytes": 116077,
+"preview": "/downloads/previews/l2-m19-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -1562,6 +2069,19 @@
 "type": "worksheet"
 },
 {
+"id": "l2/m20-coloring",
+"kind": "coloring",
+"level": 2,
+"mission": 20,
+"path": "/downloads/l2/m20-coloring.pdf",
+"pages": 1,
+"bytes": 106577,
+"preview": "/downloads/previews/l2-m20-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l3/m1-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -1598,6 +2118,19 @@
 "preview": "/downloads/previews/l3-m1-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l3/m1-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 1,
+"path": "/downloads/l3/m1-coloring.pdf",
+"pages": 1,
+"bytes": 108146,
+"preview": "/downloads/previews/l3-m1-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -1640,6 +2173,19 @@
 "type": "worksheet"
 },
 {
+"id": "l3/m2-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 2,
+"path": "/downloads/l3/m2-coloring.pdf",
+"pages": 1,
+"bytes": 89342,
+"preview": "/downloads/previews/l3-m2-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l3/m3-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -1676,6 +2222,19 @@
 "preview": "/downloads/previews/l3-m3-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l3/m3-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 3,
+"path": "/downloads/l3/m3-coloring.pdf",
+"pages": 1,
+"bytes": 100248,
+"preview": "/downloads/previews/l3-m3-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -1718,6 +2277,19 @@
 "type": "worksheet"
 },
 {
+"id": "l3/m4-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 4,
+"path": "/downloads/l3/m4-coloring.pdf",
+"pages": 1,
+"bytes": 114721,
+"preview": "/downloads/previews/l3-m4-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l3/m5-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -1754,6 +2326,19 @@
 "preview": "/downloads/previews/l3-m5-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l3/m5-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 5,
+"path": "/downloads/l3/m5-coloring.pdf",
+"pages": 1,
+"bytes": 101525,
+"preview": "/downloads/previews/l3-m5-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -1796,6 +2381,19 @@
 "type": "worksheet"
 },
 {
+"id": "l3/m6-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 6,
+"path": "/downloads/l3/m6-coloring.pdf",
+"pages": 1,
+"bytes": 105158,
+"preview": "/downloads/previews/l3-m6-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l3/m7-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -1832,6 +2430,19 @@
 "preview": "/downloads/previews/l3-m7-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l3/m7-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 7,
+"path": "/downloads/l3/m7-coloring.pdf",
+"pages": 1,
+"bytes": 103103,
+"preview": "/downloads/previews/l3-m7-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -1874,6 +2485,19 @@
 "type": "worksheet"
 },
 {
+"id": "l3/m8-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 8,
+"path": "/downloads/l3/m8-coloring.pdf",
+"pages": 1,
+"bytes": 157532,
+"preview": "/downloads/previews/l3-m8-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l3/m9-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -1910,6 +2534,19 @@
 "preview": "/downloads/previews/l3-m9-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l3/m9-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 9,
+"path": "/downloads/l3/m9-coloring.pdf",
+"pages": 1,
+"bytes": 147245,
+"preview": "/downloads/previews/l3-m9-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -1952,6 +2589,19 @@
 "type": "worksheet"
 },
 {
+"id": "l3/m10-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 10,
+"path": "/downloads/l3/m10-coloring.pdf",
+"pages": 1,
+"bytes": 92213,
+"preview": "/downloads/previews/l3-m10-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l3/m11-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -1988,6 +2638,19 @@
 "preview": "/downloads/previews/l3-m11-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l3/m11-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 11,
+"path": "/downloads/l3/m11-coloring.pdf",
+"pages": 1,
+"bytes": 99320,
+"preview": "/downloads/previews/l3-m11-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -2030,6 +2693,19 @@
 "type": "worksheet"
 },
 {
+"id": "l3/m12-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 12,
+"path": "/downloads/l3/m12-coloring.pdf",
+"pages": 1,
+"bytes": 144110,
+"preview": "/downloads/previews/l3-m12-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l3/m13-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -2066,6 +2742,19 @@
 "preview": "/downloads/previews/l3-m13-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l3/m13-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 13,
+"path": "/downloads/l3/m13-coloring.pdf",
+"pages": 1,
+"bytes": 91579,
+"preview": "/downloads/previews/l3-m13-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -2108,6 +2797,19 @@
 "type": "worksheet"
 },
 {
+"id": "l3/m14-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 14,
+"path": "/downloads/l3/m14-coloring.pdf",
+"pages": 1,
+"bytes": 120652,
+"preview": "/downloads/previews/l3-m14-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l3/m15-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -2144,6 +2846,19 @@
 "preview": "/downloads/previews/l3-m15-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l3/m15-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 15,
+"path": "/downloads/l3/m15-coloring.pdf",
+"pages": 1,
+"bytes": 122020,
+"preview": "/downloads/previews/l3-m15-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -2186,6 +2901,19 @@
 "type": "worksheet"
 },
 {
+"id": "l3/m16-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 16,
+"path": "/downloads/l3/m16-coloring.pdf",
+"pages": 1,
+"bytes": 92763,
+"preview": "/downloads/previews/l3-m16-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l3/m17-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -2222,6 +2950,19 @@
 "preview": "/downloads/previews/l3-m17-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l3/m17-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 17,
+"path": "/downloads/l3/m17-coloring.pdf",
+"pages": 1,
+"bytes": 152053,
+"preview": "/downloads/previews/l3-m17-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -2264,6 +3005,19 @@
 "type": "worksheet"
 },
 {
+"id": "l3/m18-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 18,
+"path": "/downloads/l3/m18-coloring.pdf",
+"pages": 1,
+"bytes": 126163,
+"preview": "/downloads/previews/l3-m18-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l3/m19-lesson-plan",
 "kind": "lesson-plan",
 "level": 3,
@@ -2300,6 +3054,19 @@
 "preview": "/downloads/previews/l3-m19-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l3/m19-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 19,
+"path": "/downloads/l3/m19-coloring.pdf",
+"pages": 1,
+"bytes": 144212,
+"preview": "/downloads/previews/l3-m19-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -2342,6 +3109,19 @@
 "type": "worksheet"
 },
 {
+"id": "l3/m20-coloring",
+"kind": "coloring",
+"level": 3,
+"mission": 20,
+"path": "/downloads/l3/m20-coloring.pdf",
+"pages": 1,
+"bytes": 116321,
+"preview": "/downloads/previews/l3-m20-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l4/m1-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -2378,6 +3158,19 @@
 "preview": "/downloads/previews/l4-m1-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l4/m1-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 1,
+"path": "/downloads/l4/m1-coloring.pdf",
+"pages": 1,
+"bytes": 112697,
+"preview": "/downloads/previews/l4-m1-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -2420,6 +3213,19 @@
 "type": "worksheet"
 },
 {
+"id": "l4/m2-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 2,
+"path": "/downloads/l4/m2-coloring.pdf",
+"pages": 1,
+"bytes": 112983,
+"preview": "/downloads/previews/l4-m2-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l4/m3-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -2456,6 +3262,19 @@
 "preview": "/downloads/previews/l4-m3-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l4/m3-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 3,
+"path": "/downloads/l4/m3-coloring.pdf",
+"pages": 1,
+"bytes": 137687,
+"preview": "/downloads/previews/l4-m3-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -2498,6 +3317,19 @@
 "type": "worksheet"
 },
 {
+"id": "l4/m4-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 4,
+"path": "/downloads/l4/m4-coloring.pdf",
+"pages": 1,
+"bytes": 97766,
+"preview": "/downloads/previews/l4-m4-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l4/m5-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -2534,6 +3366,19 @@
 "preview": "/downloads/previews/l4-m5-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l4/m5-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 5,
+"path": "/downloads/l4/m5-coloring.pdf",
+"pages": 1,
+"bytes": 108550,
+"preview": "/downloads/previews/l4-m5-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -2576,6 +3421,19 @@
 "type": "worksheet"
 },
 {
+"id": "l4/m6-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 6,
+"path": "/downloads/l4/m6-coloring.pdf",
+"pages": 1,
+"bytes": 125546,
+"preview": "/downloads/previews/l4-m6-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l4/m7-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -2612,6 +3470,19 @@
 "preview": "/downloads/previews/l4-m7-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l4/m7-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 7,
+"path": "/downloads/l4/m7-coloring.pdf",
+"pages": 1,
+"bytes": 108520,
+"preview": "/downloads/previews/l4-m7-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -2654,6 +3525,19 @@
 "type": "worksheet"
 },
 {
+"id": "l4/m8-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 8,
+"path": "/downloads/l4/m8-coloring.pdf",
+"pages": 1,
+"bytes": 114781,
+"preview": "/downloads/previews/l4-m8-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l4/m9-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -2690,6 +3574,19 @@
 "preview": "/downloads/previews/l4-m9-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l4/m9-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 9,
+"path": "/downloads/l4/m9-coloring.pdf",
+"pages": 1,
+"bytes": 115485,
+"preview": "/downloads/previews/l4-m9-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -2732,6 +3629,19 @@
 "type": "worksheet"
 },
 {
+"id": "l4/m10-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 10,
+"path": "/downloads/l4/m10-coloring.pdf",
+"pages": 1,
+"bytes": 107286,
+"preview": "/downloads/previews/l4-m10-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l4/m11-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -2768,6 +3678,19 @@
 "preview": "/downloads/previews/l4-m11-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l4/m11-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 11,
+"path": "/downloads/l4/m11-coloring.pdf",
+"pages": 1,
+"bytes": 132841,
+"preview": "/downloads/previews/l4-m11-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -2810,6 +3733,19 @@
 "type": "worksheet"
 },
 {
+"id": "l4/m12-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 12,
+"path": "/downloads/l4/m12-coloring.pdf",
+"pages": 1,
+"bytes": 91103,
+"preview": "/downloads/previews/l4-m12-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l4/m13-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -2846,6 +3782,19 @@
 "preview": "/downloads/previews/l4-m13-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l4/m13-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 13,
+"path": "/downloads/l4/m13-coloring.pdf",
+"pages": 1,
+"bytes": 102707,
+"preview": "/downloads/previews/l4-m13-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -2888,6 +3837,19 @@
 "type": "worksheet"
 },
 {
+"id": "l4/m14-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 14,
+"path": "/downloads/l4/m14-coloring.pdf",
+"pages": 1,
+"bytes": 143034,
+"preview": "/downloads/previews/l4-m14-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l4/m15-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -2924,6 +3886,19 @@
 "preview": "/downloads/previews/l4-m15-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l4/m15-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 15,
+"path": "/downloads/l4/m15-coloring.pdf",
+"pages": 1,
+"bytes": 103422,
+"preview": "/downloads/previews/l4-m15-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -2966,6 +3941,19 @@
 "type": "worksheet"
 },
 {
+"id": "l4/m16-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 16,
+"path": "/downloads/l4/m16-coloring.pdf",
+"pages": 1,
+"bytes": 143979,
+"preview": "/downloads/previews/l4-m16-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l4/m17-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -3002,6 +3990,19 @@
 "preview": "/downloads/previews/l4-m17-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l4/m17-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 17,
+"path": "/downloads/l4/m17-coloring.pdf",
+"pages": 1,
+"bytes": 138558,
+"preview": "/downloads/previews/l4-m17-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
@@ -3044,6 +4045,19 @@
 "type": "worksheet"
 },
 {
+"id": "l4/m18-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 18,
+"path": "/downloads/l4/m18-coloring.pdf",
+"pages": 1,
+"bytes": 145721,
+"preview": "/downloads/previews/l4-m18-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l4/m19-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -3083,6 +4097,19 @@
 "type": "worksheet"
 },
 {
+"id": "l4/m19-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 19,
+"path": "/downloads/l4/m19-coloring.pdf",
+"pages": 1,
+"bytes": 133568,
+"preview": "/downloads/previews/l4-m19-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
+"type": "worksheet"
+},
+{
 "id": "l4/m20-lesson-plan",
 "kind": "lesson-plan",
 "level": 4,
@@ -3119,6 +4146,19 @@
 "preview": "/downloads/previews/l4-m20-homework.jpg",
 "role": "parent",
 "title": "回家練習單",
+"type": "worksheet"
+},
+{
+"id": "l4/m20-coloring",
+"kind": "coloring",
+"level": 4,
+"mission": 20,
+"path": "/downloads/l4/m20-coloring.pdf",
+"pages": 1,
+"bytes": 162706,
+"preview": "/downloads/previews/l4-m20-coloring.jpg",
+"role": "parent",
+"title": "著色圖",
 "type": "worksheet"
 },
 {
